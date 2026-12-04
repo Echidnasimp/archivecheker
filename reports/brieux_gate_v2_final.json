@@ -1,0 +1,43 @@
+{
+  "policy_version": "pilot-v2.0",
+  "ark": "bpt6k6209312q",
+  "corpus_sha256": "9edd57e819ec210ea273815100778a30a3cd1c24fc1cc551f95e028c5ac81992",
+  "requested_physical_pages": 60,
+  "successfully_retrieved_pages": 60,
+  "unaccounted_pages": [],
+  "unrecovered_api_failures": [],
+  "classification_counts": {
+    "front_matter": 13,
+    "illustration_or_caption": 7,
+    "body_prose": 40
+  },
+  "confirmed_body_prose_pages": 40,
+  "usable_body_prose_pages": 40,
+  "prose_ocr_ratio": 1.0,
+  "deterministic_prose_sample": [
+    11,
+    17,
+    22,
+    28,
+    32,
+    39,
+    43,
+    49,
+    54,
+    60
+  ],
+  "annotation_issues": [],
+  "gates": {
+    "physical_pages_accounted": true,
+    "zero_unrecovered_api_failures": true,
+    "content_bound_review": true,
+    "corrected_cleaning_version": true,
+    "all_successful_pages_classified_from_scans": true,
+    "at_least_30_usable_body_pages": true,
+    "at_least_90_percent_confirmed_prose_usable": true,
+    "ten_deterministic_prose_pages_readable_in_order": true,
+    "no_systematic_false_hyphen_joining": true
+  },
+  "passed": true,
+  "status": "passed"
+}

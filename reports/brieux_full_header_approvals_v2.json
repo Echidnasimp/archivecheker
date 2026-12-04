@@ -1,0 +1,91 @@
+{
+  "ark": "bpt6k6209312q",
+  "corpus_sha256": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+  "reviewed_on": "2026-12-04",
+  "rules": [
+    {
+      "id": "brieux-running-title",
+      "kind": "exact_text",
+      "text": "Tunisie",
+      "position": "top",
+      "reviewed_pages": [
+        34,
+        48
+      ],
+      "reason": "Visually confirmed repeated running head above the prose; exact normalized boundary match only. The full-document frequency threshold must also be satisfied.",
+      "scan_evidence": [
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f34/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144363.8142536,
+          "content_type": "image/jpeg",
+          "sha256": "825626167b96775b0fbcbe329de6ca9cde7412f75dc798a0d2f5cd67b2cacc89",
+          "cache_body": ".cache/gallica/4e77547f79c6057137a8cae65a8f757044ab6fc1b18ee4de82544a019cc598fb.body"
+        },
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f48/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144377.8064256,
+          "content_type": "image/jpeg",
+          "sha256": "d7be67c8daf9349cc6a064e0a580a118ecac2be0f74897c661506d97834e406d",
+          "cache_body": ".cache/gallica/b2592b6b87889dda8c8f31e8d262d7f6cf6a3dbb59eac19f98a5c9cca7d8ba37.body"
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "brieux-running-arabes",
+      "kind": "exact_text",
+      "text": "Les Arabes",
+      "position": "top",
+      "reviewed_pages": [
+        49,
+        59
+      ],
+      "reason": "Visually confirmed repeated running head above the prose; exact normalized boundary match only. The full-document frequency threshold must also be satisfied.",
+      "scan_evidence": [
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f49/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144379.0377436,
+          "content_type": "image/jpeg",
+          "sha256": "06fa69915a3119086830cd3b14efd448f32e3c1e30d5d7ab3d4459d23b18c5cb",
+          "cache_body": ".cache/gallica/45a3e7e226282f1fa259d756e4a6b451b1bb9bdade3fa909bf73450279b5667b.body"
+        },
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f59/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144388.951245,
+          "content_type": "image/jpeg",
+          "sha256": "7e5d5a673ade6d2c287cb68a79cac3cfb80046cd1e8dfe0567b768ae9e2ebf85",
+          "cache_body": ".cache/gallica/1a0ae0ad2ea66c7d2791f1bba072f5c43f22c4b49e11fffede9eddab6cd15d8a.body"
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "brieux-matching-folio",
+      "kind": "page_number",
+      "position": "top",
+      "reviewed_pages": [
+        34,
+        48
+      ],
+      "reason": "Printed bottom folios are serialized before the body in ALTO on these reviewed pages. Remove only an isolated number matching the authoritative printed label in the first three nonempty OCR lines; never a body number.",
+      "scan_evidence": [
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f34/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144363.8142536,
+          "content_type": "image/jpeg",
+          "sha256": "825626167b96775b0fbcbe329de6ca9cde7412f75dc798a0d2f5cd67b2cacc89",
+          "cache_body": ".cache/gallica/4e77547f79c6057137a8cae65a8f757044ab6fc1b18ee4de82544a019cc598fb.body"
+        },
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f48/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144377.8064256,
+          "content_type": "image/jpeg",
+          "sha256": "d7be67c8daf9349cc6a064e0a580a118ecac2be0f74897c661506d97834e406d",
+          "cache_body": ".cache/gallica/b2592b6b87889dda8c8f31e8d262d7f6cf6a3dbb59eac19f98a5c9cca7d8ba37.body"
+        }
+      ],
+      "approved": true
+    }
+  ],
+  "limitations": "Only frequent visually approved exact running heads and matching folios are eligible. Chapter headings below the threshold and OCR-damaged variants remain. These approvals do not certify the cleaning pipeline."
+}

@@ -1,0 +1,14 @@
+{
+  "brieux": {
+    "raw_content_sha256": "370fe867111c54e038ec2213c4a146d13facc8b51df235bf4b014c6aef1df241",
+    "cleaned_content_sha256": "47df38b60a2cabc5b552192b1c85f1b6c50c91de08e424e98faab228b55a1daa",
+    "cleaning_version": "1br.3",
+    "review_method": "All pilot scans inspected; deterministic ten-page prose samples and contextual join samples manually read during this task."
+  },
+  "viollis": {
+    "raw_content_sha256": "d422e723f9cbfe30bf1eb7c42bde26b6b5314096ea1f8fba4f292f5e3ec13d83",
+    "cleaned_content_sha256": "bb7015e6bd4162cf193f16cfb5c451d562b4bec2e3ab0efdfe7e768a9d4c4be6",
+    "cleaning_version": "1br.3",
+    "review_method": "All pilot scans inspected; deterministic ten-page prose samples and contextual join samples manually read during this task."
+  }
+}

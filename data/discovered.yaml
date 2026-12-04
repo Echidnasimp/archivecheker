@@ -1,0 +1,414 @@
+query: (dc.title all "Tunisie" or dc.subject all "Tunisie") and dc.date >= "1881"
+  and dc.date <= "1939" and dc.type all "monographie"
+retrieved_at: '2026-12-01T15:38:30.373665+00:00'
+candidates:
+- ark: bpt6k6209312q
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k6209312q
+  title: Tunisie / par Brieux,...
+  authors:
+  - Brieux, Eugène (1858-1932). Auteur du texte
+  publication_date: '1912'
+  publication_year: 1912
+  publishers:
+  - les Arts graphiques (Vincennes)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3I-882
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects: []
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k103865f
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k103865f
+  title: La Tunisie / par H. Duveyrier
+  authors:
+  - Duveyrier, Henri (1840-1892). Auteur du texte
+  publication_date: '1881'
+  publication_year: 1881
+  publishers:
+  - Hachette (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3i-148
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Tunisie -- 19e siècle
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k112791m
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k112791m
+  title: La Tunisie / par J.-L. de Lanessan,...
+  authors:
+  - Lanessan, Jean-Louis de (1843-1919). Auteur du texte
+  publication_date: '1887'
+  publication_year: 1887
+  publishers:
+  - F. Alcan (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, O3i-243
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Tunisie -- 19e siècle
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k103413q
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k103413q
+  title: En Tunisie / par Albert de La Berge
+  authors:
+  - La Berge, Albert de (1845-1894). Auteur du texte
+  publication_date: '1881'
+  publication_year: 1881
+  publishers:
+  - Firmin-Didot (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Fonds du service reproduction, 8-O3i-149
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Colonies françaises -- Afrique
+  - Tunisie -- Histoire
+  - Tunisie
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k4802281g
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k4802281g
+  title: Notre Tunisie / Andrée Viollis
+  authors:
+  - Viollis, Andrée (1870-1950). Auteur du texte
+  publication_date: '1939'
+  publication_year: 1939
+  publishers:
+  - Gallimard (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3I-1166
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Tunisie
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k116607k
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k116607k
+  title: En Tunisie / Charles Simond
+  authors: []
+  publication_date: '1898'
+  publication_year: 1898
+  publishers:
+  - Plon (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-G-2705 (45)
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Tunisie
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k5806020j
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k5806020j
+  title: En Tunisie / par le docteur Paul Cohn,...
+  authors:
+  - Cohn, Paul (1872-1944). Auteur du texte
+  publication_date: '1914'
+  publication_year: 1914
+  publishers:
+  - '[s.n.] (Vienne)'
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3I-908
+  languages:
+  - fre
+  - français
+  rights:
+  - domaine public
+  - public domain
+  subjects: []
+  types:
+  - text
+  - monographie imprimée
+  - monographie imprimée
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k58125899
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k58125899
+  title: 'Tunisie : photographies exposées par le directeur du musée de Saint-Louis-de-Carthage'
+  authors:
+  - Delattre, Alfred-Louis (1850-1932). Auteur du texte
+  publication_date: '1892'
+  publication_year: 1892
+  publishers:
+  - Impr. rapide (Tunis)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3I-449 (7)
+  languages:
+  - fre
+  - français
+  rights:
+  - domaine public
+  - public domain
+  subjects: []
+  types:
+  - text
+  - monographie imprimée
+  - monographie imprimée
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k6529425z
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k6529425z
+  title: La Khroumirie et sa colonisation, par le Dr Henri Guérard,... et Émile Boutineau,...
+    / Tunisie
+  authors:
+  - Guérard, Henri. Auteur du texte
+  - Boutineau, Émile-Auguste. Auteur du texte
+  publication_date: '1892'
+  publication_year: 1892
+  publishers:
+  - A. Challamel (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3I-335
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects: []
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k1045398
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k1045398
+  title: En Tunisie, souvenirs de sept mois de campagne (3e édition) / par Dick de
+    Lonlay,...
+  authors:
+  - Lonlay, Dick de (1846-1893). Auteur du texte
+  publication_date: '1882'
+  publication_year: 1882
+  publishers:
+  - E. Dentu (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Fonds du service reproduction, 8-Lh4-1632
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Tunisie
+  - Tunisie -- 1881 (Expédition française)
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k27978g
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k27978g
+  title: 'La Tunisie : géographie, évènements de 1881, organisation politique et administrative,
+    organisation judiciaire, instruction publique, finances, armée, commerce, industrie,
+    travaux publics, système monétaire / par Amédée Rivière,... ; préface par M. Albert
+    Mailhe,...'
+  authors:
+  - Rivière, Amédée. Auteur du texte
+  publication_date: '1887'
+  publication_year: 1887
+  publishers:
+  - Challamel aîné (Paris)
+  institutions:
+  - Bibliothèque nationale de France
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Politique et gouvernement -- Tunisie
+  - Tunisie
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k58039852
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k58039852
+  title: 'En Tunisie : notes de voyage / A. Baudouin'
+  authors:
+  - Baudouin, A. (02). Auteur du texte
+  publication_date: '1900'
+  publication_year: 1900
+  publishers:
+  - impr. de Daloux (Baugé)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, O3I-526
+  languages:
+  - fre
+  - français
+  rights:
+  - domaine public
+  - public domain
+  subjects: []
+  types:
+  - text
+  - monographie imprimée
+  - monographie imprimée
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k5657673z
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k5657673z
+  title: La Tunisie, son passé et son avenir / par P.-H. Antichan
+  authors:
+  - Antichan, P. H.. Auteur du texte
+  publication_date: '1884'
+  publication_year: 1884
+  publishers:
+  - C. Delagrave (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3I-213
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Tunisie -- Histoire
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k5818775t
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k5818775t
+  title: 'La Tunisie : le christianisme & l''Islam dans l''Afrique septentrionale
+    / Marc Fournel'
+  authors:
+  - Fournel, Marc. Auteur du texte
+  publication_date: '1886'
+  publication_year: 1886
+  publishers:
+  - Challamel aîné (Paris)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, 8-O3I-234
+  languages:
+  - fre
+  - français
+  rights:
+  - domaine public
+  - public domain
+  subjects: []
+  types:
+  - text
+  - monographie imprimée
+  - monographie imprimée
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review
+- ark: bpt6k106534x
+  source_url: https://gallica.bnf.fr/ark:/12148/bpt6k106534x
+  title: La Tunisie, illustrée par l'auteur / Gaston Vuillier
+  authors:
+  - Vuillier, Gaston (1845-1915). Auteur du texte
+  publication_date: '1896'
+  publication_year: 1896
+  publishers:
+  - A. Mame et fils (Tours)
+  institutions:
+  - Bibliothèque nationale de France, département Philosophie, histoire, sciences
+    de l'homme, FOL-O3I-430
+  languages:
+  - fre
+  rights:
+  - domaine public
+  - public domain
+  subjects:
+  - Tunisie
+  types:
+  - text
+  - monographie imprimée
+  - printed monograph
+  page_count: null
+  indexed_text: null
+  decision: pending
+  reason: Needs manual relevance and prose review

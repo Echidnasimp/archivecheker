@@ -1,0 +1,101 @@
+{
+  "ark": "bpt6k6209312q",
+  "corpus_sha256": "9edd57e819ec210ea273815100778a30a3cd1c24fc1cc551f95e028c5ac81992",
+  "rules": [
+    {
+      "id": "brieux-title-0",
+      "kind": "text",
+      "position": "top",
+      "text": "Tunisie",
+      "approved": true,
+      "reviewed_pages": [
+        12,
+        18
+      ],
+      "reason": "Visually confirmed running heading in the upper scan margin; exact boundary-only match.",
+      "scan_evidence": [
+        {
+          "physical_page": 12,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f12/full/256,/0/native.jpg",
+          "sha256": "3b904f2b2a61ba39d059ce80eb89ff68d119a806c3b42588db071642a964c4fc"
+        },
+        {
+          "physical_page": 18,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f18/full/256,/0/native.jpg",
+          "sha256": "b6508fea24110910aecc4e1364de3a6dd744caf0d90ba3f3284a01a3639afa5f"
+        }
+      ]
+    },
+    {
+      "id": "brieux-title-1",
+      "kind": "text",
+      "position": "top",
+      "text": "Les Berbères",
+      "approved": true,
+      "reviewed_pages": [
+        13,
+        17
+      ],
+      "reason": "Visually confirmed running heading in the upper scan margin; exact boundary-only match.",
+      "scan_evidence": [
+        {
+          "physical_page": 13,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f13/full/256,/0/native.jpg",
+          "sha256": "710b7495135e5c2bdbb7f0061b177f2768961aa65ee09401eaa7bc68fcef3b04"
+        },
+        {
+          "physical_page": 17,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f17/full/256,/0/native.jpg",
+          "sha256": "06b136849684982089f3a01d5f25d911ff81899c8fa3608e8b0fd3884be59065"
+        }
+      ]
+    },
+    {
+      "id": "brieux-title-2",
+      "kind": "text",
+      "position": "top",
+      "text": "Les Arabes",
+      "approved": true,
+      "reviewed_pages": [
+        31,
+        33
+      ],
+      "reason": "Visually confirmed running heading in the upper scan margin; exact boundary-only match.",
+      "scan_evidence": [
+        {
+          "physical_page": 31,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f31/full/256,/0/native.jpg",
+          "sha256": "72fc3720a39d350ba8a5ca5da9950486c88a060dc09d98d30e7064294d6efd8c"
+        },
+        {
+          "physical_page": 33,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f33/full/256,/0/native.jpg",
+          "sha256": "735aa366b536a6317675f95673ad87d7b12831ad969345f5207e5cc774d4892a"
+        }
+      ]
+    },
+    {
+      "id": "brieux-folio-top",
+      "kind": "page_number",
+      "position": "top",
+      "approved": true,
+      "reviewed_pages": [
+        13,
+        18
+      ],
+      "reason": "Scan-confirmed folios, sometimes serialized before main body by ALTO; remove only boundary numerals matching the authoritative printed label."
+    },
+    {
+      "id": "brieux-folio-bottom",
+      "kind": "page_number",
+      "position": "bottom",
+      "approved": true,
+      "reviewed_pages": [
+        13,
+        18
+      ],
+      "reason": "Scan-confirmed folios, sometimes serialized before main body by ALTO; remove only boundary numerals matching the authoritative printed label."
+    }
+  ],
+  "review_method": "Manual visual scan approval, not automatic frequency-based approval."
+}

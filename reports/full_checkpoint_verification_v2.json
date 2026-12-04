@@ -1,0 +1,219 @@
+{
+  "verified_on": "2026-12-04",
+  "mode": "offline_read_only",
+  "runs": 2,
+  "exit_codes": [
+    1,
+    1
+  ],
+  "identical_output": true,
+  "watched_files_unchanged": true,
+  "watched_file_hashes": {
+    "reports/lanessan_full_scan_decisions_v2.json": "867dc96830bbe2a7720ed33b88e2367b6ad856ae43f898b8b9550535965a95ce",
+    "reports/viollis_full_gate_v2.json": "e6f281556cb28a063e8002dfa373181cb4cc8cb69ee0d72982db6c882a633e44",
+    "reports/lanessan_full_scan_provenance_v2.json": "3cd93c4ea56473ef16eb1584ca7357e1205673826b45bda36b4bf9d91f3bc9b7",
+    "reports/viollis_full_index_preflight_v2.json": "c7707e64c30e6204ecdf766d324ef617ef5967418cb308190243328cb9e07e2d",
+    "reports/lanessan_full_review_v2.json": "aab5f2201d6e06fd9e7724e3d3dd219bf8436e5bfec8812e08f3a27531ca8303",
+    "reports/brieux_full_classification_v2.json": "e86dbd31e5b8dfb8d6624f8d4141a37212f183e5e3d2c9918efe4c8a2ec7fdf2",
+    "reports/viollis_full_scan_provenance_v2.json": "82c8a3d028b097accd95878cdf0049f4a1884e0785b4207e1616086531f6f4b7",
+    "reports/lanessan_full_classification_v2.json": "41565af8ebea77eaa5eabcb25bf47c3ae4ca103aa1feb5867ec443c77bdfdb34",
+    "reports/lanessan_full_header_approvals_v2.json": "066b293e241b17bf9e3568498d74cdd83f407901f3846234a968fe76c1dbb258",
+    "reports/lanessan_full_index_preflight_v2.json": "b9107b7432c11b1f945a810db10fa079ccf6872665381729ef6a1938ce91f830",
+    "reports/viollis_full_review_v2.json": "d8583460eac8af44a15913c82f07912b6795eb3ab8db290ba97313247ae6cace",
+    "reports/viollis_full_scan_decisions_v2.json": "8e67c00da8ac46b15df57597e418c0e4afa666b3f4d86ded8b272cad71807f9f",
+    "reports/brieux_full_header_approvals_v2.json": "94e5a7ad8b541fb970749bb8f6f4a3313555fadc3e36bb454dda9974be190cb3",
+    "reports/brieux_full_scan_decisions_v2.json": "6a70e9ddbb7284c9206f39a3a07e11d15677aaae47a8e87779d9a71d03c9a82c",
+    "reports/brieux_full_review_v2.json": "6e859447dd41f8456356a68a6eea74bd846f28b0a1381b9f8ea45d12fb17d819",
+    "reports/brieux_full_scan_provenance_v2.json": "b0020522efad2afb197c6a461abb4323697595199bb09f568778fe1584c1f594",
+    "reports/brieux_full_index_preflight_v2.json": "5915382645ca34eb5781f2cbe0e226afbc3344bc3e9b071ef38e994a3fa5e05b",
+    "reports/brieux_full_gate_v2.json": "a09c647930017b35aa20f4301bc6e2d093da694c6cfea8d9064f0f4dcdfd6e41",
+    "reports/lanessan_full_gate_v2.json": "09171fede11c327a5a60294cdbbdaf7f8537dd2ced5f8cb5c52f1af6c81254fe",
+    "reports/viollis_full_header_approvals_v2.json": "5ef58ad4753e7498283337d8b328ec2709e142857b8c90bfe103ecd2ad388017",
+    "reports/viollis_full_classification_v2.json": "8c98a9d80458d42440c7a6a4cb54781f6803d0db1a208dfc40e71f16b378a98d",
+    "data/processed/full/brieux/corpus.jsonl": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+    "data/processed/full/lanessan/corpus.jsonl": "2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223",
+    "data/processed/full/viollis/corpus.jsonl": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+    "data/processed/full/brieux/run.json": "e9808594bfdff03cb43ebe05d59269e14def0eeb66486e9b952e200f926a7b38",
+    "data/processed/full/lanessan/run.json": "5356665808a2496d706770c43cf559679522ea62c9c4936145126a006324271d",
+    "data/processed/full/viollis/run.json": "89d3e63eea167b2d557406dc14d3a4e15b3f48496435d008a82db59f7d44f7b0"
+  },
+  "result": {
+    "documents": {
+      "brieux": {
+        "checkpoint_valid": true,
+        "corpus_sha256": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+        "excluded_count": 39,
+        "full_gate": {
+          "annotation_issues": [],
+          "ark": "bpt6k6209312q",
+          "classification_counts": {
+            "body_prose": 87,
+            "front_matter": 27,
+            "illustration_or_caption": 12
+          },
+          "confirmed_body_prose_pages": 87,
+          "corpus_sha256": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+          "deterministic_prose_sample": [
+            11,
+            23,
+            34,
+            48,
+            59,
+            71,
+            82,
+            94,
+            107,
+            117
+          ],
+          "gates": {
+            "all_successful_pages_classified_from_scans": true,
+            "at_least_30_usable_body_pages": true,
+            "at_least_90_percent_confirmed_prose_usable": true,
+            "content_bound_review": true,
+            "corrected_cleaning_version": true,
+            "no_systematic_false_hyphen_joining": true,
+            "physical_pages_accounted": true,
+            "ten_deterministic_prose_pages_readable_in_order": true,
+            "zero_unrecovered_api_failures": true
+          },
+          "passed": true,
+          "policy_version": "pilot-v2.0",
+          "prose_ocr_ratio": 1.0,
+          "requested_physical_pages": 126,
+          "status": "passed",
+          "successfully_retrieved_pages": 126,
+          "unaccounted_pages": [],
+          "unrecovered_api_failures": [],
+          "usable_body_prose_pages": 87
+        },
+        "physical_pages": 126,
+        "provisional_included_count": 87,
+        "removals": {
+          "ignored_approval_rules": [],
+          "minimum_boundary_pages": 9,
+          "removed_lines": {
+            "brieux-matching-folio": 68,
+            "brieux-running-arabes": 14,
+            "brieux-running-title": 39
+          }
+        }
+      },
+      "lanessan": {
+        "checkpoint_valid": true,
+        "corpus_sha256": "2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223",
+        "excluded_count": 15,
+        "full_gate": {
+          "annotation_issues": [],
+          "ark": "bpt6k112791m",
+          "classification_counts": {
+            "body_prose": 258,
+            "front_matter": 13,
+            "illustration_or_caption": 2
+          },
+          "confirmed_body_prose_pages": 258,
+          "corpus_sha256": "2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223",
+          "deterministic_prose_sample": [
+            5,
+            35,
+            63,
+            93,
+            121,
+            151,
+            180,
+            211,
+            240,
+            271
+          ],
+          "gates": {
+            "all_successful_pages_classified_from_scans": true,
+            "at_least_30_usable_body_pages": true,
+            "at_least_90_percent_confirmed_prose_usable": true,
+            "content_bound_review": true,
+            "corrected_cleaning_version": true,
+            "no_systematic_false_hyphen_joining": false,
+            "physical_pages_accounted": true,
+            "ten_deterministic_prose_pages_readable_in_order": true,
+            "zero_unrecovered_api_failures": true
+          },
+          "passed": false,
+          "policy_version": "pilot-v2.0",
+          "prose_ocr_ratio": 1.0,
+          "requested_physical_pages": 273,
+          "status": "not_passed",
+          "successfully_retrieved_pages": 273,
+          "unaccounted_pages": [],
+          "unrecovered_api_failures": [],
+          "usable_body_prose_pages": 258
+        },
+        "physical_pages": 273,
+        "provisional_included_count": 258,
+        "removals": {
+          "ignored_approval_rules": [],
+          "minimum_boundary_pages": 26,
+          "removed_lines": {
+            "lanessan-running-title": 101
+          }
+        }
+      },
+      "viollis": {
+        "checkpoint_valid": true,
+        "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+        "excluded_count": 29,
+        "full_gate": {
+          "annotation_issues": [],
+          "ark": "bpt6k4802281g",
+          "classification_counts": {
+            "body_prose": 197,
+            "front_matter": 28,
+            "illustration_or_caption": 1
+          },
+          "confirmed_body_prose_pages": 197,
+          "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+          "deterministic_prose_sample": [
+            17,
+            40,
+            62,
+            83,
+            105,
+            127,
+            149,
+            170,
+            192,
+            214
+          ],
+          "gates": {
+            "all_successful_pages_classified_from_scans": true,
+            "at_least_30_usable_body_pages": true,
+            "at_least_90_percent_confirmed_prose_usable": true,
+            "content_bound_review": true,
+            "corrected_cleaning_version": true,
+            "no_systematic_false_hyphen_joining": false,
+            "physical_pages_accounted": true,
+            "ten_deterministic_prose_pages_readable_in_order": true,
+            "zero_unrecovered_api_failures": true
+          },
+          "passed": false,
+          "policy_version": "pilot-v2.0",
+          "prose_ocr_ratio": 1.0,
+          "requested_physical_pages": 226,
+          "status": "not_passed",
+          "successfully_retrieved_pages": 226,
+          "unaccounted_pages": [],
+          "unrecovered_api_failures": [],
+          "usable_body_prose_pages": 197
+        },
+        "physical_pages": 226,
+        "provisional_included_count": 197,
+        "removals": {
+          "ignored_approval_rules": [],
+          "minimum_boundary_pages": 20,
+          "removed_lines": {
+            "viollis-matching-folio": 195,
+            "viollis-running-title": 84
+          }
+        }
+      }
+    },
+    "lock_eligible": false
+  }
+}

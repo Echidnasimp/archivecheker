@@ -1,0 +1,551 @@
+{
+  "ark": "bpt6k112791m",
+  "policy_version": "pilot-v2.0",
+  "corpus_sha256": "2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223",
+  "cleaning_version": "1br.3",
+  "raw_content_sha256": "c4ac12be5d17689ffb61eb781acb80b5dda2d4c25a8309543bd5d68aa83ca3ec",
+  "cleaned_content_sha256": "9438319f8c64b6ba92cd493dd28817857b3407bdb0c6d7eff611ba1a9d66ba94",
+  "reviewed_on": "2026-12-04",
+  "prose_checks": [
+    {
+      "physical_page": 5,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Opening geography chapter: the scan has a title block followed by single-column prose; OCR follows the geographic introduction. Isolated letter/punctuation errors remain.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f5/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329637.3846376,
+        "content_type": "image/jpeg",
+        "sha256": "4db8d495ef2813c0549fcb568efcd905e12e456fac474cc9e8d820a874edb9a6",
+        "cache_body": ".cache/gallica/97874917273b75988b32455be61300c2f978109c9cdcbb87070793f136fd4989.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 35,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Oasis sand accumulation and raised water sources: paragraph sequence matches the scan; continuous readable prose beneath the running head.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f35/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329667.7854044,
+        "content_type": "image/jpeg",
+        "sha256": "789affc798d803afc57071a1d0d50cc999f74a56bc8784a4d8e2977aa5515b7a",
+        "cache_body": ".cache/gallica/3ca1f4bb2d264fd98077ad5d9d2eecec950ccf5b235fc3f98dcdd8dfd6f04049.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 63,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Alfa exploitation followed by the Les Forêts subsection: order agrees with the scan. The fragment ne peutieJUe is an OCR error, not corrected.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f63/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329696.248546,
+        "content_type": "image/jpeg",
+        "sha256": "5180b176102996ce703d20c2b4a7caf653b70329dd53b8cbede2579773f4a965",
+        "cache_body": ".cache/gallica/bd89da5028165b7198d967b9657f853e913f68d4b456c9ac0080bd4f904a516c.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 93,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Chapter IV opens with European agriculture and purchases of land: title and paragraphs are in order. Colonial claims are source assertions.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f93/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329726.7163475,
+        "content_type": "image/jpeg",
+        "sha256": "7c707f4c9f7be5c5a27b1e3ad61205b79011280c9f8021af64f4eeb5e9224caa",
+        "cache_body": ".cache/gallica/d9b78852f4803abc26dccccbee1a52d0fcce12d61b35d39bebfb556b2f1792e4.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 121,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Land speculation and small ownership: the OCR follows the single-column paragraphs and change to the small proprietor discussion.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f121/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329754.4857724,
+        "content_type": "image/jpeg",
+        "sha256": "e6f954e2351f4fa827f9bf476f4f1893b397204c2f68ebfde6a59fdd2229db9c",
+        "cache_body": ".cache/gallica/f8d2832f572951c6c8335853f910b116d678b540a4920e2da5ee4f18b92697dc.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 151,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Debt, usury and jurisdiction: the opening continuation and subsequent paragraphs match the scan; no column interleaving.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f151/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329786.3373835,
+        "content_type": "image/jpeg",
+        "sha256": "05ad2248f28c0a32905339db0a7b6fd495ca41798e452a19c43cae4414e81ab0",
+        "cache_body": ".cache/gallica/7d49a6ec663eb239556b963984c36f4913d3803b82338dd672fdd9f47a8c6899.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 180,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Salt monopoly and special prices for fish/olive salting: readable paragraph progression; a few corrupted glyphs and residual broken words remain.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f180/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329815.555128,
+        "content_type": "image/jpeg",
+        "sha256": "f08b7350bde08e70e4e6e13952af8226af1692b818f5a038047385fe21156850",
+        "cache_body": ".cache/gallica/c5a6e1b039b33aad82413f587c1cf6c888dda9465339457934096ec70033738c.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 211,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Bizerte versus Malta and a proposed mixed military/commercial port: order is coherent; this page has conspicuous character errors near the lower half, but the argument remains readable.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f211/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329847.6294498,
+        "content_type": "image/jpeg",
+        "sha256": "74c941d6cac4bafdb1b44e732bcfbebda0dfccb20b87aaa023ad68bb5ad43ebe",
+        "cache_body": ".cache/gallica/8673cb3ddcab81f6a91e387dc04e9eef290c88d80c20f1408ce9debfbae212c9.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 240,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Tax farming and officials: the scan and OCR preserve paragraph order. Running title is badly recognized; body prose has occasional character errors.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f240/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329880.8063233,
+        "content_type": "image/jpeg",
+        "sha256": "7b52de42b3abf3d9da73707afa9cdb251a1b26b172a1b7e3f8cb8eee09a4971a",
+        "cache_body": ".cache/gallica/402fd62c0452a1fd430a19672749ea2d133d03c885c3e765f158e210e493257e.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 271,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Financial reforms, emission bank, currency and usury: both closing prose blocks appear in order; OCR retains errors such as pot-v. No spelling correction applied.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f271/full/256,/0/native.jpg",
+        "retrieved_unix": 1796329921.1454964,
+        "content_type": "image/jpeg",
+        "sha256": "0a29884faa5925524067fafd185c801bd2343ae0d066bdc839c6176016fe35dc",
+        "cache_body": ".cache/gallica/98e4eb3fce79eae6d8eae02b68a90b345410cebd39501d13a89a61fc1557b3ab.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    }
+  ],
+  "hyphenation": {
+    "cleaning_version": "1br.3",
+    "systematic_false_joining": true,
+    "notes": "Twenty deterministic applied joins reviewed. Targeted review of number compounds added where present. Failures are retained and block corpus locking; no individual words or archival bytes were changed.",
+    "examples": [
+      {
+        "physical_page": 3,
+        "raw": "édi- -\ntion",
+        "cleaned": "édition",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " -\nthèque scientifique internationale, avec figures dans le texte, 26 édi- -\ntion, caïtonné à l'anglaise.ù* 6 fr.\nLes Colonies françaises, par P. Gaffa",
+        "classification": "clearly_correct",
+        "reason": "Publisher advertisement refers to an edition; the break splits a single noun.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 15,
+        "raw": "civilisa- -\ntion",
+        "cleaned": "civilisation",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "sont effon- -\ndrées, à mesuré que les mœurs s'amollissaient et que la civilisa- -\ntion répandue jadis dans le pays par les' Romains allait en\ns'obscurcissan",
+        "classification": "clearly_correct",
+        "reason": "The discussion concerns the spread of civilisation, a single noun.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 30,
+        "raw": "les- -\nquels",
+        "cleaned": "lesquels",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "nt autre\nchose que des bosquets plus où moins vastes de dattiers sous les- -\nquels on fait souvent des cultures diverses dont nous parlerons\nultérieurem",
+        "classification": "clearly_correct",
+        "reason": "Relative pronoun referring to date-palm groves; a single word.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 47,
+        "raw": "lar- -\ngement",
+        "cleaned": "largement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "and nombre\ndes jardins échappe donc à cet impôt mais lé fisc retrouve lar- -\ngement son compte à l'aide des taxes multiples dont il frappe les\nfruits et ",
+        "classification": "clearly_correct",
+        "reason": "The fisc recovers its costs largement; the break splits the adverb.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 64,
+        "raw": "pro- -\nduire",
+        "cleaned": "produire",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "a sur- -\nface du sol. La partie de ces forêts actuellement capable de pro- -\nduire est évaluée par M. Lefèvre à cent vingt-quatre mille hectares,\ndont c",
+        "classification": "clearly_correct",
+        "reason": "Forest area capable of producing; a split infinitive.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 77,
+        "raw": "préoc- -\ncuper",
+        "cleaned": "préoccuper",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "INDIGÈNE\ndonc préférable, dans l'intérêt des finances du pays, 'de se préoc- -\ncuper d'abord des montagnes dont les broussailles sont suscep- -\ntibles de ",
+        "classification": "clearly_correct",
+        "reason": "Se préoccuper des montagnes: a single infinitive.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 91,
+        "raw": "desti- -\nnées",
+        "cleaned": "destinées",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "nt le mar- -\nché tunisien. Ils apportent non seulement les cotonnades desti- -\nnées à la confection des vêtements des indigènes, mais même les\ntapis et l",
+        "classification": "clearly_correct",
+        "reason": "Cotonnades destinées à confectionner les vêtements: a split participle.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 102,
+        "raw": "agri- -\ncoles",
+        "cleaned": "agricoles",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "s francs\npar jour. Je ne parle pas du prix de la journée des ouvriers agri- -\ncoles français, car il n'en existe pas encore. Les vignerons qu'on\ny rencon",
+        "classification": "clearly_correct",
+        "reason": "Ouvriers agricoles: a split adjective.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 114,
+        "raw": "déborde- -\nments",
+        "cleaned": "débordements",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "es et riches\nprairies, des terres à céréales rendues fécondes par les déborde- -\nments fréquents de la Medjerdah, et des coteaux où l'on a déjà\nplanté sur l",
+        "classification": "clearly_correct",
+        "reason": "Medjerdah flooding: a split noun.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 128,
+        "raw": "cinquante-\ncinq",
+        "cleaned": "cinquantecinq",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " qui varie de\ndeux à dix pour cent. La teneur totale ne dépasse guère cinquante-\ncinq pour cent. Ces minerais sont en général dépourvus de soufre\net de pho",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 140,
+        "raw": "ter- -\nmine",
+        "cleaned": "termine",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "serait guère\ninférieur à quatre millions. » Et la chambre de commerce ter- -\nmine par cette observation très judicieuse « Cet ensemble de\nfaits suffit ",
+        "classification": "clearly_correct",
+        "reason": "The chamber of commerce termine its observation; a split verb.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 152,
+        "raw": "cin- -\nquante",
+        "cleaned": "cinquante",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "francs, dont\nsix millions quatre cent quatre-vingt-un mille deux cent cin- -\nquante piastres versées, et l'établissement à Tunis d'une' suc- -\ncursale de",
+        "classification": "clearly_correct",
+        "reason": "The break cin/quante is within one number word, unlike a compound-number hyphen.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 164,
+        "raw": "altéra- -\ntions",
+        "cleaned": "altérations",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "s de parler.\nQuant à la perte 'résultant de l'usure des pièces et des altéra- -\ntions dont elles ont été l'objet, car nul n'ignore que les usuriers\nen tire",
+        "classification": "clearly_correct",
+        "reason": "Alterations of coins: a single noun.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 179,
+        "raw": "exclu- -\nsivement",
+        "cleaned": "exclusivement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "'achat,\nla fabrication et la vente du sel naturel ou artificiel, sont exclu- -\nsivement réservés au monopole dans toute l'étendue de la\nRégence ». Par l'arti",
+        "classification": "clearly_correct",
+        "reason": "Reserved exclusively to the monopoly: a split adverb.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 200,
+        "raw": "dé- -\npensées",
+        "cleaned": "dépensées",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "re d'années, et\nsans que des sommes extrêmement importantes aient été dé- -\npensées.\nCependant, tout le monde reconnaît la nécessité absolue de\nprocéder ",
+        "classification": "clearly_correct",
+        "reason": "Sommes dépensées: a split participle.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 218,
+        "raw": "amélio- -\nrations",
+        "cleaned": "améliorations",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "sse deman- -\ndent-ils très énergjquement, et non moins justement, des amélio- -\nrations qui faciliteraient les opérations maritimes. On leur\npromet une grand",
+        "classification": "clearly_correct",
+        "reason": "Requested improvements to maritime operations: a split noun.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 233,
+        "raw": "indus- -\ntrielle",
+        "cleaned": "industrielle",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "cèdent un\ntableau aussi fidèle que possible de la situation agricole, indus- -\ntrielle, financière et commerciale de la Tunisie. Sans autre préoc- -\ncupatio",
+        "classification": "clearly_correct",
+        "reason": "Situation agricole, industrielle et commerciale: a split adjective.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 246,
+        "raw": "cul- -\ntures",
+        "cleaned": "cultures",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "miers des\nMahsoulats ou du Dar-el-Jeld, il ne payera aucun droit. Les cul- -\ntures maraîchères, les vergers d'arbres fruitiers, sont presque\npartout sou",
+        "classification": "clearly_correct",
+        "reason": "Cultures maraîchères: a split noun.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 257,
+        "raw": "rem- -\nplir",
+        "cleaned": "remplir",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ure avec\nelle une sorte de concordat par lequel l'Etat s'engagerait à rem- -\nplir toutes les charges de cette administration en échange de ta `\nprise d",
+        "classification": "clearly_correct",
+        "reason": "State undertaking to remplir les charges: a split infinitive.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 271,
+        "raw": "mul- -\ntiplier",
+        "cleaned": "multiplier",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " Tunisie.\nPar les réformes que j'ai indiquées et qu'il serait aisé de mul- -\ntiplier encore, par l'exécution rapide d'un vaste programme de\ntravaux public",
+        "classification": "clearly_correct",
+        "reason": "Réformes qu’il serait aisé de multiplier: a split infinitive.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 49,
+        "raw": "soixante-\ndix",
+        "cleaned": "soixantedix",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "és habi- -\ntants de Soliman et de Nebeul qui avaient fait soixante ou soixante-\ndix kilomètres avec un petit âne pour venir vendre une douzaine\nde concom",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 74,
+        "raw": "quatre- -\nvingts",
+        "cleaned": "quatrevingts",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ment cou- -\nvertes de thuyas rabougris, ne dépassant guère soixante à quatre- -\nvingts centimètres de hauteur. A en juger par l'uniformité de la\ntaille un o",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 109,
+        "raw": "trente- -\nsix",
+        "cleaned": "trentesix",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "très\nbon état.\nA Sidi-Fatalah, se trouve un beau vignoble français de trente- -\nsix hectares. i!\nDans la vallée deMoraag, que la petite chaîne du Djebel-",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 118,
+        "raw": "trente- -\ncinq",
+        "cleaned": "trentecinq",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ctare pro- -\nduira au moins trente hectolitres de vin, valant environ trente- -\ncinq francs l'hectolitre, soit un revenu d'environ mille cinquante\nfrancs ",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 145,
+        "raw": "cinquante- -\ndeux",
+        "cleaned": "cinquantedeux",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " cent qua- -\nrante piastres; à Djerba, pour quatre-vingt-quinze mille cinquante- -\ndeux piastres à Monastir, pour quatre-vingt-dix mille deux cent\nquatre pia",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 164,
+        "raw": "vingt- -\nneuf",
+        "cleaned": "vingtneuf",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "tièrement\ndisparu. Dans ce chiffre, l'or figurerait pour vingt-cinq à vingt- -\nneuf millions de piastres et l'argent pour cinq millions et demi de\npiastr",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 169,
+        "raw": "quarante- -\ncinq",
+        "cleaned": "quarantecinq",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "n cavalier, doit\npayer non seulement l'impôt de capitation qui est de quarante- -\ncinq piastres un quart, mais encore dix pour cent de l'impôt au\nprofit du ",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 183,
+        "raw": "cinquante- -\nsix",
+        "cleaned": "cinquantesix",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "es dattes sont de\nqualité aligh ou bsser, le droit est de une piastre cinquante- -\nsix centièmes par charge (art. 28) -\nToute boutique de vente d'herbages e",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 236,
+        "raw": "vingt- -\ncinq",
+        "cleaned": "vingtcinq",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "or- -\ntées, elles payent encore à la sortie cinquante-six piastres ou vingt- -\ncinq francs pour deux cent cinquante-six kilos, ce qui est ïe poids\nordina",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      },
+      {
+        "physical_page": 263,
+        "raw": "soixante- -\nquinze",
+        "cleaned": "soixantequinze",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "nt trois cents\nfrancs a payé trente francs, plus soixante-deux francs soixante- -\nquinze centimes, c'est-à-dire, au total, quatre-vingt-douze francs\nsoixante-",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      }
+    ]
+  },
+  "systematic_unreadable_prose": false,
+  "reading_order_pass": true,
+  "hyphenation_pass": false
+}

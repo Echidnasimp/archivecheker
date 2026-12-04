@@ -1,0 +1,421 @@
+{
+  "ark": "bpt6k6209312q",
+  "policy_version": "pilot-v2.0",
+  "corpus_sha256": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+  "cleaning_version": "1br.3",
+  "raw_content_sha256": "9f7774980238a282535fe41d26ca9800ed470af8b1e8b70c4a644236f111f2e9",
+  "cleaned_content_sha256": "572bbdd262c9e37c313395ebc66fd3fb4ba91c082c186f710fd8e7d8655d9de6",
+  "reviewed_on": "2026-12-04",
+  "prose_checks": [
+    {
+      "physical_page": 11,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Opening uncle/nephew dialogue under the Les Berbères section: dialogue turns are in the same order as the scan; folio is serialized before the body.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f11/full/256,/0/native.jpg",
+        "retrieved_unix": 1796144342.1691802,
+        "content_type": "image/jpeg",
+        "sha256": "aed92c1d5ffef5493f5af528989944eff4361fd8a5f930a6a91f050ae08dbb1d",
+        "cache_body": ".cache/gallica/adfe59744decc014f318a948b9150bef240b0ba082b5f50afed11aeb1a607254.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 23,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Cultivable land, property and the uncle requesting attention: paragraphs and final dialogue turn agree with the scan.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f23/full/256,/0/native.jpg",
+        "retrieved_unix": 1796144353.034138,
+        "content_type": "image/jpeg",
+        "sha256": "8f2e809715aa7b363655be0c54a285ad9f4b9f23e0dee2058de137327b2c4f8e",
+        "cache_body": ".cache/gallica/e48e37661fc21066bd03f2a463c16e325fb9a422edb4f6fef5b6d817a2b523a6.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 34,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Roman empire, Arab arrival and Berber displacement: single-column text is readable and ordered. Historical/racial generalizations belong to the author.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f34/full/256,/0/native.jpg",
+        "retrieved_unix": 1796144363.8142536,
+        "content_type": "image/jpeg",
+        "sha256": "825626167b96775b0fbcbe329de6ca9cde7412f75dc798a0d2f5cd67b2cacc89",
+        "cache_body": ".cache/gallica/4e77547f79c6057137a8cae65a8f757044ab6fc1b18ee4de82544a019cc598fb.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 48,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Kahena narrative and battle: paragraphs match the scan; misen is a retained OCR word-spacing defect, not a reading-order failure.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f48/full/256,/0/native.jpg",
+        "retrieved_unix": 1796144377.8064256,
+        "content_type": "image/jpeg",
+        "sha256": "d7be67c8daf9349cc6a064e0a580a118ecac2be0f74897c661506d97834e406d",
+        "cache_body": ".cache/gallica/b2592b6b87889dda8c8f31e8d262d7f6cf6a3dbb59eac19f98a5c9cca7d8ba37.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 59,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Artillery history and cited manuscript: quoted passages follow the printed sequence; source historical claims have not been independently validated.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f59/full/256,/0/native.jpg",
+        "retrieved_unix": 1796144388.951245,
+        "content_type": "image/jpeg",
+        "sha256": "7e5d5a673ade6d2c287cb68a79cac3cfb80046cd1e8dfe0567b768ae9e2ebf85",
+        "cache_body": ".cache/gallica/1a0ae0ad2ea66c7d2791f1bba072f5c43f22c4b49e11fffede9eddab6cd15d8a.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 71,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Carthage letter and postscript on Virgil: the letter, P.S. and inset quotation remain in sequence.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f71/full/256,/0/native.jpg",
+        "retrieved_unix": 1796330759.4091346,
+        "content_type": "image/jpeg",
+        "sha256": "1bbe186df74b113829dd8095c2af98331ee0a4778e26b0066f7426e8cbafb5ed",
+        "cache_body": ".cache/gallica/6fd3e58dc7fbf84f05cb2bbe21192786d21ff87ab5d5c0a574e1e35614096b8e.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 82,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Roman water supply, aqueducts and five methods: prose, numbered list and Barrages subsection appear in order.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f82/full/256,/0/native.jpg",
+        "retrieved_unix": 1796330770.2224333,
+        "content_type": "image/jpeg",
+        "sha256": "c1f76022946f6891bb250199903fa4a11b7dd25413cf27fdea3ae071c173c428",
+        "cache_body": ".cache/gallica/5c37c8711a8d777fbb9abdd5cfdaa709084dca7fffb233839922791bb682dd56.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 94,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Kairouan, Kasbah and the French troops in October 1881: narrative and dialogue order agree with the scan.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f94/full/256,/0/native.jpg",
+        "retrieved_unix": 1796330781.9501703,
+        "content_type": "image/jpeg",
+        "sha256": "58558921336de5d481e705d38853e17a25bb2256f9e0d21ff4ca0d6d76130020",
+        "cache_body": ".cache/gallica/6398edc970a475976b1391aea553a62d522f63e35f1cb3e99e360f973465b7bb.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 107,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Tozeur irrigation and the cadous measure: continuous prose is readable. Bottom folio/signature is serialized near the top; body order is unaffected.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f107/full/256,/0/native.jpg",
+        "retrieved_unix": 1796330795.0448368,
+        "content_type": "image/jpeg",
+        "sha256": "1a2868661645f4e82533c0da5e226625690eb3a90388b42a45111dc9a2faf1f5",
+        "cache_body": ".cache/gallica/bd59687203e5fd55bddcf6edf661a3e54bbbfc1317e5b864244685dc81f44076.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 117,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Conclusion urging French settlement: paragraphs and FIN agree with the scan. Final line contains residual OCR noise and colonial exhortation is not endorsed.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f117/full/256,/0/native.jpg",
+        "retrieved_unix": 1796330805.1195676,
+        "content_type": "image/jpeg",
+        "sha256": "7bb49ce760bec2de9763cb11caf19e0b21dade0aab961f3cdeb8d03b94a3611a",
+        "cache_body": ".cache/gallica/8e939801f133373e121fbfe03a778c9018a61dd20663a02eb39e88ccb8511fec.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    }
+  ],
+  "hyphenation": {
+    "cleaning_version": "1br.3",
+    "systematic_false_joining": false,
+    "notes": "Twenty deterministic applied joins reviewed, including preserved demonstrative, reflexive and spatial compounds. No systematic false joining observed in this document’s reviewed evidence; this is not a guarantee of zero errors.",
+    "examples": [
+      {
+        "physical_page": 11,
+        "raw": "main- -\ntenant",
+        "cleaned": "maintenant",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ié ma promesse que depuis\nquinze jours je prépare notre voyage. C'est main- -\ntenant à ton tour de le préparer.\n— Comment cela ?",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, maintenant is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 23,
+        "raw": "sup- -\nportés",
+        "cleaned": "supportés",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "einte. Tu en jugeras\npar ce fait que parfois le terrain et les arbres sup- -\nportés par ce terrain n'ont pas le même propriétaire.\nL'oncle s'arrêta devan",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, supportés is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 24,
+        "raw": "celui- -\nlà",
+        "cleaned": "celui-là",
+        "operations": [
+          "preserve_grammatical_compound:1"
+        ],
+        "context": "ale en ce moment, je\nvais te donner tout de suite une explication sur celui- -\nlà. Si les Kabyles ont souvent et facilement, l'habitude\nde la parole en",
+        "classification": "clearly_correct",
+        "reason": "Demonstrative compound retains its lexical hyphen.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 27,
+        "raw": "eux- -\nmêmes",
+        "cleaned": "eux-mêmes",
+        "operations": [
+          "preserve_grammatical_compound:1"
+        ],
+        "context": "ur la vie quoti- -\ndienne ; ils ont été ainsi conduits à se gouverner eux- -\nmêmes et à exercer les uns sur les autres un contrôle\nde tous les instants.",
+        "classification": "clearly_correct",
+        "reason": "Reflexive compound retains its lexical hyphen.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 31,
+        "raw": "brusque- -\nment",
+        "cleaned": "brusquement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ier.\n— Compris, dit René.\nIl n'eut pas le temps d'ajouter un mot, car brusque- -\nment, une sursautante fusillade éclata près de lui.\nLes Arabes faisaient p",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, brusquement is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 40,
+        "raw": "recom- -\nmanda",
+        "cleaned": "recommanda",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": ", une telle confiance dans\nla générosité de l'émir Abou-Zékéria qu'il recom- -\nmanda ses filles au soin de ce prince. Saber, son\nesclave européen, les con",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, recommanda is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 41,
+        "raw": "con- -\nditions",
+        "cleaned": "conditions",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ils avaient fait pré- -\ncédemment et qu'ils refusaient de remplir les con- -\nditions qui leur avaient été imposées lors du siège de\nTripoli, Sidi Okba-Ibn",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, conditions is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 50,
+        "raw": "monu- -\nments",
+        "cleaned": "monuments",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "isons, de sorte qu'ils\ndétruisirent toute la beauté, tout l'éclat des monu- -\nments de Kairouan. Rien de ce que les princes",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, monuments is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 53,
+        "raw": "con- -\nséquences",
+        "cleaned": "conséquences",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "n témoignage de l'abri\nqu'elle y trouva et de l'espoir d'échapper aux con- -\nséquences de leur acte et à la vengeance du chef des\nOuerghemma.\nNous approchon",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, conséquences is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 57,
+        "raw": "tran- -\nquillement",
+        "cleaned": "tranquillement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ent dans un précipice.\n, Et l'historien qui raconte ces faits conclut tran- -\nquillement ;\nC'est ainsi que Ibn-Toumert affermit sa\npuissance; et en ce jour, i",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, tranquillement is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 67,
+        "raw": "euro- -\npéenne",
+        "cleaned": "européenne",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " voit un restaurant, un\nautre restaurant, une villa, une autre maison euro- -\npéenne, et au sommet de la colline, une chapelle et une\néglise catholique. M",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, européenne is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 71,
+        "raw": "apparte- -\nment",
+        "cleaned": "appartement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "éniciens, à la porte du\npalais, attendent que leur reine sorte de son apparte- -\nment, son superbe coursier, sur Inquel brille un harnais\nd'or et une houss",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, appartement is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 79,
+        "raw": "machi- -\nnerie",
+        "cleaned": "machinerie",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "sont, comme on l'a dit,\nencore debout ; les ouvertures destinées à la machi- -\nnerie restent béantes ; l'arrière scène, les coulisses,\nsubsistent partiell",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, machinerie is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 83,
+        "raw": "comparti- -\nments",
+        "cleaned": "compartiments",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": ". L'une, plus vaste et\nplacée le long de la rivière, était divisée en comparti- -\nments étagés, séparés par un mur dans lequel des\nvannes permettaient à l'ea",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, compartiments is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 84,
+        "raw": "ren- -\ncontre",
+        "cleaned": "rencontre",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "rotègent les berges,\nla rivière poursuit sa course jusqu'à ce qu'elle ren- -\ncontre, à son débouché dans la plaine, une grande et\ndernière digue, qui gar",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, rencontre is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 90,
+        "raw": "fon- -\ndation",
+        "cleaned": "fondation",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": ". En 667.\n— Et la légende ?\n- La légende se rapporte précisément à la fon- -\ndation de la ville. Et la voici :\nLes historiens disent qu'Okba ayant fait c",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, fondation is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 92,
+        "raw": "com- -\nporte",
+        "cleaned": "comporte",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "core une petite histoire.\nAinsi que tu l'as vu à Alger, toute Mosquée com- -\nporte, creusée dans le mur, une sorte de niche nommée\nMikrab ou Kibla et qu",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, comporte is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 101,
+        "raw": "au- -\ndessous",
+        "cleaned": "au-dessous",
+        "operations": [
+          "preserve_grammatical_compound:1"
+        ],
+        "context": "la verdure, la vie.\nLa voie court sur le flanc de la colline et c'est au- -\ndessous de soi que l'on contemple l'enchantement des\npalmes effilées.\n- -Nous",
+        "classification": "clearly_correct",
+        "reason": "Spatial compound retains its lexical hyphen.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 108,
+        "raw": "proprié- -\ntaires",
+        "cleaned": "propriétaires",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "Tunisie\n— 104 —\nà la stérilité et à la désolation parce que leurs proprié- -\ntaires dans le besoin avaient vendu à d'autres le\nliquide précieux sans lequ",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, propriétaires is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 116,
+        "raw": "culti- -\nvateurs",
+        "cleaned": "cultivateurs",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "quent de la faire aimer.\nIl faut la faire connaître aux ouvriers, aux culti- -\nvateurs et aux jeunes bourgeois.\nL'ouvrier trouvera en Tunisie une existence ",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, cultivateurs is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      }
+    ]
+  },
+  "systematic_unreadable_prose": false,
+  "reading_order_pass": true,
+  "hyphenation_pass": true
+}

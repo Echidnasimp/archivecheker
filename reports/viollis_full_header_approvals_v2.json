@@ -1,0 +1,63 @@
+{
+  "ark": "bpt6k4802281g",
+  "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+  "reviewed_on": "2026-12-04",
+  "rules": [
+    {
+      "id": "viollis-running-title",
+      "kind": "exact_text",
+      "text": "NOTRE TUNISIE",
+      "position": "top",
+      "reviewed_pages": [
+        40,
+        62
+      ],
+      "reason": "Visually confirmed repeated running head above the prose; exact normalized boundary match only. The full-document frequency threshold must also be satisfied.",
+      "scan_evidence": [
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f40/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144434.6275632,
+          "content_type": "image/jpeg",
+          "sha256": "ff67304701ec72fea5eb37660143cef3a6dfebfe0d9595d300590a9d78e5e549",
+          "cache_body": ".cache/gallica/aaeca012ac188b818d971e730b4e853f8ef13a32d9cd42fa084a86527912d250.body"
+        },
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f62/full/256,/0/native.jpg",
+          "retrieved_unix": 1796333056.0018644,
+          "content_type": "image/jpeg",
+          "sha256": "20cb8e46f3de81bc5066ff80c78036ed38dd1400e43ae651ba75d0d1cd0c035d",
+          "cache_body": ".cache/gallica/4dcae72166841dfa05f6c9e256a7e8a411c3cd0833cf77c475a59cf28acb8868.body"
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "viollis-matching-folio",
+      "kind": "page_number",
+      "position": "top",
+      "reviewed_pages": [
+        40,
+        62
+      ],
+      "reason": "Printed bottom folios are serialized before the body in ALTO on these reviewed pages. Remove only an isolated number matching the authoritative printed label in the first three nonempty OCR lines; never a body number.",
+      "scan_evidence": [
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f40/full/256,/0/native.jpg",
+          "retrieved_unix": 1796144434.6275632,
+          "content_type": "image/jpeg",
+          "sha256": "ff67304701ec72fea5eb37660143cef3a6dfebfe0d9595d300590a9d78e5e549",
+          "cache_body": ".cache/gallica/aaeca012ac188b818d971e730b4e853f8ef13a32d9cd42fa084a86527912d250.body"
+        },
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f62/full/256,/0/native.jpg",
+          "retrieved_unix": 1796333056.0018644,
+          "content_type": "image/jpeg",
+          "sha256": "20cb8e46f3de81bc5066ff80c78036ed38dd1400e43ae651ba75d0d1cd0c035d",
+          "cache_body": ".cache/gallica/4dcae72166841dfa05f6c9e256a7e8a411c3cd0833cf77c475a59cf28acb8868.body"
+        }
+      ],
+      "approved": true
+    }
+  ],
+  "limitations": "Only frequent visually approved exact running heads and matching folios are eligible. Chapter headings below the threshold and OCR-damaged variants remain. These approvals do not certify the cleaning pipeline."
+}

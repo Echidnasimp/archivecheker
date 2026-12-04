@@ -1,0 +1,20 @@
+{
+  "ark": "bpt6k112791m",
+  "corpus_sha256": "2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223",
+  "physical_pages": 273,
+  "included_count": 258,
+  "excluded_count": 15,
+  "partition_pass": true,
+  "archival_bytes_unchanged": true,
+  "removal_statistics": {
+    "minimum_boundary_pages": 26,
+    "removed_lines": {
+      "lanessan-running-title": 101
+    },
+    "ignored_approval_rules": []
+  },
+  "status": "structural_preflight_only_not_locked",
+  "quality_gate_pass": false,
+  "preview_path": ".cache/phase1br/lanessan_index_preflight.json",
+  "preview_sha256": "f1143c3dcf638c122e2fe848b8e0503d903ba41dbd0c69df92f866ebc02610e2"
+}

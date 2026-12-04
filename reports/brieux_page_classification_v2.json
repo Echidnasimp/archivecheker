@@ -1,0 +1,1028 @@
+{
+  "policy_version": "pilot-v2.0",
+  "ark": "bpt6k6209312q",
+  "body_start_page": 11,
+  "corpus_sha256": "c032baa52b4da44b00f6adbec05152e7c7a5c83bd4dabd620d0de2bc0e1a107d",
+  "pages": [
+    {
+      "physical_page": 1,
+      "printed_page_label": "plat supérieur",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f1",
+      "category": "front_matter",
+      "subtype": "cover",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Bound illustrated cover; no body prose",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f1/full/256,/0/native.jpg",
+        "sha256": "ec3af41de2369e952ecd3b319b60b845df288321140bcd62764eb8fc37828268",
+        "retrieved_unix": 1796144331.8492656,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 2,
+      "printed_page_label": "contreplat sup",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f2",
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Decorative armorial endpaper; no body prose",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f2/full/256,/0/native.jpg",
+        "sha256": "b283b72edf2f69cacedb435470a5fa9e6b2041cec518955bc17e6dd05c65c6da",
+        "retrieved_unix": 1796144332.9376516,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 3,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f3",
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Decorative armorial endpaper; no body prose",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f3/full/256,/0/native.jpg",
+        "sha256": "c82f414ebbeddea1685c3bb53ac4b762465aa1015728dbca05aa7f9fcbec75c2",
+        "retrieved_unix": 1796144333.983412,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 4,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f4",
+      "category": "front_matter",
+      "subtype": "publisher_advertisement",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Publisher collection/price catalogue, not the historical narrative",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f4/full/256,/0/native.jpg",
+        "sha256": "30731bc52de4b95c9c9f3cc67eec5a773759999d275fdf911eff9227ed047d1a",
+        "retrieved_unix": 1796144335.0428944,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 5,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f5",
+      "category": "front_matter",
+      "subtype": "half_title",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Half-title and library marks",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f5/full/256,/0/native.jpg",
+        "sha256": "2692654e954438419398bdad635465db476f7c06e5c26972c7c2f658dccdb555",
+        "retrieved_unix": 1796144336.2709546,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 6,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f6",
+      "category": "front_matter",
+      "subtype": "series_list",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "List of series titles, not narrative prose",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f6/full/256,/0/native.jpg",
+        "sha256": "d8282c33fc43e68a02e9a3dc1bd44b39877aace433c7aabd6b60eae3d533eb0b",
+        "retrieved_unix": 1796144337.1309257,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 7,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f7",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Scan visibly blank before body",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f7/full/256,/0/native.jpg",
+        "sha256": "326e3b57055f706f02d3203d89b9e50a9ceba87d527632f6bfc82b6fea6ac9fc",
+        "retrieved_unix": 1796144337.9907348,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 8,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f8",
+      "category": "illustration_or_caption",
+      "subtype": "plate_and_caption",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Colour mosque plate with caption; scan contains no continuous body-prose block",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f8/full/256,/0/native.jpg",
+        "sha256": "700fb3581fa560d413134684d276bcdc5eb6930539211b399b70ec075f2e3612",
+        "retrieved_unix": 1796144338.851342,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 9,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f9",
+      "category": "front_matter",
+      "subtype": "title_page",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Decorative title, author and publisher page",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f9/full/256,/0/native.jpg",
+        "sha256": "3cd9dc327cb907fcf5b356252f2dd2d95cf1176ebbb3d7080a3fa0730ce1edb9",
+        "retrieved_unix": 1796144339.9593966,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 10,
+      "printed_page_label": "6",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f10",
+      "category": "illustration_or_caption",
+      "subtype": "map",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Map of Tunisia with labels; scan contains no continuous body-prose block",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f10/full/256,/0/native.jpg",
+        "sha256": "cd08407334a7adc98710a8f5d94d4eeb4785149a6d0b2cf0ba866c6f5e17b36f",
+        "retrieved_unix": 1796144340.9808688,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 11,
+      "printed_page_label": "7",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f11",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f11/full/256,/0/native.jpg",
+        "sha256": "aed92c1d5ffef5493f5af528989944eff4361fd8a5f930a6a91f050ae08dbb1d",
+        "retrieved_unix": 1796144342.1691802,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 12,
+      "printed_page_label": "8",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f12",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f12/full/256,/0/native.jpg",
+        "sha256": "3b904f2b2a61ba39d059ce80eb89ff68d119a806c3b42588db071642a964c4fc",
+        "retrieved_unix": 1796144343.152071,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 13,
+      "printed_page_label": "9",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f13",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f13/full/256,/0/native.jpg",
+        "sha256": "710b7495135e5c2bdbb7f0061b177f2768961aa65ee09401eaa7bc68fcef3b04",
+        "retrieved_unix": 1796144343.7725258,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 14,
+      "printed_page_label": "10",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f14",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f14/full/256,/0/native.jpg",
+        "sha256": "729d2411356d787e86c5180ff375af9b299d0033aedaf1360cf650c35769649c",
+        "retrieved_unix": 1796144344.8221383,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 15,
+      "printed_page_label": "11",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f15",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Scan visibly blank after body begins; not a missing-prose inference from OCR",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f15/full/256,/0/native.jpg",
+        "sha256": "e17ab5300227f9a4b738cd17df8900e7cc9d0fc83f3217241e1c062c2cbfc7bc",
+        "retrieved_unix": 1796144208.9673438,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 16,
+      "printed_page_label": "12",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f16",
+      "category": "illustration_or_caption",
+      "subtype": "plate_and_caption",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Colour cavalier plate and caption; scan contains no continuous body-prose block",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f16/full/256,/0/native.jpg",
+        "sha256": "7d387c7bdc6eb5b94460f0d99b6be1873d76f1c386e3d96a5a0cea10a9fa7ddf",
+        "retrieved_unix": 1796144346.101504,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 17,
+      "printed_page_label": "13",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f17",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f17/full/256,/0/native.jpg",
+        "sha256": "06b136849684982089f3a01d5f25d911ff81899c8fa3608e8b0fd3884be59065",
+        "retrieved_unix": 1796144346.8199809,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 18,
+      "printed_page_label": "14",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f18",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f18/full/256,/0/native.jpg",
+        "sha256": "b6508fea24110910aecc4e1364de3a6dd744caf0d90ba3f3284a01a3639afa5f",
+        "retrieved_unix": 1796144347.8218534,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 19,
+      "printed_page_label": "15",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f19",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f19/full/256,/0/native.jpg",
+        "sha256": "77b3b38c913a3aa56c15581ea3f2fe1aeb19c0f68ce938f91f2a9367df8767b4",
+        "retrieved_unix": 1796144348.8736918,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 20,
+      "printed_page_label": "16",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f20",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f20/full/256,/0/native.jpg",
+        "sha256": "3ec3e8961ce83cba35fcee45faa27ebb0ee27f0b237d3025006d4d7b6bd2a93f",
+        "retrieved_unix": 1796144349.7878377,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 21,
+      "printed_page_label": "17",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f21",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f21/full/256,/0/native.jpg",
+        "sha256": "4033ecf93f0e8ae07435b6cea36d68dbcebf1e31ab048f96caaca707fcfcfe8d",
+        "retrieved_unix": 1796144350.8936837,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 22,
+      "printed_page_label": "18",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f22",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f22/full/256,/0/native.jpg",
+        "sha256": "de5aa4100d57862ff044b3737b19e0a5616e95e3ad355635ab7778330e94a6dd",
+        "retrieved_unix": 1796144351.8790138,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 23,
+      "printed_page_label": "19",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f23",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f23/full/256,/0/native.jpg",
+        "sha256": "8f2e809715aa7b363655be0c54a285ad9f4b9f23e0dee2058de137327b2c4f8e",
+        "retrieved_unix": 1796144353.034138,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 24,
+      "printed_page_label": "20",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f24",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f24/full/256,/0/native.jpg",
+        "sha256": "f515e558e4f3d2ec294ae64cf51bc91f1bd9f9ae2cee5bcdc54c5c8ee54c4928",
+        "retrieved_unix": 1796144353.9002552,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 25,
+      "printed_page_label": "21",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f25",
+      "category": "illustration_or_caption",
+      "subtype": "plate_and_caption",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Landscape plate of townscape with caption; scan contains no continuous body-prose block",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f25/full/256,/0/native.jpg",
+        "sha256": "6bb81e44d3c1e69fefd0481449cb97349aa1858ba20e5c4ebd2100605be2a200",
+        "retrieved_unix": 1796144355.0092854,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 26,
+      "printed_page_label": "22",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f26",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Scan visibly blank after body begins; not a missing-prose inference from OCR",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f26/full/256,/0/native.jpg",
+        "sha256": "af669550540de9a3302a21cbd6acbec64c2eb26435507266ddf217d2b3e9d926",
+        "retrieved_unix": 1796144355.8845932,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 27,
+      "printed_page_label": "23",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f27",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f27/full/256,/0/native.jpg",
+        "sha256": "9b1384981d75f63a7fa9ceee6f726211df6df24b0b9882b6648c4d81e93635e1",
+        "retrieved_unix": 1796144357.036086,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 28,
+      "printed_page_label": "24",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f28",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f28/full/256,/0/native.jpg",
+        "sha256": "300429767ff709e0949ee08b322af38bdff2b83ab049827a01ae385089081665",
+        "retrieved_unix": 1796144357.8986745,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 29,
+      "printed_page_label": "25",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f29",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f29/full/256,/0/native.jpg",
+        "sha256": "025822ab782f00806a64604345a052add06828f9ade8f576e36431c39dfd47f5",
+        "retrieved_unix": 1796144358.8806243,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 30,
+      "printed_page_label": "26",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f30",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f30/full/256,/0/native.jpg",
+        "sha256": "e7ff09f05a9d021fa6245d475d405a5707b38ea9057e9d9be3b4a64f20140d27",
+        "retrieved_unix": 1796144359.8342977,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 31,
+      "printed_page_label": "27",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f31",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f31/full/256,/0/native.jpg",
+        "sha256": "72fc3720a39d350ba8a5ca5da9950486c88a060dc09d98d30e7064294d6efd8c",
+        "retrieved_unix": 1796144361.093723,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 32,
+      "printed_page_label": "28",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f32",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f32/full/256,/0/native.jpg",
+        "sha256": "e0a918d5a38d0bd514de294349dc2ae6e5420676aa7c5294181b2e61a9950920",
+        "retrieved_unix": 1796144362.0677714,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 33,
+      "printed_page_label": "29",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f33",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f33/full/256,/0/native.jpg",
+        "sha256": "735aa366b536a6317675f95673ad87d7b12831ad969345f5207e5cc774d4892a",
+        "retrieved_unix": 1796144362.9363232,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 34,
+      "printed_page_label": "30",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f34",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f34/full/256,/0/native.jpg",
+        "sha256": "825626167b96775b0fbcbe329de6ca9cde7412f75dc798a0d2f5cd67b2cacc89",
+        "retrieved_unix": 1796144363.8142536,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 35,
+      "printed_page_label": "31",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f35",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Scan visibly blank after body begins; not a missing-prose inference from OCR",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f35/full/256,/0/native.jpg",
+        "sha256": "062ec66d1203d9f123414c72231c8c085b9a073ce151b3d81c320423f45d9e0d",
+        "retrieved_unix": 1796144364.8928947,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 36,
+      "printed_page_label": "32",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f36",
+      "category": "illustration_or_caption",
+      "subtype": "plate_and_caption",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Colour street scene plate with caption; scan contains no continuous body-prose block",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f36/full/256,/0/native.jpg",
+        "sha256": "a83463c83d224a7286fc9460307b4e62b5bdf09ea634986e81eac08777198143",
+        "retrieved_unix": 1796144365.8853707,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 37,
+      "printed_page_label": "33",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f37",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f37/full/256,/0/native.jpg",
+        "sha256": "5ceec7be53562cf6fba2908bdc6ab0435b25f373d4a7f79754adff10c58eb5ee",
+        "retrieved_unix": 1796144367.2368724,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 38,
+      "printed_page_label": "34",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f38",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f38/full/256,/0/native.jpg",
+        "sha256": "b4ce38305489a0f0b9e2c56ca764ba71274d5d1ed5304089433431d5778c18d4",
+        "retrieved_unix": 1796144368.2203722,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 39,
+      "printed_page_label": "35",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f39",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f39/full/256,/0/native.jpg",
+        "sha256": "8198f942c3c5ac1b45e254e6c13c33888013dc1967ad918cfce0430465487c23",
+        "retrieved_unix": 1796144368.992994,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 40,
+      "printed_page_label": "36",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f40",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f40/full/256,/0/native.jpg",
+        "sha256": "eefa3267f44ced1491686136327d13bbae83e79fbcd489fbe3a5821bee889bfc",
+        "retrieved_unix": 1796144369.9399052,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 41,
+      "printed_page_label": "37",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f41",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f41/full/256,/0/native.jpg",
+        "sha256": "fba14664cba8316e03b417af1b7682e4150415c2127b887a0df5f72ac21d7560",
+        "retrieved_unix": 1796144370.9240704,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 42,
+      "printed_page_label": "38",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f42",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f42/full/256,/0/native.jpg",
+        "sha256": "ef5e1ca3cbb7e1928be5b5d60876def363ca86bf354b0d27b147f9258a15b0cc",
+        "retrieved_unix": 1796144372.0761015,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 43,
+      "printed_page_label": "39",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f43",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f43/full/256,/0/native.jpg",
+        "sha256": "1d752a139c2dcd6672917e410a36daf730c27d43d8755ee9d098272fd661e6a7",
+        "retrieved_unix": 1796144373.1358263,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 44,
+      "printed_page_label": "40",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f44",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f44/full/256,/0/native.jpg",
+        "sha256": "57c3d268a62334b46178b1a731386113ac3ed78fe2253e59ac5aec781d47535a",
+        "retrieved_unix": 1796144374.1185827,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 45,
+      "printed_page_label": "41",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f45",
+      "category": "illustration_or_caption",
+      "subtype": "plate_and_caption",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Colour street/building scene plate with caption; scan contains no continuous body-prose block",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f45/full/256,/0/native.jpg",
+        "sha256": "89cabf9ece914ec7060f73f66e4aaaff5231389e2c32a5f09263933c384c9bfb",
+        "retrieved_unix": 1796144374.946284,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 46,
+      "printed_page_label": "42",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f46",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Scan visibly blank after body begins; not a missing-prose inference from OCR",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f46/full/256,/0/native.jpg",
+        "sha256": "a802d7336bf9659b3d98dd9ded3fab4f1301f694e7e13251d2bc5f7fdfb6b20f",
+        "retrieved_unix": 1796144375.772577,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 47,
+      "printed_page_label": "43",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f47",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f47/full/256,/0/native.jpg",
+        "sha256": "985ac51fcae1ec320da9455dfc2f09e4802540c403397f8ca541fe4bb0d94ef0",
+        "retrieved_unix": 1796144376.9819665,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 48,
+      "printed_page_label": "44",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f48",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f48/full/256,/0/native.jpg",
+        "sha256": "d7be67c8daf9349cc6a064e0a580a118ecac2be0f74897c661506d97834e406d",
+        "retrieved_unix": 1796144377.8064256,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 49,
+      "printed_page_label": "45",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f49",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f49/full/256,/0/native.jpg",
+        "sha256": "06fa69915a3119086830cd3b14efd448f32e3c1e30d5d7ab3d4459d23b18c5cb",
+        "retrieved_unix": 1796144379.0377436,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 50,
+      "printed_page_label": "46",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f50",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f50/full/256,/0/native.jpg",
+        "sha256": "75f2998a501e3ca8596996105314d65af71d2dccc7c59a592bde6fccef0a7ce8",
+        "retrieved_unix": 1796144380.018417,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 51,
+      "printed_page_label": "47",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f51",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f51/full/256,/0/native.jpg",
+        "sha256": "8f54ee1ada44341503c20238bb1039b36ab03ea01cdd5055d56478b0efadc487",
+        "retrieved_unix": 1796144380.9935164,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 52,
+      "printed_page_label": "48",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f52",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f52/full/256,/0/native.jpg",
+        "sha256": "0f06e78d2633d2a50c899dc0204f0a16d3d13c63b8e63606fe324e2b605881d1",
+        "retrieved_unix": 1796144381.982903,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 53,
+      "printed_page_label": "49",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f53",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f53/full/256,/0/native.jpg",
+        "sha256": "59168b93c22685b19c2aa67a51e25e771ab3ed854589208069a4cc0ac786e0e0",
+        "retrieved_unix": 1796144382.8260078,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 54,
+      "printed_page_label": "50",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f54",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f54/full/256,/0/native.jpg",
+        "sha256": "b99f710fd8048c3fbcffec8765fdf37d4503047de0206880f47c380b834983da",
+        "retrieved_unix": 1796144383.9959095,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 55,
+      "printed_page_label": "51",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f55",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Scan visibly blank after body begins; not a missing-prose inference from OCR",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f55/full/256,/0/native.jpg",
+        "sha256": "c0a83808e26848307582309f4480e426addb9af97263c9a1069b9b20b87d2828",
+        "retrieved_unix": 1796144384.9304929,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 56,
+      "printed_page_label": "52",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f56",
+      "category": "illustration_or_caption",
+      "subtype": "plate_and_caption",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Landscape plate of ruins with caption; scan contains no continuous body-prose block",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f56/full/256,/0/native.jpg",
+        "sha256": "c1c71631cf668f2eeb97eadf966d4a56edbfb170a930a24caf361044569b68a2",
+        "retrieved_unix": 1796144385.9171576,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 57,
+      "printed_page_label": "53",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f57",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f57/full/256,/0/native.jpg",
+        "sha256": "c6ebe37277336a13d7af37dc46585125e6b786b76382e493b483287de419f2cf",
+        "retrieved_unix": 1796144386.774637,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 58,
+      "printed_page_label": "54",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f58",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f58/full/256,/0/native.jpg",
+        "sha256": "073e65cb0541e790fd9ed2bc8872e6e0c97fd5814f1a1ac29f9a7b36daf700cf",
+        "retrieved_unix": 1796144387.8801165,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 59,
+      "printed_page_label": "55",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f59",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f59/full/256,/0/native.jpg",
+        "sha256": "7e5d5a673ade6d2c287cb68a79cac3cfb80046cd1e8dfe0567b768ae9e2ebf85",
+        "retrieved_unix": 1796144388.951245,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    },
+    {
+      "physical_page": 60,
+      "printed_page_label": "56",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f60",
+      "category": "body_prose",
+      "subtype": "narrative_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed IIIF scan shows continuous single-column prose/dialogue; no missing prose block apparent",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f60/full/256,/0/native.jpg",
+        "sha256": "a99b8e254c9a23688a0a0660c58cc359a2ed0435bac925dbad6ffc756c1febaf",
+        "retrieved_unix": 1796144390.093056,
+        "method": "Manual visual inspection of IIIF scan in lossless contact sheet"
+      }
+    }
+  ]
+}

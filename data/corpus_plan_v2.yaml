@@ -1,0 +1,39 @@
+policy_version: pilot-v2.0
+note: This is an execution plan, not a locked corpus manifest or a completeness claim.
+combined_output: data/processed/full
+pilots:
+  - ark: bpt6k6209312q
+    corpus: data/processed/pilot_v2_final/brieux/corpus.jsonl
+    annotations: reports/brieux_classification_v2_final.json
+    review: reports/brieux_review_v2_final.json
+    run: data/processed/pilot_v2_final/brieux/run.json
+  - ark: bpt6k4802281g
+    corpus: data/processed/pilot_v2_final/viollis/corpus.jsonl
+    annotations: reports/viollis_classification_v2_final.json
+    review: reports/viollis_review_v2_final.json
+    run: data/processed/pilot_v2_final/viollis/run.json
+documents:
+  - corpus_id: tae-lanessan-1887
+    ark: bpt6k112791m
+    output: data/processed/full/lanessan
+    annotations: reports/lanessan_full_classification_v2.json
+    approvals: reports/lanessan_full_header_approvals_v2.json
+    review: reports/lanessan_full_review_v2.json
+    perspective_source_type: French published agricultural, economic and political commentary on early protectorate Tunisia.
+    limitations: Colonial framing; French published perspective; historical statistics and proper names require scan verification; not balanced Tunisian coverage.
+  - corpus_id: tae-brieux-1912
+    ark: bpt6k6209312q
+    output: data/processed/full/brieux
+    annotations: reports/brieux_full_classification_v2.json
+    approvals: reports/brieux_full_header_approvals_v2.json
+    review: reports/brieux_full_review_v2.json
+    perspective_source_type: French educational travel narrative in dialogue, mixing ancient history and contemporary colonial perspectives.
+    limitations: Illustrated work with maps, plates and blank leaves; mixed chronology and excursions beyond Tunisia; colonial stereotypes retained as source evidence.
+  - corpus_id: tae-viollis-1939
+    ark: bpt6k4802281g
+    output: data/processed/full/viollis
+    annotations: reports/viollis_full_classification_v2.json
+    approvals: reports/viollis_full_header_approvals_v2.json
+    review: reports/viollis_full_review_v2.json
+    perspective_source_type: French political reportage on Tunisian social conditions and colonial politics near the 1939 endpoint.
+    limitations: French journalistic mediation of Tunisian voices; selected published perspective rather than balanced coverage; OCR quotes and numbers require verification.

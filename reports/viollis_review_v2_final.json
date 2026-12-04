@@ -1,0 +1,299 @@
+{
+  "ark": "bpt6k4802281g",
+  "policy_version": "pilot-v2.0",
+  "corpus_sha256": "2575b2e8b77b1490e4a78c14117b33c546dff70438a05ccb44aafb2529910fe4",
+  "cleaning_version": "1br.3",
+  "raw_content_sha256": "d422e723f9cbfe30bf1eb7c42bde26b6b5314096ea1f8fba4f292f5e3ec13d83",
+  "cleaned_content_sha256": "bb7015e6bd4162cf193f16cfb5c451d562b4bec2e3ab0efdfe7e768a9d4c4be6",
+  "review_recorded_date": "2026-12-03",
+  "prose_checks": [
+    {
+      "physical_page": 17,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 23,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 27,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 32,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 37,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 41,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 46,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 51,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 55,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 60,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column political reportage/interview prose; paragraph/dialogue sequence matches the scan; residual OCR errors retained, not corrected."
+    }
+  ],
+  "hyphenation": {
+    "cleaning_version": "1br.3",
+    "systematic_false_joining": false,
+    "notes": "Contextual review after general grammatical-hyphen corrections; no systematic false pattern observed in the reviewed sample. This is not a character-accuracy claim.",
+    "candidate_count": 165,
+    "examples": [
+      {
+        "physical_page": 17,
+        "raw": "dénon- -\nciation",
+        "cleaned": "dénonciation",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "se italienne domestiquée et\ndéchaînée et, à la fin de décembre 38, la dénon- -\nciation unilatérale par M. Mussolini des accords\nqu'il avait signés avec M. L",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 21,
+        "raw": "dra- -\npeaux",
+        "cleaned": "drapeaux",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "de fois j'ai contemplé le\nmême décor, tristement belliqueux, sous des dra- -\npeaux de nations diverses, tout le long des routes\nmarines qui s'en vont là",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 23,
+        "raw": "fonc- -\ntionnaires",
+        "cleaned": "fonctionnaires",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ans politiques, inté- -\nrêts économiques, luttes sociales. Il y a les fonc- -\ntionnaires et leurs droits; les riches colons, les\nhommes d'affaires, les « prép",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 24,
+        "raw": "fonction-\nnaires",
+        "cleaned": "fonctionnaires",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "s aussi paisibles ? Un peu\npartout, autour de ces tables, ce sont des fonction-\nnaires, de grade plus ou moins élevé. Songez que\npour une population de 2.60",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 26,
+        "raw": "ap- -\npelle",
+        "cleaned": "appelle",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "vois que la tête vous\ntourne. Allons dans la ville italienne que l'on ap- -\npelle ici la « Petite Sicile ».\nNous sautons dans un taxi.\n— Quand je dis l",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 28,
+        "raw": "pro- -\npriétaires",
+        "cleaned": "propriétaires",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "st le cas de beaucoup de\nces anciennes demeures seigneuriales : leurs pro- -\npriétaires sont ruinés. C'est la ruine également dans\nles souks que voici...\nNou",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 33,
+        "raw": "sé- -\nries",
+        "cleaned": "séries",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": ": généralement fertile\ndans les plaines maritimes du Nord, malgré des sé- -\nries d'années de sécheresse alternant avec des\nséries d'années de pluies f",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 35,
+        "raw": "fran-\nçais",
+        "cleaned": "français",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "mme sur mer, et elles ont\nconsidérablement enrichi leurs actionnaires fran-\nçais. Toutefois, si elles font vivre, fort chichement\nd'ailleurs, environ ",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 37,
+        "raw": "tou- -\njours",
+        "cleaned": "toujours",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "it un des foyers les plus\npurs de la pensée islamique. Ils en gardent tou- -\njours la hantise et la nostalgie.\nL'épisode espagnol, au XVIe siècle, ne la",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 39,
+        "raw": "impor- -\ntant",
+        "cleaned": "important",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "plus intelligents diplo- -\nmates, le consul Roustan, de jouer un rôle impor- -\ntant auprès du souverain. Il sut ensuite gagner\nl'estime d'un nouveau favo",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 43,
+        "raw": "com- -\nmandement",
+        "cleaned": "commandement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ndance des pays arabes et\nleur groupement en un vaste Empire, sous le com- -\nmandement d'un khalifat unique. Sans doute les\ncercles diplomatiques se bornère",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 44,
+        "raw": "reli- -\ngion",
+        "cleaned": "religion",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " chefs modernistes de\nl'Islam qui, tout en préconisant le retour à la reli- -\ngion primitive, uniquement fondée sur le Koran,\npurifiée de ses superstiti",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 46,
+        "raw": "souve- -\nraineté",
+        "cleaned": "souveraineté",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "reconnu, consacré par vous.\nMais peu à peu, vous abritant derrière sa souve- -\nraineté, vous l'avez transformé en mannequin, dont\nle seul geste consiste à s",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 47,
+        "raw": "logique- -\nment",
+        "cleaned": "logiquement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "de l'homme, comment le pour- -\nrions-nous? Est-ce humainement, est-ce logique- -\nment possible?",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 49,
+        "raw": "au- -\ndessous",
+        "cleaned": "au-dessous",
+        "operations": [
+          "preserve_grammatical_compound:1"
+        ],
+        "context": "s le ciel laiteux,\ncriblé de milliers d'étoiles, et là-bas, très loin au- -\ndessous de nous, des lumières rouges dessinaient\navec précision le contour du",
+        "classification": "clearly_correct",
+        "reason": "Retains the grammatical compound/inversion hyphen"
+      },
+      {
+        "physical_page": 51,
+        "raw": "reve- -\nnus",
+        "cleaned": "revenus",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ient inépuisables, les\ndépensèrent et se trouvèrent ensuite privés de reve- -\nnus, tandis que les métayers, les domestiques qui,\njadis, les entouraient",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 54,
+        "raw": "col- -\nlectifs",
+        "cleaned": "collectifs",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "les informait qu'elles\nn'avaient aucun droit sur les territoires dits col- -\nlectifs. Pourquoi ne pas en avoir réservé une par- -\ncelle à chaque famille? ",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 56,
+        "raw": "con- -\nfession",
+        "cleaned": "confession",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "de Tunis, assise sous\nune tente devant un orgeat glacé, j'écoutais la con- -\nfession passionnée d'un jeune de vingt-cinq ans qui\nse plaignait douloureusem",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 59,
+        "raw": "res- -\ntera",
+        "cleaned": "restera",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " quoi bon entrer dans une\nadministration quand on sait d'avance qu'on res- -\ntera confiné dans des postes subalternes, payé au\nrabais, traité en inféri",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 60,
+        "raw": "mil- -\nlions",
+        "cleaned": "millions",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "es frais de gestion sont\nonéreux, continue-t-il. Sur un budget de 700 mil- -\nlions, 300 millions sont payés par la Tunisie et\nprélevés, pour la plus for",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      }
+    ]
+  }
+}

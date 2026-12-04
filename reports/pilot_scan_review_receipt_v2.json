@@ -1,0 +1,9 @@
+{
+  "reviewed_date": "2026-12-01",
+  "recorded_date": "2026-12-03",
+  "method": "Manual visual review of all 120 IIIF scans in labelled lossless contact sheets during this task; blank/short pages inspected against visible scan contents.",
+  "scan_manifests": {
+    "brieux": "cda6c766878eb3dd1374d324ba9a56a13bc6b5b2e49e8f643b3dc77ac6152a96",
+    "viollis": "ee9ffda701822228c2d5248dbf4b3c89a25ebbf99dda71af3a7fd66c81d826a8"
+  }
+}

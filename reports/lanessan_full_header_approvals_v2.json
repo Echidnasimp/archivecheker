@@ -1,0 +1,36 @@
+{
+  "ark": "bpt6k112791m",
+  "corpus_sha256": "2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223",
+  "reviewed_on": "2026-12-04",
+  "rules": [
+    {
+      "id": "lanessan-running-title",
+      "kind": "exact_text",
+      "text": "LA TUNISIE",
+      "position": "top",
+      "reviewed_pages": [
+        6,
+        8
+      ],
+      "reason": "Visually confirmed repeated running head above the prose; exact normalized boundary match only. The full-document frequency threshold must also be satisfied.",
+      "scan_evidence": [
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f6/full/256,/0/native.jpg",
+          "retrieved_unix": 1796329638.7307048,
+          "content_type": "image/jpeg",
+          "sha256": "a3d91aa466c6213a4a099477c1c16654fd80cb6daf61097671fb9745deac8c86",
+          "cache_body": ".cache/gallica/38678c4d80fe545161a61736f8fe80e222605722c5e3fbc422856e8d3f85f15c.body"
+        },
+        {
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f8/full/256,/0/native.jpg",
+          "retrieved_unix": 1796329640.4509962,
+          "content_type": "image/jpeg",
+          "sha256": "0a141b9d3cb9467356b761dc070c4594434ac6145c5150ce8618aebcf5a44adb",
+          "cache_body": ".cache/gallica/4579e8e17d5d569839be6a1ae8e6efb5d20ef4f04b47f45b15660e59faac4c93.body"
+        }
+      ],
+      "approved": true
+    }
+  ],
+  "limitations": "Only frequent visually approved exact running heads and matching folios are eligible. Chapter headings below the threshold and OCR-damaged variants remain. These approvals do not certify the cleaning pipeline."
+}

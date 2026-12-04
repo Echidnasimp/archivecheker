@@ -1,0 +1,21 @@
+{
+  "ark": "bpt6k4802281g",
+  "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+  "physical_pages": 226,
+  "included_count": 197,
+  "excluded_count": 29,
+  "partition_pass": true,
+  "archival_bytes_unchanged": true,
+  "removal_statistics": {
+    "minimum_boundary_pages": 20,
+    "removed_lines": {
+      "viollis-matching-folio": 195,
+      "viollis-running-title": 84
+    },
+    "ignored_approval_rules": []
+  },
+  "status": "structural_preflight_only_not_locked",
+  "quality_gate_pass": false,
+  "preview_path": ".cache/phase1br/viollis_index_preflight.json",
+  "preview_sha256": "df990646780ccd634f34dcbce81ab0c78cc543473203281e20972e73e81ce701"
+}

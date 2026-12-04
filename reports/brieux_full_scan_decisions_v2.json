@@ -1,0 +1,359 @@
+{
+  "ark": "bpt6k6209312q",
+  "corpus_sha256": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+  "scan_manifest_sha256": "b0020522efad2afb197c6a461abb4323697595199bb09f568778fe1584c1f594",
+  "body_start_page": 11,
+  "reviewed_physical_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126
+  ],
+  "non_body_pages": {
+    "1": {
+      "category": "front_matter",
+      "subtype": "cover",
+      "reason": "Illustrated red front binding."
+    },
+    "2": {
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "reason": "Decorative heraldic endpaper."
+    },
+    "3": {
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "reason": "Decorative heraldic endpaper."
+    },
+    "4": {
+      "category": "front_matter",
+      "subtype": "publisher_advertisement",
+      "reason": "Publisher collection advertisement."
+    },
+    "5": {
+      "category": "front_matter",
+      "subtype": "half_title",
+      "reason": "Half-title with library marks."
+    },
+    "6": {
+      "category": "front_matter",
+      "subtype": "series_list",
+      "reason": "List of titles in the series."
+    },
+    "7": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Blank leaf confirmed visually."
+    },
+    "8": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Colour mosque/street plate with caption."
+    },
+    "9": {
+      "category": "front_matter",
+      "subtype": "title_page",
+      "reason": "Decorative title and imprint."
+    },
+    "10": {
+      "category": "illustration_or_caption",
+      "subtype": "map",
+      "reason": "Map of Tunisia, not continuous prose."
+    },
+    "15": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "16": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Mounted Arab cavalier; colour illustration and small caption, no body prose."
+    },
+    "25": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Townscape; colour illustration and small caption, no body prose."
+    },
+    "26": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "35": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "36": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Street bazaar; colour illustration and small caption, no body prose."
+    },
+    "45": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Building entrance; colour illustration and small caption, no body prose."
+    },
+    "46": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "55": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "56": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Ancient colonnade ruins; colour illustration and small caption, no body prose."
+    },
+    "65": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Amphitheatre at El Djem; colour illustration and small caption, no body prose."
+    },
+    "66": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "75": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "76": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Street/market scene; colour illustration and small caption, no body prose."
+    },
+    "85": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Town panorama; colour illustration and small caption, no body prose."
+    },
+    "86": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "95": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "96": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Kairouan gate; colour illustration and small caption, no body prose."
+    },
+    "105": {
+      "category": "illustration_or_caption",
+      "subtype": "colour_plate",
+      "reason": "Sunset townscape; colour illustration and small caption, no body prose."
+    },
+    "106": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank plate verso; no printed body prose."
+    },
+    "118": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Blank verso after concluding prose."
+    },
+    "119": {
+      "category": "front_matter",
+      "subtype": "contents",
+      "reason": "Table of contents."
+    },
+    "120": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Blank verso after contents."
+    },
+    "121": {
+      "category": "front_matter",
+      "subtype": "illustration_list",
+      "reason": "Table of illustrations, not narrative prose."
+    },
+    "122": {
+      "category": "front_matter",
+      "subtype": "colophon",
+      "reason": "Collection and printer imprint."
+    },
+    "123": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Blank rear leaf."
+    },
+    "124": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Blank rear leaf."
+    },
+    "125": {
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "reason": "Rear pastedown, blank inside red binding."
+    },
+    "126": {
+      "category": "front_matter",
+      "subtype": "cover",
+      "reason": "Red back binding."
+    }
+  },
+  "unreadable_body_pages": {},
+  "review_method": "All labelled full-document contact sheets manually viewed on 2026-12-04; scan-confirmed layout classification. Prose readability reviewed separately on the deterministic sample.",
+  "contact_sheets": [
+    {
+      "path": ".cache/full_review_v2/brieux/contact_121_126.png",
+      "sha256": "3e81d68207719d525e0bbb2fd97ace7979b56abc9a2ea32ebe5a8967363fd327"
+    },
+    {
+      "path": ".cache/full_review_v2/brieux/contact_1_24.png",
+      "sha256": "e1312f98e907bc37b318bcd334815516b6892541ef631159565b6408b2bb854f"
+    },
+    {
+      "path": ".cache/full_review_v2/brieux/contact_25_48.png",
+      "sha256": "f30cbf0bd131f6c620504086359b06183923e290f64f94375d9b2f5b0e8cb99c"
+    },
+    {
+      "path": ".cache/full_review_v2/brieux/contact_49_72.png",
+      "sha256": "4a74cd7fdb15b431259c9487462732ade607277cb483c8f8fee6d7d0e33c2bf4"
+    },
+    {
+      "path": ".cache/full_review_v2/brieux/contact_73_96.png",
+      "sha256": "77f99b4ce92e2feebe924ae09e897a12c2af5e9e74da2352eb261252d4607f21"
+    },
+    {
+      "path": ".cache/full_review_v2/brieux/contact_97_120.png",
+      "sha256": "bc4fd857f410af5c1d09368f7c5b54a71abab605b5bd88d12631f4bacdb9a647"
+    }
+  ]
+}

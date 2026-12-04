@@ -1,0 +1,425 @@
+{
+  "ark": "bpt6k4802281g",
+  "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+  "scan_manifest_sha256": "82c8a3d028b097accd95878cdf0049f4a1884e0785b4207e1616086531f6f4b7",
+  "body_start_page": 17,
+  "reviewed_physical_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226
+  ],
+  "non_body_pages": {
+    "1": {
+      "category": "front_matter",
+      "subtype": "cover",
+      "reason": "Plain red bound cover."
+    },
+    "2": {
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "reason": "Marbled endpaper."
+    },
+    "3": {
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "reason": "Marbled endpaper."
+    },
+    "4": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "5": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "6": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "7": {
+      "category": "front_matter",
+      "subtype": "printed_wrapper",
+      "reason": "Original illustrated printed wrapper with title."
+    },
+    "8": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "9": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "10": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "11": {
+      "category": "front_matter",
+      "subtype": "half_title",
+      "reason": "Half-title and library marks."
+    },
+    "12": {
+      "category": "front_matter",
+      "subtype": "author_bibliography",
+      "reason": "List of works by the author."
+    },
+    "13": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "14": {
+      "category": "illustration_or_caption",
+      "subtype": "map",
+      "reason": "Regional map of North Africa."
+    },
+    "15": {
+      "category": "front_matter",
+      "subtype": "title_page",
+      "reason": "Author, title and Gallimard imprint."
+    },
+    "16": {
+      "category": "front_matter",
+      "subtype": "edition_and_rights_notice",
+      "reason": "Edition and copyright/reproduction notice."
+    },
+    "20": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Blank leaf after substantive introduction."
+    },
+    "215": {
+      "category": "front_matter",
+      "subtype": "contents",
+      "reason": "First contents page."
+    },
+    "216": {
+      "category": "front_matter",
+      "subtype": "contents",
+      "reason": "Second contents page."
+    },
+    "217": {
+      "category": "front_matter",
+      "subtype": "colophon",
+      "reason": "Achevé d’imprimer: printer and date."
+    },
+    "218": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "219": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "220": {
+      "category": "front_matter",
+      "subtype": "publisher_advertisement",
+      "reason": "Rear printed wrapper advertising other publications."
+    },
+    "221": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "222": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "223": {
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "reason": "Visually blank leaf; no printed body prose."
+    },
+    "224": {
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "reason": "Marbled rear endpaper."
+    },
+    "225": {
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "reason": "Marbled rear pastedown."
+    },
+    "226": {
+      "category": "front_matter",
+      "subtype": "cover",
+      "reason": "Plain red back binding with modern barcode."
+    }
+  },
+  "unreadable_body_pages": {},
+  "review_method": "All labelled full-document contact sheets manually viewed on 2026-12-04; scan-confirmed layout classification. Prose readability reviewed separately on the deterministic sample.",
+  "contact_sheets": [
+    {
+      "path": ".cache/full_review_v2/viollis/contact_121_144.png",
+      "sha256": "ac143933c595bdda3fd4e33409cfcf2d198dc335101be8b03c5394b985fb7c23"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_145_168.png",
+      "sha256": "a70da68d5940e676a6dc12b9767d8fca5bc63a7b79b2cf19bee86ffc306ac867"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_169_192.png",
+      "sha256": "8a00c8dfb059bc0323167d723c9cb38a148221374f38e7f56963d582534693fa"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_193_216.png",
+      "sha256": "58a163734f16dec42eb4a3059574197174af67e7683a14d636ff051c62d60451"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_1_24.png",
+      "sha256": "17ad5b5d1a748d1135f9253181c04e07a62ff6cb0c775a89675fc2872f2f6263"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_217_226.png",
+      "sha256": "9d7ef39aaf2ebd9db128a2ae75e607b82c903b5b20eb9ecd6d2d811214d2b134"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_25_48.png",
+      "sha256": "69a608c5bfd662a89f88ea328686721719241b92d12c9400f74592a71c71a229"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_49_72.png",
+      "sha256": "fedc0a3b6e22a5f09ab36e502ffd288b138d46a02c26e817c2a155f6808408af"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_73_96.png",
+      "sha256": "fc1da972f5dcb2784c440eb18d6a0b8b574f3100edb4c8c253333d2631ad5e1f"
+    },
+    {
+      "path": ".cache/full_review_v2/viollis/contact_97_120.png",
+      "sha256": "cabc675e6d2697bc9818c09705b869d1e5a72b9acc8ad63e6a899ffb94056ddf"
+    }
+  ]
+}

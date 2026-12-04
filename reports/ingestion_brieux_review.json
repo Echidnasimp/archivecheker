@@ -1,0 +1,29 @@
+{
+  "ark": "bpt6k6209312q",
+  "corpus_sha256": "8fa58218424dfb89d9c72d7403b44f8142af56d393a94439b686fa6c8c1a4aa5",
+  "pages_reviewed": [
+    4,
+    6,
+    9,
+    11,
+    12,
+    13,
+    14,
+    17,
+    18,
+    19
+  ],
+  "reading_order_pass": null,
+  "hyphenation_pass": null,
+  "readability_pass": true,
+  "notes": [
+    "Early-stopped pilot: five blank and four very-short physical pages already make the 90% gate unattainable.",
+    "Read raw and cleaned examples: front matter/catalogue on 4,6,9; extended prose/dialogue on 11-14 and 17-19.",
+    "Sampled main prose is readable. No systematically broken reading order was apparent in these examples; full 60-page criterion was not assessed after stopping.",
+    "Two actual joins, main- -/tenant (11) and con- -/quérants (18), look clearly correct; this limited sample cannot certify full pilot hyphenation.",
+    "No index_text representation was added. Existing raw and cleaned evidence was not changed."
+  ],
+  "recorded_api_failures": 0,
+  "ingestion_interrupted_on_failed_quota": true,
+  "unassessed_criteria_are_null_not_passes": true
+}

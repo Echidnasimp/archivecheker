@@ -1,0 +1,16 @@
+[
+  {
+    "checked_at": "2026-12-01T16:56:47.593905+00:00",
+    "status": "failed",
+    "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f15.lowres"
+  },
+  {
+    "checked_at": "2026-12-01T16:56:48.971830+00:00",
+    "status": "retrieved",
+    "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6209312q/f15/full/256,/0/native.jpg",
+    "retrieved_unix": 1796144208.9673438,
+    "content_type": "image/jpeg",
+    "sha256": "e17ab5300227f9a4b738cd17df8900e7cc9d0fc83f3217241e1c062c2cbfc7bc",
+    "bytes": 4454
+  }
+]

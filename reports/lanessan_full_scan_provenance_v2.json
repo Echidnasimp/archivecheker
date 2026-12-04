@@ -1,0 +1,1918 @@
+{
+  "schema_version": 1,
+  "ark": "bpt6k112791m",
+  "pages": {
+    "1": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f1/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329633.8155951,
+      "content_type": "image/jpeg",
+      "sha256": "fa28a1e0841c2f826a00d66c1c24d6856efbfaea5feb49e6cb7f8d11671be84d",
+      "cache_body": ".cache/gallica/deb8b2411a8f7d9df39e83d97b0901beadc9543d956d0c8e5ed01ea5a7cbe592.body"
+    },
+    "2": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f2/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329634.413886,
+      "content_type": "image/jpeg",
+      "sha256": "25bd927ecce6e659ce971e06949e4f297da12d1a4c479233aa967020403aa236",
+      "cache_body": ".cache/gallica/af582818c5e84e8760e2cf37b8b7caf7b40648d675d1b86756b4c62f34ba0a76.body"
+    },
+    "3": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f3/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329635.536243,
+      "content_type": "image/jpeg",
+      "sha256": "1232e35c82b8b2da929ed1fde2d9cf224ee0a6493754359aab827a8d63ba760a",
+      "cache_body": ".cache/gallica/111f584480956ae11a7094aee8b4c17c5f34f267a855944d4431d83cabb9f886.body"
+    },
+    "4": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f4/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329636.5192735,
+      "content_type": "image/jpeg",
+      "sha256": "1dab9d1dec762927913e70b830129ec124f38bef4e562c6147dc5aab3c97eec3",
+      "cache_body": ".cache/gallica/5eca06b74c8bdbc696d095e6d56469f945338e4a82d8829a592791f8c49d1027.body"
+    },
+    "5": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f5/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329637.3846376,
+      "content_type": "image/jpeg",
+      "sha256": "4db8d495ef2813c0549fcb568efcd905e12e456fac474cc9e8d820a874edb9a6",
+      "cache_body": ".cache/gallica/97874917273b75988b32455be61300c2f978109c9cdcbb87070793f136fd4989.body"
+    },
+    "6": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f6/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329638.7307048,
+      "content_type": "image/jpeg",
+      "sha256": "a3d91aa466c6213a4a099477c1c16654fd80cb6daf61097671fb9745deac8c86",
+      "cache_body": ".cache/gallica/38678c4d80fe545161a61736f8fe80e222605722c5e3fbc422856e8d3f85f15c.body"
+    },
+    "7": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f7/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329639.591271,
+      "content_type": "image/jpeg",
+      "sha256": "2775a9992fac7ab0f8e8b1dee9d9106f1a152049ee55d6ec3b296aab1ff7a143",
+      "cache_body": ".cache/gallica/524f17f2795d934024911bdd374a127d927792a27552e54d78421e9be503b23c.body"
+    },
+    "8": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f8/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329640.4509962,
+      "content_type": "image/jpeg",
+      "sha256": "0a141b9d3cb9467356b761dc070c4594434ac6145c5150ce8618aebcf5a44adb",
+      "cache_body": ".cache/gallica/4579e8e17d5d569839be6a1ae8e6efb5d20ef4f04b47f45b15660e59faac4c93.body"
+    },
+    "9": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f9/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329641.480044,
+      "content_type": "image/jpeg",
+      "sha256": "d0f4e736910f7f7b75cb1fe815d2af46af918b1da5f041dbb9c7f641a3c6f162",
+      "cache_body": ".cache/gallica/9c3f53cfcef49b842635689f382d93cfca169a59986992b3ec386ec49f216ebb.body"
+    },
+    "10": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f10/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329642.5396044,
+      "content_type": "image/jpeg",
+      "sha256": "ae48746893b4dd7135fb1ee1b55b3225659ab3483be1a1a2a75f42ac499fb5ce",
+      "cache_body": ".cache/gallica/9d47f6a37342e09236d78b3d7a8ca3e71ecd9ee67fcc09734083781f2d31f682.body"
+    },
+    "11": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f11/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329643.613564,
+      "content_type": "image/jpeg",
+      "sha256": "b00cf45ad094ed2c83eb7cccdaca87afa7bf645dd137c33c9edce33b8cc1f43a",
+      "cache_body": ".cache/gallica/736c386cc31c7ff64c59de1000e3b35f1df5009d023f50b556d4ee514f6b4783.body"
+    },
+    "12": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f12/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329644.6280212,
+      "content_type": "image/jpeg",
+      "sha256": "63cf0d7b6ac13ba1287037cae8ea7e0ca854827f3aa290354bcfdb0c86c442f8",
+      "cache_body": ".cache/gallica/10583a1ef908edd98eedde5284a2e1cf6b9dceb44a84110478f9d066e16c0a94.body"
+    },
+    "13": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f13/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329645.4895823,
+      "content_type": "image/jpeg",
+      "sha256": "cec52755ef4f493016cb7278bd3bb3b4e4a202ce96a9ff44882a1bb40508e7f2",
+      "cache_body": ".cache/gallica/00fc866219337ad875d12ba8062ad287b7c535e46bcd99baca15a83d4e94866d.body"
+    },
+    "14": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f14/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329646.7178695,
+      "content_type": "image/jpeg",
+      "sha256": "a916edb58b8af000e8568c6bde4882e901e0f0edbb3ba9ae3560c06ffe2de024",
+      "cache_body": ".cache/gallica/e2f4d8cc5f42a45aaf60f9c8d36a16700f641db0eae71109e3b98721396de482.body"
+    },
+    "15": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f15/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329647.5783353,
+      "content_type": "image/jpeg",
+      "sha256": "425d1b049df14265d060e69043121535270d8427240c1abed5af403bc506b549",
+      "cache_body": ".cache/gallica/226ae56b8eb9740937b31796f0d06859616caaf1adaaa5b8d447cff834f0d5cd.body"
+    },
+    "16": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f16/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329648.806677,
+      "content_type": "image/jpeg",
+      "sha256": "983ca8f061426e0808225b526ca744a8f5836cdfb349d60940f3746273b258e5",
+      "cache_body": ".cache/gallica/28783ae7e7bf18fb8f5d22f2fd23b25b52d4d9ba3e683dbfae4ad9cd131e68fa.body"
+    },
+    "17": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f17/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329650.1796494,
+      "content_type": "image/jpeg",
+      "sha256": "41789d76803cfae794220b2122313494cf71fc43318627864bf6f1310af017b0",
+      "cache_body": ".cache/gallica/50d8782baf8f2bb1f87aadfd0588e8a7498be2dfabc9c6fb51677e583861bb52.body"
+    },
+    "18": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f18/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329651.1420293,
+      "content_type": "image/jpeg",
+      "sha256": "febbb18e9f14044e503204a42befccca6445dd09a2851c1d7b8263905dc670ee",
+      "cache_body": ".cache/gallica/04082fe7d2ab936e00240405610413c4a05b5d505d0f3b2aa2767d4544e63b24.body"
+    },
+    "19": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f19/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329651.717587,
+      "content_type": "image/jpeg",
+      "sha256": "ff864dcc1540bfe7979ee0f0c657ec7cc0f76db7739cd6219ed99d6570f0597e",
+      "cache_body": ".cache/gallica/5394d204bcdef2d4efad2f41019b7ef81dadd44042d9834dd7d0640a2656f75c.body"
+    },
+    "20": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f20/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329652.738854,
+      "content_type": "image/jpeg",
+      "sha256": "9a46f1a5f3975a70cc5dde0d41c5d9cbd10c5ccff83e97d53c4faef69bf3f1b2",
+      "cache_body": ".cache/gallica/83e5e8665548eb118abc05b077e34875dcb135893d13b2adc2cae390040f5351.body"
+    },
+    "21": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f21/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329653.7219737,
+      "content_type": "image/jpeg",
+      "sha256": "e02bab7156ff3ebb4a61d46953bd157717f7f7dfc1d357bf8c53ab93ffba0ce0",
+      "cache_body": ".cache/gallica/a37cd6b75ed7964db3b0c418ba5000f117cc82bb6fd280988c18aa3c302bf7fc.body"
+    },
+    "22": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f22/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329654.7061656,
+      "content_type": "image/jpeg",
+      "sha256": "94aec545298b3374000be5b7bfdad2f2d6d3be1ee0f6460d98c7e3a681e2881f",
+      "cache_body": ".cache/gallica/d87a0391f222b84f849f2293ab6b4c379a80b577efa997ea1b67c9b6edc1db5a.body"
+    },
+    "23": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f23/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329655.933927,
+      "content_type": "image/jpeg",
+      "sha256": "a3343d6b5cf042fe3b8d6c4a6f498ab5b7b192b5b3d609071b771434ea1142ec",
+      "cache_body": ".cache/gallica/0b620de0e86c6ff1aeaee8ab60509f20d0636a5670e9ef07ff8ba6f1bb14348a.body"
+    },
+    "24": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f24/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329656.918633,
+      "content_type": "image/jpeg",
+      "sha256": "495a36515b1256b226ef0f735602f8c116b34fe72d748c5351692f9b54e9298d",
+      "cache_body": ".cache/gallica/196b505e860d7cb920a659c09c4bd4247f0a5462ed4c48bad84a609389d0720f.body"
+    },
+    "25": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f25/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329657.8202806,
+      "content_type": "image/jpeg",
+      "sha256": "c2d0cd4162a7b76f71bbcb828300acad6b0f6eb01e371e560b033631b1e64ddd",
+      "cache_body": ".cache/gallica/31a307e6dffde1a57a8d4a0a02792b359c4df81f01d45d96a8b4927f39fa32b2.body"
+    },
+    "26": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f26/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329659.1290495,
+      "content_type": "image/jpeg",
+      "sha256": "6fd12b501c3a7b7af1a95b54654587f594e5a8b8bf1fafca65b7de5fdd66d06d",
+      "cache_body": ".cache/gallica/af8ae107839d5b592b9e4c36799f0ccf2d6a87e317d8fd628fbc15c81814cef4.body"
+    },
+    "27": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f27/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329659.8659043,
+      "content_type": "image/jpeg",
+      "sha256": "989841ad0f62b199094340a9a71984c890f37193fc1b063dcff55fe712e13849",
+      "cache_body": ".cache/gallica/357ba037f4dfb32df9d4760a781e79d4a52a276cfb55a07eaf0cabd66ec73fb7.body"
+    },
+    "28": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f28/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329660.849055,
+      "content_type": "image/jpeg",
+      "sha256": "9bc96748dec55ad49d3d30927f4174930224b295de9bc3151499d709a01d3ba0",
+      "cache_body": ".cache/gallica/a767df09ec2780f4ec867f707f906acd75f33d9976085d652ec2097f4da43fcc.body"
+    },
+    "29": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f29/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329661.7067387,
+      "content_type": "image/jpeg",
+      "sha256": "a9232267f33377c4ed49792dca0efcfff361ce3927b7a9c8d3d2a0cc60e18c54",
+      "cache_body": ".cache/gallica/bd651d47b2caae5df52502a99b588a874d0dfbd66754c4916c90c74cf4819d8d.body"
+    },
+    "30": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f30/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329662.8394754,
+      "content_type": "image/jpeg",
+      "sha256": "71052ef4bf9c46e5bbe9fff1287d166e257e36e3c61638574ecdde12b31891b1",
+      "cache_body": ".cache/gallica/63ef4f683109ca395d89153174aff86e084deda1457026c3f883f6e35acf86bc.body"
+    },
+    "31": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f31/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329663.688378,
+      "content_type": "image/jpeg",
+      "sha256": "14fba92218b62ffedf8fcabd0a2c6e06134b2bd6dc790d293513493dbc5c392e",
+      "cache_body": ".cache/gallica/5959a773f203708a6145fef54ef13fb045415cead0eef214721cec2cb4be4f20.body"
+    },
+    "32": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f32/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329664.9830835,
+      "content_type": "image/jpeg",
+      "sha256": "e3939c638f1fcefc75910b32241dbebacb730cd24feed25b7509c79af613f211",
+      "cache_body": ".cache/gallica/b5886ce9142ffe44076beaf997a39587529b739097db0743dfc7f5de02ddf672.body"
+    },
+    "33": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f33/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329666.0262046,
+      "content_type": "image/jpeg",
+      "sha256": "b2a3b36854e6bfa9817364bb1da207b4892d596bb71cd7e7e5de19b56c620147",
+      "cache_body": ".cache/gallica/41c8333de45536ccc374af3ce874d8fd4c7d8e9832d92299f99c24992c950f49.body"
+    },
+    "34": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f34/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329667.1015377,
+      "content_type": "image/jpeg",
+      "sha256": "54e94101e795cd05be22ca453ad63684ac4e67e9f970c39261d159a0f5c292c1",
+      "cache_body": ".cache/gallica/e25b73ec0c1db83b27b1c76fc8a6de9deb99d432cb9c6497273752ebceac5b66.body"
+    },
+    "35": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f35/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329667.7854044,
+      "content_type": "image/jpeg",
+      "sha256": "789affc798d803afc57071a1d0d50cc999f74a56bc8784a4d8e2977aa5515b7a",
+      "cache_body": ".cache/gallica/3ca1f4bb2d264fd98077ad5d9d2eecec950ccf5b235fc3f98dcdd8dfd6f04049.body"
+    },
+    "36": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f36/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329669.2061808,
+      "content_type": "image/jpeg",
+      "sha256": "568b5959eae5c0609958f84c3c2ff3a8440979d94858cec220ffce38ee9a863f",
+      "cache_body": ".cache/gallica/81d68c5e06842d6482c2e095c866167b00fd3d28e1ccfecc07efbc63e51687eb.body"
+    },
+    "37": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f37/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329669.9433582,
+      "content_type": "image/jpeg",
+      "sha256": "4e3ef8a47ae1f12b9b01a4dfdd7bcd99c7d9b34a4ca1b3b2f02e31dc10519b8d",
+      "cache_body": ".cache/gallica/adb0b75718538f24e26310592373b880745bd4fe204cf71a1af05eb99643f759.body"
+    },
+    "38": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f38/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329671.1711454,
+      "content_type": "image/jpeg",
+      "sha256": "d161f76c262f270b48abcc97ba221f6f6e2cb70b8da8451967aa840d22b2b3df",
+      "cache_body": ".cache/gallica/a7b1c89354b0bf55deb850a9391012e2eac41e2210d098cfa668e44e6ab9f668.body"
+    },
+    "39": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f39/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329672.0314019,
+      "content_type": "image/jpeg",
+      "sha256": "684b587fa57cf0caa3cccedab9e666272c462db5fb41b76f27c286dc6c83f94e",
+      "cache_body": ".cache/gallica/32a2f099f709e997571713f7d860e885152edeb55cc71f595749fc497135f679.body"
+    },
+    "40": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f40/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329672.6913092,
+      "content_type": "image/jpeg",
+      "sha256": "7635986927a77e99ec30d05cc9e8ce297500e892809e4f64962780d69f332997",
+      "cache_body": ".cache/gallica/1cab727ad8b12b61a780d7639f8321a8ef43fbbc25e74c814b5e58b68b8e7cbd.body"
+    },
+    "41": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f41/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329673.873731,
+      "content_type": "image/jpeg",
+      "sha256": "516323343455d492057b284decd7abd825f5ce7fea15fd1acaea2d1cfc29c7b0",
+      "cache_body": ".cache/gallica/c3fb223aa548cbaf4d807bfbd91f92ea1d6e4e40218c3a42593e14122859eb32.body"
+    },
+    "42": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f42/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329675.2088847,
+      "content_type": "image/jpeg",
+      "sha256": "ac0266eb025d73e3a74aeff09219a6169fbc8b4193f9caf3fa7251cda8852007",
+      "cache_body": ".cache/gallica/df149d3949b611214e39d2db6b297109be4bc0e857ab421927d621f7af755232.body"
+    },
+    "43": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f43/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329675.5954673,
+      "content_type": "image/jpeg",
+      "sha256": "b1ce132c6c347215e5889aa5b8f442e55dbe10968b19f4cb6c9e8874a7ed5bb6",
+      "cache_body": ".cache/gallica/81454d395b62ec668610c1a32210523aeb09a381d80edb36e8c8002d485ca39d.body"
+    },
+    "44": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f44/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329676.8238957,
+      "content_type": "image/jpeg",
+      "sha256": "a8ab7e37c073a1b58ca4ce8087f2c8893189cdd4d57fbd6a096aa4f59958814a",
+      "cache_body": ".cache/gallica/52baf12ae8742cee406dffae8188420317b04ffedeba97baff100ad4886fcc0c.body"
+    },
+    "45": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f45/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329677.8077679,
+      "content_type": "image/jpeg",
+      "sha256": "65fd2105152c07eb97ce502e8bc2467ba5d2cc3ff5351d2f8b669cd56418f8e9",
+      "cache_body": ".cache/gallica/95860864943888ee46bf710a1177213c5b9c4eee4f46e505e1e1c6820fc6a925.body"
+    },
+    "46": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f46/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329679.0366275,
+      "content_type": "image/jpeg",
+      "sha256": "919cea8bae20b7c73de3196f070d3db49fe072f1cea0402804876da323f1deb0",
+      "cache_body": ".cache/gallica/c974bc6a1eea4739e08fa926015b2e0d15586ddcb9868efbff5487f72852a2f3.body"
+    },
+    "47": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f47/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329680.265892,
+      "content_type": "image/jpeg",
+      "sha256": "3bf94dbffd65062632376a16f04f5d63b3f252af78432cfa9c62b23c4974a322",
+      "cache_body": ".cache/gallica/1c3e4fac6bb2d1259a083ad14df2346519fff7cd521883f603f661b174ff3888.body"
+    },
+    "48": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f48/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329680.8993986,
+      "content_type": "image/jpeg",
+      "sha256": "a732f092c514ba5e86cbd3de84b82917b31d55f54b1733d5fce5896c6918ce4a",
+      "cache_body": ".cache/gallica/131910ccd1efd199a803fa579e9fbd5e0b0a9ebd07bb2a4e03512555fdb6cdc4.body"
+    },
+    "49": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f49/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329681.7401543,
+      "content_type": "image/jpeg",
+      "sha256": "60d77b91120d78b763346a9760839292e39fd0f2914abde97bea9df59cedf0e5",
+      "cache_body": ".cache/gallica/a3e5e244ae48845134d25cfaf848467afd83be45eefc81e51c4673e579311032.body"
+    },
+    "50": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f50/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329682.8426535,
+      "content_type": "image/jpeg",
+      "sha256": "d32f32ff6fca6df25437c29636acb04f75baeee96426293966449dd5850084fa",
+      "cache_body": ".cache/gallica/769d46e7009c7030c012517a7cda3e0583ae5ba92f97e4b7b09ae234d07e565d.body"
+    },
+    "51": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f51/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329684.1528068,
+      "content_type": "image/jpeg",
+      "sha256": "99f9c5b4f0924daa1f08a47c4d4c3c8bf39852bca6f387a7ea13f243bc59cc59",
+      "cache_body": ".cache/gallica/dac52fa69dde96c00d0b1c54f3325fa2460952577db669a2b8e8fe805045e62c.body"
+    },
+    "52": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f52/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329684.8105853,
+      "content_type": "image/jpeg",
+      "sha256": "3b5986ec730cfaa00d9c819d15ecabfd3dc38f339e0da3cf63168e81351c4ef1",
+      "cache_body": ".cache/gallica/fcbabea71afe612d80c86a4b38df990ee39b7e89f2da04a0075f4ec96219c8dc.body"
+    },
+    "53": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f53/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329685.9169204,
+      "content_type": "image/jpeg",
+      "sha256": "2d85388a21c8b40777b7fd6cfc37d2f69925fd5461e7ea8d930b9372f494cf51",
+      "cache_body": ".cache/gallica/ef59532012eebe0eb636db790ebc1d511e76b9918a65a3595fdf845e2d07f6d2.body"
+    },
+    "54": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f54/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329686.900332,
+      "content_type": "image/jpeg",
+      "sha256": "c3a382bb12bebb0bbac2577e2098ffff25faa71a3c691e96576ccb7fcfc0f812",
+      "cache_body": ".cache/gallica/88e972508da93dfe4cf57aa17238c4f9fc1f825085c176452402913a7f8b51d8.body"
+    },
+    "55": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f55/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329687.76138,
+      "content_type": "image/jpeg",
+      "sha256": "e9c0be411ec1d759460bafc17176ee1535785add39a8beb90ecba75a3256171b",
+      "cache_body": ".cache/gallica/eef4c868124a6b25dbaa110ffed05e76427af3bc09606d5aa03118e0c82a0bb7.body"
+    },
+    "56": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f56/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329689.1139157,
+      "content_type": "image/jpeg",
+      "sha256": "d65dc3081f0f56265f9760265601d303443c676feca81f426ba6990643cce584",
+      "cache_body": ".cache/gallica/0975460f486423edf8ee8be7f884f3ee1c2382c1592640d04c6e934c624e9ceb.body"
+    },
+    "57": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f57/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329689.8518457,
+      "content_type": "image/jpeg",
+      "sha256": "1ce27e4c75a0f071923c2dac4d46416637f83005d9cf38bf147352ed5483cbe3",
+      "cache_body": ".cache/gallica/a2f7f4b3426ebc6006ee177b35d42051c58beddf0991d07b035131692ea562d4.body"
+    },
+    "58": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f58/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329690.8332126,
+      "content_type": "image/jpeg",
+      "sha256": "3ece653f64afde93e86c1926c3d97df81091a345c97eb5600dd5236c36341411",
+      "cache_body": ".cache/gallica/f1c692caa107aff2c1973f236ee84697d409584789da251ece4eb80eeff2d258.body"
+    },
+    "59": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f59/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329691.6095517,
+      "content_type": "image/jpeg",
+      "sha256": "cbf05a2a2dabdb7d027355758e2e1680de1e64e8eae2d251d7f5ff3a1526bc54",
+      "cache_body": ".cache/gallica/23745e510274665d83b24fcfcab03506130d3cc8ac2a1a9399b0812c2059e522.body"
+    },
+    "60": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f60/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329693.536662,
+      "content_type": "image/jpeg",
+      "sha256": "2cc6ac3b9055beedc7c0db7286667577bab963d14a4a4aecc1b3c611b597a3a1",
+      "cache_body": ".cache/gallica/aa1d3a168cf7e95c50e258d660a1bf61a9f8ae062d3bbb94a33530533eb81340.body"
+    },
+    "61": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f61/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329694.2726443,
+      "content_type": "image/jpeg",
+      "sha256": "ebe479f130eeb71d429b6e376aa2ad5d8669bb515ba0c0c9130b25976989d9b7",
+      "cache_body": ".cache/gallica/74eb3ada69dd8e5961b6dbc1198c65641f3d47824cebbe24885e3cb7c1a064e7.body"
+    },
+    "62": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f62/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329694.9974065,
+      "content_type": "image/jpeg",
+      "sha256": "685a62a2b5bdc23699735913de88e8bde762180881d1f6186e941746e48de1d8",
+      "cache_body": ".cache/gallica/b7e9258d60ab444327726b75d09500742a5170dc0514ab83dc54085800959ccd.body"
+    },
+    "63": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f63/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329696.248546,
+      "content_type": "image/jpeg",
+      "sha256": "5180b176102996ce703d20c2b4a7caf653b70329dd53b8cbede2579773f4a965",
+      "cache_body": ".cache/gallica/bd89da5028165b7198d967b9657f853e913f68d4b456c9ac0080bd4f904a516c.body"
+    },
+    "64": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f64/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329697.2308192,
+      "content_type": "image/jpeg",
+      "sha256": "fdb7745b5d5ba07709c82a3af5cc04be132eb79a6508eda39c86203cde6e7679",
+      "cache_body": ".cache/gallica/c61813aa497a92df67bbc02a9f99801f840f1324ce6e939c059c745cc7672eb4.body"
+    },
+    "65": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f65/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329698.0818005,
+      "content_type": "image/jpeg",
+      "sha256": "969c714c7de6aa21eda2507bebda2b281f42d0ac277fbb9ad8659f66fb5cce2d",
+      "cache_body": ".cache/gallica/2e98d1e3d2bb1ce9c8c65c2a6b1ad0e4738b8b4fe42c46e042026d7ce35657d3.body"
+    },
+    "66": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f66/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329699.1875803,
+      "content_type": "image/jpeg",
+      "sha256": "2ae7ea3ff65aeebe82ef7b4eff39d10c469ee55c537bd0be5f00f06f217421b7",
+      "cache_body": ".cache/gallica/10240ed16afd89901eaf7b0b956d57e0f2384bfe21b44fe19b9625013e3efebf.body"
+    },
+    "67": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f67/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329700.0244305,
+      "content_type": "image/jpeg",
+      "sha256": "f5b40446bfdced6a20d65235c01b4b7defc65659290dd4882a23d27352a6d2c1",
+      "cache_body": ".cache/gallica/d5645fa616f5614b870ea5f19156af4d87f67fc205dcbb39595b768e9694152e.body"
+    },
+    "68": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f68/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329701.2785375,
+      "content_type": "image/jpeg",
+      "sha256": "7889f7ca303852cca25b32200df5c0467f1ece298c299295ea55a8003ef63a4e",
+      "cache_body": ".cache/gallica/01ac24074e269266b38500abbd351795fc5f92393e46ce951bea99bbb4e88065.body"
+    },
+    "69": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f69/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329702.3824115,
+      "content_type": "image/jpeg",
+      "sha256": "67f52c1d68e6a79c653a19f25d25baf9e600b5959204a5e8ca9ce679fd51e468",
+      "cache_body": ".cache/gallica/706e1fd56d44f656a933c804fa00df068d83901187f58832140ed703873bbb3a.body"
+    },
+    "70": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f70/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329703.1207342,
+      "content_type": "image/jpeg",
+      "sha256": "e56359cd00939431dc3551c015507d4a0aa967aa30c5bf51e56985d43255bae5",
+      "cache_body": ".cache/gallica/dfcce939294cf1e416a68040864129688db5512e56f6f850de848421d86506ea.body"
+    },
+    "71": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f71/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329703.980248,
+      "content_type": "image/jpeg",
+      "sha256": "25c22de4bff695fc6d95cb501a3abf184da3777285a93c010d4df1a8c4f9bddf",
+      "cache_body": ".cache/gallica/7b19afc63bc5ae5f3746259ea1219c7eb0b53d21a3e8881d4ad8b31d949027f3.body"
+    },
+    "72": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f72/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329705.3324234,
+      "content_type": "image/jpeg",
+      "sha256": "25803b86df651a64d9417eb89c7da698386ff830f54d89d6968f67ed908e8725",
+      "cache_body": ".cache/gallica/f5f61acd1dcba3b4ad6cbb57575b65cd2ade3644b96cadbe9cf53586f1d367c7.body"
+    },
+    "73": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f73/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329706.4766135,
+      "content_type": "image/jpeg",
+      "sha256": "c514721cfe074a714e4ae96eab60a748723373eb80f1d6456532e05e5f9576de",
+      "cache_body": ".cache/gallica/33bb013ee8105e6c703dce18def11e0c387d2ae2c1f388faf9983536b336ed2a.body"
+    },
+    "74": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f74/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329707.2986448,
+      "content_type": "image/jpeg",
+      "sha256": "b5a05595394a28f9fcf91735df89d8ae157a233029209b659d19e025a738b515",
+      "cache_body": ".cache/gallica/f92b926f5348d65c37b5db564e99bf7c5650fecef0e494d7e1e9fe6003a30f0c.body"
+    },
+    "75": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f75/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329707.987574,
+      "content_type": "image/jpeg",
+      "sha256": "8403f46ae211e28c9456f13d135da7b2178c3db458ee8949029f9063b5aa2340",
+      "cache_body": ".cache/gallica/2f1bdee05e7b41e98f2ee111e268232713606f3590245d9ac2d6c86eb7329b13.body"
+    },
+    "76": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f76/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329709.130361,
+      "content_type": "image/jpeg",
+      "sha256": "8715339d0d74effad0e74921719ff1486d6b88e97ecf4822c6600dd75e2c0fe8",
+      "cache_body": ".cache/gallica/6bd099686fc4ef5d93b606f27fdaf5807a1294649f740375c3c9601683ba6e1f.body"
+    },
+    "77": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f77/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329710.2472413,
+      "content_type": "image/jpeg",
+      "sha256": "766488543f0e3bfdc0497e8ed7a740e4b303fd566f23f7760f2dee85124ad6e0",
+      "cache_body": ".cache/gallica/105c0bfb8e882322fdfecc1bd06ce3153bda89cb836b17d349a065dc3361388c.body"
+    },
+    "78": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f78/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329711.2308497,
+      "content_type": "image/jpeg",
+      "sha256": "51dfe365d903ad0a982a7c8af49e4f58f09a88f1c40ff2a5566f4bcd7ffff082",
+      "cache_body": ".cache/gallica/8e84549c9a42313d787309b3fcddf60af6080a77c38646124aacf2e732ae65d5.body"
+    },
+    "79": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f79/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329712.2143247,
+      "content_type": "image/jpeg",
+      "sha256": "9af11262010ebe9e2aa34de924f4e77e73c21c185d379c8a3ffec6e767ef581c",
+      "cache_body": ".cache/gallica/473239d9531bc426a8979b6901e941b3d606ea8245167d67e2ab42010222b0e8.body"
+    },
+    "80": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f80/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329713.1565452,
+      "content_type": "image/jpeg",
+      "sha256": "22f99202d3f291579a1c5b71563d4d72931f187db14928aa7e126c2ae87bab2a",
+      "cache_body": ".cache/gallica/073add1f781235243c68348dbc1a24f06d912e8ddd68cb083edb682bd01b2af8.body"
+    },
+    "81": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f81/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329714.1798544,
+      "content_type": "image/jpeg",
+      "sha256": "77a3fcf0a338253adfa0b177d974b933760130d12449d064d0555158f033b502",
+      "cache_body": ".cache/gallica/d098ca01b7be71f55a2dc30926a6e395590118f4816c6f50d84efbe42d50c9f3.body"
+    },
+    "82": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f82/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329715.163218,
+      "content_type": "image/jpeg",
+      "sha256": "7b2e3f36fd98e7b32e7e75b3e3820912aa686c8d4eec59861f39120400a4d9dd",
+      "cache_body": ".cache/gallica/ae33dae3be0421dfb41ee145716ed66c6aa4cc79daef7f8d053bb8892c34a6fb.body"
+    },
+    "83": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f83/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329716.0237026,
+      "content_type": "image/jpeg",
+      "sha256": "e79cc30261a1aa1013e3c44d6af3bedaaa501a1ae23459c0c4da52c6076409b3",
+      "cache_body": ".cache/gallica/177aa0e06f9ffe05f7cbb5f5b9a2242c818833944985f3f1cfe69599252bcae4.body"
+    },
+    "84": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f84/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329717.1288536,
+      "content_type": "image/jpeg",
+      "sha256": "5173fac9ab028ae3591d0a20b3bcba91a38b9a49cfdc4ae6acbb7304d9f8022c",
+      "cache_body": ".cache/gallica/fc4ab2ccfc305ab176620fc3082fa44d3e2dd6a0f740d968b05232a7d2e4e973.body"
+    },
+    "85": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f85/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329718.1139355,
+      "content_type": "image/jpeg",
+      "sha256": "64f61aadcab472ed6310412d943ef431b29e4aeb3e1bc7db1cbbcf2f2f0c1303",
+      "cache_body": ".cache/gallica/03723bbb319cb66c802c611cb685ab2f2ed1b5c1a22aac19877c8056f9d2669a.body"
+    },
+    "86": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f86/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329719.0988579,
+      "content_type": "image/jpeg",
+      "sha256": "1884a598714d66dbec3b7d6aa3202fd4ed0d3a930b7e7de0f1b2c3bd6163e112",
+      "cache_body": ".cache/gallica/a97dea60643fd2cd325187edc6b9142712dc7ebc6374f31f2a83d03913493f9e.body"
+    },
+    "87": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f87/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329720.3245747,
+      "content_type": "image/jpeg",
+      "sha256": "aa772e576d972cee29c57415b781628afb10813f6eb048534b9f74814f5252f6",
+      "cache_body": ".cache/gallica/5060cd8041d3234e5e161b355195400b8821beec4552abeacd75cdccd1b297c1.body"
+    },
+    "88": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f88/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329721.3067122,
+      "content_type": "image/jpeg",
+      "sha256": "52d86c7f66706027c4fd303aec921a4e2c48fa996af7810356a6f50c28b3969e",
+      "cache_body": ".cache/gallica/5a6e117d160e650eec8c7f32884515c98d2665f8010301ff9e27149aceb551ee.body"
+    },
+    "89": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f89/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329722.1356294,
+      "content_type": "image/jpeg",
+      "sha256": "681947decae5b36427be7f738efdea031d711b75ed97aada58452c5c1b5504d7",
+      "cache_body": ".cache/gallica/51df2d0e5076b6745efb9bc096a33693b362d73882e9b2d6eba454bfea70ef7f.body"
+    },
+    "90": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f90/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329723.2744026,
+      "content_type": "image/jpeg",
+      "sha256": "d6328a10b036c2102e62705eea0fb1f4306e34877fdb3892fdafb591e23118f9",
+      "cache_body": ".cache/gallica/168be21931d96f431431ac364f15cefb24e8081405219f985bf7ba7a85e18f80.body"
+    },
+    "91": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f91/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329724.5029173,
+      "content_type": "image/jpeg",
+      "sha256": "2bad467cb6987f22a5b60276f1ffea99aded887cebdd63863661fcb04d2cf2f8",
+      "cache_body": ".cache/gallica/dd8c5cdfcae7991091a761721ed8c1cb18ecbc46bc47bcecee41c9002ef060ff.body"
+    },
+    "92": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f92/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329725.730516,
+      "content_type": "image/jpeg",
+      "sha256": "c046347888de19d5230a69244c6d3fe102e09ccde56f4cace4c42119e9c60e82",
+      "cache_body": ".cache/gallica/2f87093a46f9476f2c2531d882a462d2f224d1ee87ad861809202807de3308ad.body"
+    },
+    "93": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f93/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329726.7163475,
+      "content_type": "image/jpeg",
+      "sha256": "7c707f4c9f7be5c5a27b1e3ad61205b79011280c9f8021af64f4eeb5e9224caa",
+      "cache_body": ".cache/gallica/d9b78852f4803abc26dccccbee1a52d0fcce12d61b35d39bebfb556b2f1792e4.body"
+    },
+    "94": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f94/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329727.451363,
+      "content_type": "image/jpeg",
+      "sha256": "3d77aa029a2cb023cba28ccfc82b1b12ed1d96491c4f4fd99bd7de7fe2cb7580",
+      "cache_body": ".cache/gallica/4888882e9a61c909cf3bc32a23d43114ae003655581df7bac15875b36ec08ed7.body"
+    },
+    "95": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f95/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329728.4361029,
+      "content_type": "image/jpeg",
+      "sha256": "cef1d7c4682d551db743eab45d82441e22427038552f21a71e27eb4b713b6bc9",
+      "cache_body": ".cache/gallica/21a18b28d3030955b962da0df071315d60e21637f645be80781fbd8cfe027422.body"
+    },
+    "96": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f96/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329729.6625497,
+      "content_type": "image/jpeg",
+      "sha256": "2edc461ebf7d49775bf1e147250a8146dcb500a8482afc847c60aa937db2396b",
+      "cache_body": ".cache/gallica/ab4c739bfb0596ea5a00e6c185ce65c8eded584792d2dbf5d705b2d67889a780.body"
+    },
+    "97": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f97/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329730.645659,
+      "content_type": "image/jpeg",
+      "sha256": "9f443b9b71f080e640f489f1698993397ed2bec420ee3f8f4c7af8218a37757c",
+      "cache_body": ".cache/gallica/38ee98737f31a03d365540bcda168ceb4161fd5301d6c5b35c9391b118209cb4.body"
+    },
+    "98": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f98/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329731.3836517,
+      "content_type": "image/jpeg",
+      "sha256": "a00bce2e10f90a987f2ccc17cef0ffa41bec8c9861395a142e16d1d317663722",
+      "cache_body": ".cache/gallica/bf6064f71a8fc9dd4e2f5c19186dbd801b0ebbd1c9176409a04fdff0d58d7462.body"
+    },
+    "99": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f99/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329732.1892238,
+      "content_type": "image/jpeg",
+      "sha256": "fa0f57194d91500fac043a489bcdecc7977da7eab3788cb74049a998ca690a1d",
+      "cache_body": ".cache/gallica/09ad6c48c1196c9ae4d1d134e0746cafe1d54519a6eeed160d41f3d8096a12d9.body"
+    },
+    "100": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f100/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329733.428592,
+      "content_type": "image/jpeg",
+      "sha256": "6b6ddc08415a886fca19236e9506705b56460e8430a23cf0e50f71dbd8fd0bbf",
+      "cache_body": ".cache/gallica/8a20a21cee3cfb972a0df94b4f706225ede725c00d4ded9f2cda5bc708c49f55.body"
+    },
+    "101": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f101/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329734.2105849,
+      "content_type": "image/jpeg",
+      "sha256": "6ac637c0bc3e92c333ca48280a646bdca085d30471c13a4d6ee9cf379ae18158",
+      "cache_body": ".cache/gallica/4720d3544381c08991712a31816c1abbac7c692c45c5e0b28663fc25adf87a04.body"
+    },
+    "102": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f102/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329735.8079455,
+      "content_type": "image/jpeg",
+      "sha256": "736c215254260f776bbb50a07190f2eb4e681adbc7496e1134af640c89603197",
+      "cache_body": ".cache/gallica/dede0a088168caf22935018d7605c17fc867afbe6731477ee5a5dbb726d55b47.body"
+    },
+    "103": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f103/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329736.2998056,
+      "content_type": "image/jpeg",
+      "sha256": "90b19bab061af6732931da8b2e82c0659c1ce4cb19bc91d1ee5155a3f5342f4a",
+      "cache_body": ".cache/gallica/4731ec41ba051b1cb2b16fbdb2e003e795ead4a7bafefd4381c92f04a7ce5603.body"
+    },
+    "104": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f104/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329737.284834,
+      "content_type": "image/jpeg",
+      "sha256": "d67605097fd1ee46b14dc075e86bb9491243fe37cfed554064323ce85c82c8b2",
+      "cache_body": ".cache/gallica/e7531c263fdba0c461afff8e769708f15d6992b518753d94af9bffbac7d9a1cf.body"
+    },
+    "105": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f105/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329738.463501,
+      "content_type": "image/jpeg",
+      "sha256": "9f5c3ee76f01746db229fa86c5842b3529e2ebece11b32b2df1955da592e2ca6",
+      "cache_body": ".cache/gallica/c9fe154cc43bb1b58d3d758b59653442ac0a3621d41ce09863efcda88fbfffdf.body"
+    },
+    "106": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f106/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329739.28027,
+      "content_type": "image/jpeg",
+      "sha256": "1d79f0f40a06f149bb5ea472fe023a362eea240c6c9871b1cb1e6eefc41d548b",
+      "cache_body": ".cache/gallica/49fbd82aa9639940d7377428c0322912da3891ec2ff61c9429ccc76fc777442e.body"
+    },
+    "107": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f107/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329740.4890218,
+      "content_type": "image/jpeg",
+      "sha256": "c082205dd0522b92a6967271dfb4e68754a821722de83b062c06a66a6dc4607d",
+      "cache_body": ".cache/gallica/52f11a9415629a2bb8eab10e8e3c61b048b91c27787ec2c85e16d46f6a6330d9.body"
+    },
+    "108": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f108/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329741.3156834,
+      "content_type": "image/jpeg",
+      "sha256": "779eaed33db31e82f40bb4f85bba634869bec7686c67d99d2b9e74f56c338a00",
+      "cache_body": ".cache/gallica/1eeb718595323b59e27194c241224c0c49f06d0f7d9d80c9d63941e8567f53a0.body"
+    },
+    "109": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f109/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329742.697768,
+      "content_type": "image/jpeg",
+      "sha256": "5c5576895087cc236c5d23884aba1e2f4a9bf1cd0ce9a1dd6fc9365cc6f2db74",
+      "cache_body": ".cache/gallica/854799b3487c832aa6a93668a7b6f92ca9f6944d22454b789cf4bb875de260b3.body"
+    },
+    "110": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f110/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329743.4271886,
+      "content_type": "image/jpeg",
+      "sha256": "a0ff02bfed5ea95a37e801bba44f41e139279cd1d5f258d142d3be7492c9c10f",
+      "cache_body": ".cache/gallica/094c4a9ff948eb4961486a5a506cd1febdf44b44a7274e79157cd937d8529f9c.body"
+    },
+    "111": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f111/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329744.2079668,
+      "content_type": "image/jpeg",
+      "sha256": "40b202b4715c1d3b11f10eb781c0c703cade15d148364c5df3f395f9365619f5",
+      "cache_body": ".cache/gallica/2ef6875b325ff004de2373b7ba0f798b44b89ec4ed01f24eaa53d49b3c7d49dc.body"
+    },
+    "112": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f112/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329745.3921754,
+      "content_type": "image/jpeg",
+      "sha256": "632a3ddcaf0ea5094f3d2a9b866a7a1361471ca4c4fa260d9051693ba35b3020",
+      "cache_body": ".cache/gallica/be19020606f31d4919fb71d749a81ab866b2d27b92b2147382f9627044a2f967.body"
+    },
+    "113": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f113/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329746.251377,
+      "content_type": "image/jpeg",
+      "sha256": "7f2c8e195c550713f1cbc1d9bd517c1fdf40dcc9e09a851d9ca19e1046bf88bd",
+      "cache_body": ".cache/gallica/0341ee593f7ca3de873cc61466924d1675e7106cdd8a98c51838abaefb35aec0.body"
+    },
+    "114": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f114/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329747.239434,
+      "content_type": "image/jpeg",
+      "sha256": "bd969a01dc2318a314843b533d27aafebbcbce2dceab756cce0743eb8b50253d",
+      "cache_body": ".cache/gallica/214a933318a8cbea9450fc2d77f526121f04a8ad21b1e216df86f1167388e252.body"
+    },
+    "115": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f115/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329748.3410504,
+      "content_type": "image/jpeg",
+      "sha256": "fd460716673b782e97b1e17fda758f4b4c70e7c9e1048d7f8b61dd148d7f7576",
+      "cache_body": ".cache/gallica/5cbf439c960a7f7fff9ce848f8e67a552795d912a7c5d1f935a88ad0fdd131a4.body"
+    },
+    "116": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f116/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329749.3244324,
+      "content_type": "image/jpeg",
+      "sha256": "2f5e0b06affa292d9c8cd451a8911aad9ef07376fd9c5c75c48e6afa23441a31",
+      "cache_body": ".cache/gallica/eb2437fa38abde1e6810a4cc6403a257412f3e60a1e87931fb35d83e95ab8a71.body"
+    },
+    "117": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f117/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329750.5515397,
+      "content_type": "image/jpeg",
+      "sha256": "942f4e4c5ee476e4cd6ee6765e162d2c795a8e1df86679891d700baf9e395bfa",
+      "cache_body": ".cache/gallica/d8bcf3440f356aa5b0510a3c88ad7061aa63dbcc65a9f7fe0d6238b48867f7f4.body"
+    },
+    "118": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f118/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329751.4130905,
+      "content_type": "image/jpeg",
+      "sha256": "565720a7d6b873f1168938ee2aa1cdd6dec3bdd0735665197d480b0fd04a8a14",
+      "cache_body": ".cache/gallica/a58afab7bfed7906caa7687496bd2b703619de60ef47693f85cc4598bac12661.body"
+    },
+    "119": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f119/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329752.396424,
+      "content_type": "image/jpeg",
+      "sha256": "cac9da8bc028a1d315ba84ae16938aad8ba0b4cd8be5d82157fceed3aa023981",
+      "cache_body": ".cache/gallica/30c3417a923a03e4b15614206e5c83f6c2f4cee9bf5a62faeeec0699685b0b20.body"
+    },
+    "120": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f120/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329753.5348616,
+      "content_type": "image/jpeg",
+      "sha256": "f80536b65ea772a5695917cbdaab292feea67270c80d13599c664ef9b11c06ce",
+      "cache_body": ".cache/gallica/d6158eb7987989ee347b7ddb42522ff13a4b8f7858bf5f59cb3bc3043f268bea.body"
+    },
+    "121": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f121/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329754.4857724,
+      "content_type": "image/jpeg",
+      "sha256": "e6f954e2351f4fa827f9bf476f4f1893b397204c2f68ebfde6a59fdd2229db9c",
+      "cache_body": ".cache/gallica/f8d2832f572951c6c8335853f910b116d678b540a4920e2da5ee4f18b92697dc.body"
+    },
+    "122": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f122/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329755.3444312,
+      "content_type": "image/jpeg",
+      "sha256": "01e1058a9ba9ba2c498b32acec7f448a19cc0d559e710df09cfc16819ff6208c",
+      "cache_body": ".cache/gallica/a28794c54216742394c3d2f2a77563099f8639a4237c0c5f3e3aed90a84341a5.body"
+    },
+    "123": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f123/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329756.4516654,
+      "content_type": "image/jpeg",
+      "sha256": "ca32b5f017e768ffcfc7e0f47940dd8aceba93e8d6e5ff14ca930d92e61b1820",
+      "cache_body": ".cache/gallica/06ddbe9f74c1085397befa15adb65e271dbb2bfca07653bf433480286393d6b6.body"
+    },
+    "124": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f124/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329757.5559895,
+      "content_type": "image/jpeg",
+      "sha256": "2c4da137a5a6011bbfad11f34cec9c4a268df3e2f8811c3a863fa4b7bb3a19ba",
+      "cache_body": ".cache/gallica/065feb82473728ab6182c0a1f160d1ed96b4e3ee4f5996aa15299e4e87a6588a.body"
+    },
+    "125": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f125/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329758.3003407,
+      "content_type": "image/jpeg",
+      "sha256": "61149559c3534ad7506604d0dbf8cae87efcc74984d2a6fef2c7240c19fc7933",
+      "cache_body": ".cache/gallica/f96fcca0d9fafcabb45b3af7d4b4c76b22bc2e6ab5e3d9ed918978e15b6a63c7.body"
+    },
+    "126": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f126/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329759.2779813,
+      "content_type": "image/jpeg",
+      "sha256": "bea562490a8b7a0e8be5eea9edee8d36a5e6909a7a65cbb5ea701b002af3a261",
+      "cache_body": ".cache/gallica/4675d7314f1a5f13ab471b94521a35a0d6e130630e3fed873851d15df9cdc7c8.body"
+    },
+    "127": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f127/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329760.3826365,
+      "content_type": "image/jpeg",
+      "sha256": "7264a9c6b21089e2bbf70a346c0dfbecfa1b5b4323d76d7f44adad852aabc404",
+      "cache_body": ".cache/gallica/ddf750183f7c91d80250daf481cd75f39ac6a37f3a78595da3d7011cb3054828.body"
+    },
+    "128": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f128/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329761.2026973,
+      "content_type": "image/jpeg",
+      "sha256": "f32715d3fa5148d5c3684a2636b85a7171b066addcdfae27177a122710ab69c1",
+      "cache_body": ".cache/gallica/3bcc653a19913a85415a9cc56fc805ee36e60d6aaf5f9de7551871f4e5a1e6b2.body"
+    },
+    "129": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f129/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329762.4076905,
+      "content_type": "image/jpeg",
+      "sha256": "303720e2476088baf19de07ab0dff377472f36c11cf337593227df69e140ba83",
+      "cache_body": ".cache/gallica/31cdf4add5c91e8ee224c059adf7b37638697e29b62a9d65e83dc5e06dc26db9.body"
+    },
+    "130": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f130/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329764.0700853,
+      "content_type": "image/jpeg",
+      "sha256": "8a04b3716bc59700b30af603b12b9cb7b2eb8409b0aa77bb3faf1a12139f2da7",
+      "cache_body": ".cache/gallica/fa732580166e1b62a679633cdbbd31430b0ac3f428911cf9df535885b535c62a.body"
+    },
+    "131": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f131/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329764.561082,
+      "content_type": "image/jpeg",
+      "sha256": "e4c3375bce7a20678f24257580d5c55f8cdf9dd35f942db0e2cc93000259acca",
+      "cache_body": ".cache/gallica/8d4be773c3c4a061e33fd6807e944fba3555b70e97dda5bba1037cf8eb2f78ff.body"
+    },
+    "132": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f132/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329765.5126436,
+      "content_type": "image/jpeg",
+      "sha256": "9bc3e0da78ac3a5eacaf37bbee0a5988055ca3e3794d445bbc36873389d9c33a",
+      "cache_body": ".cache/gallica/04eea25f2086664428709d55ec8516c2b08af9a769896e397d67fe5d5b75d449.body"
+    },
+    "133": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f133/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329766.7710059,
+      "content_type": "image/jpeg",
+      "sha256": "a01218864df343071d78a2486244f2d71cd5cb0439521c62de82dd71b513824c",
+      "cache_body": ".cache/gallica/04f2aff845fce6e2e7c6045b2e1cf71ccaf388917a72150ce8d213fcb114c517.body"
+    },
+    "134": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f134/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329767.7570074,
+      "content_type": "image/jpeg",
+      "sha256": "6092b397e8aeeb4c4f689c932e30759e802aa2c70e4d69126e5db8c7b6da7827",
+      "cache_body": ".cache/gallica/767152aa88f1d718c77d2deed627b58688d6e9201f8b4ae9af8ab977b3aab922.body"
+    },
+    "135": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f135/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329768.7394311,
+      "content_type": "image/jpeg",
+      "sha256": "80f72476eff11598a337e359eb39eabaec4a923d7294957f982db88b9ae6a869",
+      "cache_body": ".cache/gallica/b52901bb3855f9992f01845abd4319699e6a72830c4aa0121eb56d2da080a9e6.body"
+    },
+    "136": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f136/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329769.4766662,
+      "content_type": "image/jpeg",
+      "sha256": "2c3f2e3d97fb905296e007f683baee911a07cedf0b3f2af9ebc62fdbfc4628fe",
+      "cache_body": ".cache/gallica/1516af1ebbdadfb035d000a9e526e2e4873d6f920171af3037d3b89490b94235.body"
+    },
+    "137": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f137/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329770.5466,
+      "content_type": "image/jpeg",
+      "sha256": "492966df0d42e6def3182d20960bb2862f6c476aa772f85a032914d0ecf0f3e9",
+      "cache_body": ".cache/gallica/6312309bbba10e435f886b26e99b5b33e4433b6e1655c1bb730e602c2876692a.body"
+    },
+    "138": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f138/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329771.514038,
+      "content_type": "image/jpeg",
+      "sha256": "aa900eaa861f3ad694fa73d4e5c1a1bdee9e688f395cc98f1be7d4193f427f55",
+      "cache_body": ".cache/gallica/d40b648fd7d5c659fe90428a99393393aa3f2ece8eee9e629477ace91829817c.body"
+    },
+    "139": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f139/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329772.5491688,
+      "content_type": "image/jpeg",
+      "sha256": "bc1044b3b7894c39622e1f3d2cd921ca2bafbc075440ea563f95952236ad9911",
+      "cache_body": ".cache/gallica/2a8b2eb1fb0f126dc7c99fd6eb80758d2172aae9d1641293562d04897bf5cbb6.body"
+    },
+    "140": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f140/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329773.5722668,
+      "content_type": "image/jpeg",
+      "sha256": "e1f8c65f2a333aa01f04dba3cf1690149d2f131d3d97d53dcf0679740405b9a1",
+      "cache_body": ".cache/gallica/5cfc8d9f52895e8b291533f6ee4739f5c4b5e626a29d0d01bd9ac1f07f01b9f5.body"
+    },
+    "141": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f141/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329774.5246706,
+      "content_type": "image/jpeg",
+      "sha256": "4d053de2d02a2aa7936072ee0f6c03ccf39835827983e82e2ddb98bf7b756311",
+      "cache_body": ".cache/gallica/6b62ec84d9f6892c6ce7712cba0ee65afbfbfc02e77e910d39b3dadf44c277af.body"
+    },
+    "142": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f142/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329775.534894,
+      "content_type": "image/jpeg",
+      "sha256": "ed6ca1cd209b8aefd643eaf24de045426538c1c4b86ae409827c2e858fb816b7",
+      "cache_body": ".cache/gallica/7954990ae6735e6371f1479a74a585f23af931d44d3d3ca47dbe406ad27c05d2.body"
+    },
+    "143": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f143/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329776.4809787,
+      "content_type": "image/jpeg",
+      "sha256": "227e95b1a2c313497d82591809956461969fe64a8558f671328e78a28df0c3c1",
+      "cache_body": ".cache/gallica/f42f8facbc8e76c8fccf2e0a1a9b430d206d64c7bb120809e1acdd142940a3c3.body"
+    },
+    "144": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f144/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329778.5143783,
+      "content_type": "image/jpeg",
+      "sha256": "ebb3a125add99ce2bbcf09f9873129e41545854c06f893face5e4fd455b485cf",
+      "cache_body": ".cache/gallica/7e329aa5e47a06c3a5cfb8faab17859b25d93ced937b37da08249f02cf9aac7e.body"
+    },
+    "145": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f145/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329780.6787062,
+      "content_type": "image/jpeg",
+      "sha256": "fe13ae1d21382a246712d6b48b7f3a5261c8dec8a03fed7d79ca53a87be24db8",
+      "cache_body": ".cache/gallica/24237ba54265149291a62df2a61b357e78b856ca987ca027a7da375add67c6f6.body"
+    },
+    "146": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f146/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329781.7623434,
+      "content_type": "image/jpeg",
+      "sha256": "602b808a5a15fd03989c076ca042d6c180f4768a03801f74bc464879fc6f2c41",
+      "cache_body": ".cache/gallica/acb6eaaea8501cce1667c313e2b4a5cc492449b8ed1a74ac2f6c2861e2a32d5e.body"
+    },
+    "147": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f147/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329782.7468967,
+      "content_type": "image/jpeg",
+      "sha256": "6ba4d3ac156ee62c484dcfa738aab133be7ef3f57b745cb23202aa8441f3abda",
+      "cache_body": ".cache/gallica/201a91c3ddf3b5a0c5f754320d3cb3e55e383cf9e3a60230ee5899d816d105ae.body"
+    },
+    "148": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f148/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329783.7951667,
+      "content_type": "image/jpeg",
+      "sha256": "b8fc8c5c1cb0a80789d14d7f52c5d9afb0a7122782aabac502930c5377b7bfae",
+      "cache_body": ".cache/gallica/c68da7cce91789abd8ae79cc12735da111003cc8b78c300e96a51b92fbe054c2.body"
+    },
+    "149": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f149/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329784.5977113,
+      "content_type": "image/jpeg",
+      "sha256": "7a5f1a1e4d795e8ee0cae4837e9f7d576a87d9c30c1341214fcdb372f0157a7c",
+      "cache_body": ".cache/gallica/2d9e8cb02ad579023c55469b17390ffb90544b145db03598e64957abec560095.body"
+    },
+    "150": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f150/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329785.6973636,
+      "content_type": "image/jpeg",
+      "sha256": "003a66b7977dc3288335062f7592a8f3981e4295cd506935f1a03d76848c15f5",
+      "cache_body": ".cache/gallica/bfb61787450932e6cac4702894eb4d29f7073d65442c9c9d42b9078ff4df450e.body"
+    },
+    "151": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f151/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329786.3373835,
+      "content_type": "image/jpeg",
+      "sha256": "05ad2248f28c0a32905339db0a7b6fd495ca41798e452a19c43cae4414e81ab0",
+      "cache_body": ".cache/gallica/7d49a6ec663eb239556b963984c36f4913d3803b82338dd672fdd9f47a8c6899.body"
+    },
+    "152": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f152/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329787.4136503,
+      "content_type": "image/jpeg",
+      "sha256": "4d55cf7babe6dafec72b4cca59771d5d8f87c38bc8d5b932e0d66d507b13cdf0",
+      "cache_body": ".cache/gallica/e97792e82a3e669ea89b5e71d3d96662a2571eeefafb5413e2b6dbaf8e0fb4d8.body"
+    },
+    "153": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f153/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329788.3990965,
+      "content_type": "image/jpeg",
+      "sha256": "835e75dd4182f3d19ffc4172491414a2b3cadf8c3e0e49274f03c1796ffe179b",
+      "cache_body": ".cache/gallica/27c4e4b918194f992acbf351f1c516206b28b5701c2e407049da4f5971dc7cce.body"
+    },
+    "154": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f154/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329789.2596276,
+      "content_type": "image/jpeg",
+      "sha256": "d196191ebf11c5011c2798b761215498b845c119341868c5a6312ee9c6a17d85",
+      "cache_body": ".cache/gallica/29fefaa6f48802dfbcab5479fde405e91c464bc2227cb6c6ef5f11699de57a66.body"
+    },
+    "155": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f155/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329790.3651953,
+      "content_type": "image/jpeg",
+      "sha256": "643ff6c17ff3639353913277758f5bd06d1065e8a906f0667bf04563be207ea7",
+      "cache_body": ".cache/gallica/2383ee253d55907de7e76d4b19814d25150fc54d2e41da30cd987f67dcd8deb2.body"
+    },
+    "156": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f156/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329791.3480117,
+      "content_type": "image/jpeg",
+      "sha256": "863fc6ca565a45971418fa3ce2ca08c8c223318265815c17a83a0c4de6e6ba9a",
+      "cache_body": ".cache/gallica/c61e89d2c1f185e8fdd83226c0325afbb55a4028a6968cde5db4e37cd35d5b32.body"
+    },
+    "157": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f157/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329792.3342345,
+      "content_type": "image/jpeg",
+      "sha256": "98b23271e8299c341a6579733858e98fc52cc12e0f3feb0fd2aed2160d5ef78a",
+      "cache_body": ".cache/gallica/5d0007ae077c0480a2236b548d7455efefc2e559288c632b3c7525d0069d12eb.body"
+    },
+    "158": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f158/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329793.9199672,
+      "content_type": "image/jpeg",
+      "sha256": "cce75cc25ff0fa3979cf218f44df6fad26ff8e4447e82cd70a6e68596e3b994a",
+      "cache_body": ".cache/gallica/b6e034b9aa75364ab03388d6e0b2c9eeacf633d160b676e248b3dbcb9fe208f1.body"
+    },
+    "159": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f159/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329794.5741255,
+      "content_type": "image/jpeg",
+      "sha256": "0330f343a22d1f8ef68f3130f03c7f0bf7289e642b0f482081a554952e099023",
+      "cache_body": ".cache/gallica/97e79f8ab7e49c36c3179e227685813f74d2da902c44e63da4a2151e207d2891.body"
+    },
+    "160": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f160/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329795.567811,
+      "content_type": "image/jpeg",
+      "sha256": "6c31a664c0a18ea193378aa8840a1485927d2816d8ffc4058921b08be19f47d8",
+      "cache_body": ".cache/gallica/224033e941d699ea0826e23843e4a12a3577b2c33140cb834b371b33bd9ff8e1.body"
+    },
+    "161": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f161/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329796.5091903,
+      "content_type": "image/jpeg",
+      "sha256": "1254123333a199bbba124701e9096492100efe86f7d1f38e6606864a3a7b1481",
+      "cache_body": ".cache/gallica/7fcfbc7c183ae854cb781de3bf8c4e6a577b2c8f90bf8dc36b502f6fae26f478.body"
+    },
+    "162": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f162/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329797.352109,
+      "content_type": "image/jpeg",
+      "sha256": "aa61bf75f5760212d87a3d2f5e371940a89b148d117d104e6d80cadf2e134770",
+      "cache_body": ".cache/gallica/9d47c4f50aaed79a61aa95548a9718c84a9f1701ae762492512addb507c14ae1.body"
+    },
+    "163": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f163/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329798.4766405,
+      "content_type": "image/jpeg",
+      "sha256": "da50ef187ec3e9c869879c5a22b0d92c853aa70394e9393bb3aaba050c1b4c04",
+      "cache_body": ".cache/gallica/b828f6632ecda85747476312e7059047a24170c2860a75a41c37a3ebe4fbe06a.body"
+    },
+    "164": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f164/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329799.5884945,
+      "content_type": "image/jpeg",
+      "sha256": "5d38d1ec06865a51ed0d233ace8e93c4e61deb081decd614e42dcda18ca274bd",
+      "cache_body": ".cache/gallica/7cbc11b46ebe7f48265d144cdc876c809e0b6ac563bec0bbed8f2508eaff6d31.body"
+    },
+    "165": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f165/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329800.3026347,
+      "content_type": "image/jpeg",
+      "sha256": "f55dea598c9ad79615f50cf0765238cb12acac771b1087d1d9dbd4c5ebfa1586",
+      "cache_body": ".cache/gallica/7c80c40b008cf3446afb62eb2b3ade80cad1da518e76cd517072ca5d408e6811.body"
+    },
+    "166": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f166/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329801.4244902,
+      "content_type": "image/jpeg",
+      "sha256": "358804f11f7f93ad529f95160817bacde076af3bb826db995235788988097fa6",
+      "cache_body": ".cache/gallica/1ba3690e747f4998a060e25fd9d43d879e943cca2bb9a26ed925e90e0fd5ed82.body"
+    },
+    "167": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f167/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329802.6532876,
+      "content_type": "image/jpeg",
+      "sha256": "5f4252a9b039b7ccca6f7f5b630ab87548ab7e7c21fa53cc6fd8640f6b18d1ce",
+      "cache_body": ".cache/gallica/00f96faa41392874c0be996e7c74ad10c7fe80e90c42f947ff175efff31b0e6c.body"
+    },
+    "168": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f168/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329803.5144663,
+      "content_type": "image/jpeg",
+      "sha256": "ce64d812513a169e49493ae87842eaa30563ce952cde887c09a2847f3a79eaf1",
+      "cache_body": ".cache/gallica/19b8a31dd17ac0b0a95c6a91310b5b38784c272f61205b704a307906226736e7.body"
+    },
+    "169": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f169/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329804.6220014,
+      "content_type": "image/jpeg",
+      "sha256": "5b9ee1f9b311e3c1ed879c323454c36a5fc4e9d7aa51072191d882675fae25cc",
+      "cache_body": ".cache/gallica/de9f81e412bd9fed8d83b5d2f67eb7f44ba493411114c82a7ec4fadf7a5851c2.body"
+    },
+    "170": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f170/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329805.3142157,
+      "content_type": "image/jpeg",
+      "sha256": "f24deb0e93c0b5782eb852ada6f2ff1897d18f660ed21ec2a16b774917f2c812",
+      "cache_body": ".cache/gallica/6d3fd2fc255c77ecf97370f231a2febfaba7097f7019c40caad8a96246a375a9.body"
+    },
+    "171": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f171/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329806.7095494,
+      "content_type": "image/jpeg",
+      "sha256": "27c4df3efe1bf9c8328078cb7b79ed595cb8ef841663fc4a0e625bade648100c",
+      "cache_body": ".cache/gallica/ff19f7c2bf5e347e3274bdf7cc8bca26aefeba361278ab78f7fc5764beec27cf.body"
+    },
+    "172": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f172/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329807.9231548,
+      "content_type": "image/jpeg",
+      "sha256": "5e8cfb0def2703dacb7eafa6ee8ac04a6ad70af7e9c78634d3d27a01a32d2f03",
+      "cache_body": ".cache/gallica/87311609e0f989022d1ae40fba061ca9a83969eac63a80fb7f3ef6ecc7b5dc6d.body"
+    },
+    "173": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f173/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329808.4287055,
+      "content_type": "image/jpeg",
+      "sha256": "fe5c9733a6e5b45e75306c382b8a2e38dcac057dcbaafbdfaa372e640e6e9ade",
+      "cache_body": ".cache/gallica/21d9208d62909b1ab3fd91516118deb9c55997345f1486be145f41e5d9538f55.body"
+    },
+    "174": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f174/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329809.4129677,
+      "content_type": "image/jpeg",
+      "sha256": "b58d86979285f20b5288b127461f270fdc83b1f2e786ebf4eb754946b2063d4b",
+      "cache_body": ".cache/gallica/9184717f895005cc6c991c2d63e993c9b1cfb64e642c9da8ab204febeb2c5e85.body"
+    },
+    "175": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f175/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329810.4621327,
+      "content_type": "image/jpeg",
+      "sha256": "679c68db2faa40abb82bf2a1625009ff4fe0804e19fe40d4cca228d757f1cffb",
+      "cache_body": ".cache/gallica/368501fdba808ae429c92bc624927eea89ddc1683d650ad8df00ca0a234dbca4.body"
+    },
+    "176": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f176/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329811.8257,
+      "content_type": "image/jpeg",
+      "sha256": "6ca9b4050a361420b8f4125e23874624477e31ceedb5c7d0bb44332a8c437f33",
+      "cache_body": ".cache/gallica/e808bbf1ae8a7bfdd09bce5c9b5110d6318741868c896b01e4b0d800a220b9cc.body"
+    },
+    "177": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f177/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329812.9764118,
+      "content_type": "image/jpeg",
+      "sha256": "d195dfe537fd649fc22718e2a32276c24efb35efb88bccfb14333f4cf4a9f76c",
+      "cache_body": ".cache/gallica/1faac60649d1735987d8d98a654e2e3ddabd1e75b7db92b233b73885b93bd48a.body"
+    },
+    "178": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f178/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329813.5909066,
+      "content_type": "image/jpeg",
+      "sha256": "c80e3551b8e56e520a20fec4066dbfc46a7eb7e8d67d888b6cf342d8963d9b2c",
+      "cache_body": ".cache/gallica/49ec62a672879e87757061593655f3b7f7a367d0a38f0d1005c3930d3550979f.body"
+    },
+    "179": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f179/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329814.682107,
+      "content_type": "image/jpeg",
+      "sha256": "7dc67a36e06b03dbb13e62df493509d5233ab2f850e57c135071bba6cde5e871",
+      "cache_body": ".cache/gallica/7bc3a91516f3c578b718c136c06f715b657ee3c7b402e3b539b859ce3c22a5c9.body"
+    },
+    "180": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f180/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329815.555128,
+      "content_type": "image/jpeg",
+      "sha256": "f08b7350bde08e70e4e6e13952af8226af1692b818f5a038047385fe21156850",
+      "cache_body": ".cache/gallica/c5a6e1b039b33aad82413f587c1cf6c888dda9465339457934096ec70033738c.body"
+    },
+    "181": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f181/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329816.528064,
+      "content_type": "image/jpeg",
+      "sha256": "fca8a1af052297627ea0787a1ff6ccd7a29fa419c24a021f1196ae0445d1a56b",
+      "cache_body": ".cache/gallica/50a59bdb33385b0983e441b9efbaee6162ec715f2492a0c2d56c52a4d27bdff0.body"
+    },
+    "182": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f182/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329817.7165244,
+      "content_type": "image/jpeg",
+      "sha256": "cdda32d1e2b9d2f28ecde38b74853f02f5c757d9bdf429c2a33d5f07e3cd2c7a",
+      "cache_body": ".cache/gallica/7cdba8b9be0abb7bcebd43adc0679e0ced1c34fae3c32ee015dd42c820abc6c2.body"
+    },
+    "183": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f183/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329818.7246273,
+      "content_type": "image/jpeg",
+      "sha256": "ae9caad1e9835688e04696c7b1b5e885649cba1bee7cea7f9e74668b9b1fbd01",
+      "cache_body": ".cache/gallica/b39fde7030a6f0f1a59c34f61fadb343e02e5cac6b0dd56560e107758756192d.body"
+    },
+    "184": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f184/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329819.61063,
+      "content_type": "image/jpeg",
+      "sha256": "da68169c83f5dbfd7db6922b7373730dcb5b72831fafef58c5d286fa68e9f1cf",
+      "cache_body": ".cache/gallica/28a02a0ee82bf0dbe7132ab47407aa5abfa0c7c6d82bf91e41e2917c802dc0d4.body"
+    },
+    "185": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f185/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329820.4563103,
+      "content_type": "image/jpeg",
+      "sha256": "925dbcd45b34386cd11ac772185969232f75508b34f9305cd623b59cd3d12a92",
+      "cache_body": ".cache/gallica/33a5e6c26af07ea1094e4f0e2ab825924dde55a3fbcd5082ea1be8ca8b0f6f8a.body"
+    },
+    "186": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f186/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329821.5982752,
+      "content_type": "image/jpeg",
+      "sha256": "34412f389269df98726771a95e48f94ec3921e2fc3e1ffd38dc67c1aec2d4235",
+      "cache_body": ".cache/gallica/6988c990d7313285addef8040825de411b770d168c4d2a95f270608867e0ffa0.body"
+    },
+    "187": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f187/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329822.6079934,
+      "content_type": "image/jpeg",
+      "sha256": "f7a02faee6532c45c175fa8c4f5e1667eae30b9aa86658707e94a26573b22992",
+      "cache_body": ".cache/gallica/66289a889ddddb07a58b4f8590d9284593f8d4d7bee3b94dd42c8965df03a04f.body"
+    },
+    "188": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f188/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329823.5432885,
+      "content_type": "image/jpeg",
+      "sha256": "5815b6559a6f611a9fe57567d2d47980287d48563b8e971f5df53cdc217a4bac",
+      "cache_body": ".cache/gallica/0002f026ce84f134da2876b8c70461b3d584ef0ed0adaf0f41e43ea5f88c6b9b.body"
+    },
+    "189": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f189/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329824.4870198,
+      "content_type": "image/jpeg",
+      "sha256": "6168ac29b640848b69d1b33101cfb46680b2375c961c22d373bc742dcf806ef1",
+      "cache_body": ".cache/gallica/d8f4847fcb4adadd1d16589c645e1f780232d7b079c7a92b2341cc1cccdfd766.body"
+    },
+    "190": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f190/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329826.0162957,
+      "content_type": "image/jpeg",
+      "sha256": "ce23f6c92787ef5e52f0d85bdb3f9ee5c90b291b2dbec401d01e90cdce20d748",
+      "cache_body": ".cache/gallica/676a2e2f49de828979f59e1e242c6f62b1ec9d92836cf5da41d326bbbfb969cb.body"
+    },
+    "191": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f191/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329826.5640182,
+      "content_type": "image/jpeg",
+      "sha256": "e50b898e60ad72537c415aea6ab1db3a464f7995577e4f34eecafa73632d93f0",
+      "cache_body": ".cache/gallica/2b3753e216584a27ccf5b6d1384059ef8751c126debbf15d7bbeb456e3e2df37.body"
+    },
+    "192": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f192/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329827.7234552,
+      "content_type": "image/jpeg",
+      "sha256": "2de80e61cf9a10439cd0b6a1b8c30b69380d578a72e1f1bba3decfdb0b066583",
+      "cache_body": ".cache/gallica/28d3d8c0e110c9c1a8f3e38f934d47f2796012f8c152bb4f5d135276d6b6974f.body"
+    },
+    "193": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f193/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329828.5812185,
+      "content_type": "image/jpeg",
+      "sha256": "00e01c926bf05ba154b64cd41339dd395f25ac11fe986ed5a75910895eca1d37",
+      "cache_body": ".cache/gallica/f9027d3b99fb9c01cae84e5c629005213d35a2107f4938d7806749dbd1cf05b0.body"
+    },
+    "194": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f194/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329830.0577092,
+      "content_type": "image/jpeg",
+      "sha256": "1144214bc07e9726cd4f9acf0a9085430d1e26fa636ed22de1f65224dd093b19",
+      "cache_body": ".cache/gallica/552f17e0452a0c0cb14babad39293d76237dd67b4dcc25a483a8c20277da1408.body"
+    },
+    "195": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f195/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329830.5500603,
+      "content_type": "image/jpeg",
+      "sha256": "551fd9b55a716cbbdde933e4ba9ddb5c699399f1f5e7e7732f9da21f7aefd1f6",
+      "cache_body": ".cache/gallica/479712ffdddca7910c30ca7e1a1f03741b8c02848f021b78bc7c28234bfe775b.body"
+    },
+    "196": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f196/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329831.5313106,
+      "content_type": "image/jpeg",
+      "sha256": "58cb7de49e8836db4a38240d99b6a3fbb0b9228a070f436feccf8b88ba7be4a2",
+      "cache_body": ".cache/gallica/a83e4d8ff29971d43b7d66941c395d5ad80fd0b63db862208e4a3aac3c77f3ca.body"
+    },
+    "197": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f197/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329832.7123601,
+      "content_type": "image/jpeg",
+      "sha256": "f6cf737ab8cc0cf052c4baf65699318f740426057eaa28e2aa680c7f287c8aaf",
+      "cache_body": ".cache/gallica/0848f50bfd890bea1131c942963edf2434534fd4b3d8f311c3ad6cfaf8b94668.body"
+    },
+    "198": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f198/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329833.5914066,
+      "content_type": "image/jpeg",
+      "sha256": "2bc4b659d01714cf07c7a96b4a4fc69fc907b7022d1c9cbfb9c72273a35a8ba1",
+      "cache_body": ".cache/gallica/1afee4d8386e32026b27298e7ac4d4d564767ab492d506f12d17f2b069517ebe.body"
+    },
+    "199": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f199/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329834.492329,
+      "content_type": "image/jpeg",
+      "sha256": "6038e553511092a5b1c8a8e06e3416d18686fda5c3b31bec374c3b73b7bfd293",
+      "cache_body": ".cache/gallica/81ad810b51a89441adac0c72d555749eede502f7a0180009f5c0b9ff93b7c205.body"
+    },
+    "200": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f200/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329835.5869064,
+      "content_type": "image/jpeg",
+      "sha256": "710bb6e84c64b3a1a27405571aed83ea8d4997042cce7084aeb10a2a4099b057",
+      "cache_body": ".cache/gallica/cae5b3c679f9988411164b10f5a576f251c44308d36d99d187e08e617aaed236.body"
+    },
+    "201": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f201/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329836.7423432,
+      "content_type": "image/jpeg",
+      "sha256": "633eb8c4d4d99b1d1b7704723766ec4085886e11afee0b463c2e8984742aeac2",
+      "cache_body": ".cache/gallica/6c038991b755a3b6de932f7e9cb6bc53f86a95923d412e539aaf12015a552787.body"
+    },
+    "202": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f202/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329837.9204285,
+      "content_type": "image/jpeg",
+      "sha256": "e1f2eabc22c58845b421414f66dc9e52597d7ab2d75bcbeb531ec8b486b81b6f",
+      "cache_body": ".cache/gallica/4b84c2afc55aa4bb417c0463cf1058b5a4bc6851255cca9c321c6c343e96aa0b.body"
+    },
+    "203": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f203/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329839.3964033,
+      "content_type": "image/jpeg",
+      "sha256": "dff008306b88b20b9dfccc33428e1e26064d66e3df3e51600078a3254043b48a",
+      "cache_body": ".cache/gallica/3d42b151dda7dc3e4d19a5bf3396065600bd668cc7c31a347f6ed113fb728794.body"
+    },
+    "204": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f204/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329840.5038502,
+      "content_type": "image/jpeg",
+      "sha256": "4fdbc7e364aa176b1fa38993e456d90b73f0f44cefbdeee7ce682755a8d9593b",
+      "cache_body": ".cache/gallica/b592d6faa6d36c94fca020e8a4e9ea38bbca2384c383df896726fdf7fa6b5b7e.body"
+    },
+    "205": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f205/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329841.608003,
+      "content_type": "image/jpeg",
+      "sha256": "cc75663d783b541c4d29b222d28c0a20c3628c23d42fbb0766638999ae994bf4",
+      "cache_body": ".cache/gallica/d606a276cd3e0bba90ffdc08a42b6f031070235beda357bd8ba407d9c8532c94.body"
+    },
+    "206": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f206/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329842.3459272,
+      "content_type": "image/jpeg",
+      "sha256": "48383a9798cd587e33b2c8be5a66fc5cec290c74f1e8e4d522da05d827c2308c",
+      "cache_body": ".cache/gallica/ff89eab4d4fd269f02ad072967aac180d43f68bd3baac38373f6cfa8be73def4.body"
+    },
+    "207": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f207/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329843.4498637,
+      "content_type": "image/jpeg",
+      "sha256": "ed19fd82e70dfd33e51f557e9d69a53352faa770a9b03115d93683eb5a403675",
+      "cache_body": ".cache/gallica/042a60975dabfd2124f851a4ef56a18c408f1d41aa497d102cdf1c019de6a28b.body"
+    },
+    "208": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f208/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329844.1881375,
+      "content_type": "image/jpeg",
+      "sha256": "e416ecf8a0c950c1781124523422e5aa7a4f26bdabe58988682958084212a57e",
+      "cache_body": ".cache/gallica/6bfb51076f6abfd2db0d57b78705d3c108af28f5addda0181354967e082d1ecb.body"
+    },
+    "209": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f209/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329845.0943115,
+      "content_type": "image/jpeg",
+      "sha256": "18713bbe3a3abccd9020cffb37b78ecd704db6fc2bbd73dcb8a06776a1dcbbff",
+      "cache_body": ".cache/gallica/568e0394f0579718c901b77fe6ff321bf7c6e7efb5e8f3ac8c0b1bff54c7e043.body"
+    },
+    "210": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f210/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329846.28663,
+      "content_type": "image/jpeg",
+      "sha256": "0476c48cf3fb5734d1fe3f8ae9dd205c4251346ace387c4f6f2db0faf4cbfbe8",
+      "cache_body": ".cache/gallica/d6d7eb45ff4b1327cd12da1047ceb762be100dbe2f77720cc9c0683816ac289e.body"
+    },
+    "211": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f211/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329847.6294498,
+      "content_type": "image/jpeg",
+      "sha256": "74c941d6cac4bafdb1b44e732bcfbebda0dfccb20b87aaa023ad68bb5ad43ebe",
+      "cache_body": ".cache/gallica/8673cb3ddcab81f6a91e387dc04e9eef290c88d80c20f1408ce9debfbae212c9.body"
+    },
+    "212": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f212/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329848.613686,
+      "content_type": "image/jpeg",
+      "sha256": "226e21c62d0e82aebe7985ea85a0cdae996243c3ad3f97d3cc129ab3e74d102c",
+      "cache_body": ".cache/gallica/91353d633b30c80047c9e15adf7327e1d78522bf77993c5ff7ceda424f6eb814.body"
+    },
+    "213": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f213/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329849.5942607,
+      "content_type": "image/jpeg",
+      "sha256": "84ef588696e014e0a1eab1880425a9b61f964d57fd12d6f482e093dbfea497d2",
+      "cache_body": ".cache/gallica/8dff5556092833ef49ee8d38259c58cb51c4eae128ed9e7f2785de177aa5d893.body"
+    },
+    "214": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f214/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329850.5782018,
+      "content_type": "image/jpeg",
+      "sha256": "5eda7d580db8e9921bdffac7668a8802b5bd90ccaa4e24c39b4c09b9667051d7",
+      "cache_body": ".cache/gallica/ff51dd0f80374899df4ba91ee27aa64d2b32b18c2e93a053e49833b3c27d9639.body"
+    },
+    "215": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f215/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329851.3156466,
+      "content_type": "image/jpeg",
+      "sha256": "ace6367d5c10a005d2f82df2d3d44056f9acdde1bf2a945dfd086db538c15ea0",
+      "cache_body": ".cache/gallica/21b0242d29c181b62e66512a3bfa6bedb866c331ccdcbd3969222a4e13e8f7e3.body"
+    },
+    "216": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f216/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329852.175642,
+      "content_type": "image/jpeg",
+      "sha256": "1884beb31eccc29af8fdaf7947ddd7c68bdd0f489783dea7da7be14df354a7cc",
+      "cache_body": ".cache/gallica/114091303b955b98af7e33b34e5fa518874b93a789c6ef54cfcf5ad435c8e20e.body"
+    },
+    "217": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f217/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329853.2406075,
+      "content_type": "image/jpeg",
+      "sha256": "2da064e4f91a509347619d82fc77c5843caa2123b83818f07798f9beeb031594",
+      "cache_body": ".cache/gallica/1e25719db66bcf656d1c31a21efbd89b92b187d41fd1d19fe6c3227939bdcb6c.body"
+    },
+    "218": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f218/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329854.5091887,
+      "content_type": "image/jpeg",
+      "sha256": "712e087c5c9ff42f42fd9baaab0c1a05795749cb729928c34f615d9c191e9ba9",
+      "cache_body": ".cache/gallica/11be7d0aae47d2f7e1cf7723109d347a36799f11a5ba151030f000c7cc470eda.body"
+    },
+    "219": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f219/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329855.5365143,
+      "content_type": "image/jpeg",
+      "sha256": "3b653af98c6e9bc77613bd927e256b964a8d0fd764eb9c8d59ab2b88e097fc14",
+      "cache_body": ".cache/gallica/f046f22dac8ba14b55c4d77eabb3b1d15aba480933e05ea8ce369164e267dbac.body"
+    },
+    "220": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f220/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329856.967886,
+      "content_type": "image/jpeg",
+      "sha256": "0f402b8b08c6ff58fb127ff49030b69f19acafb019d1338a18ba438f61214494",
+      "cache_body": ".cache/gallica/97d1a334ad5dc8a30580aa3edda1ddd66f656a101cebef9f75869035cae62220.body"
+    },
+    "221": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f221/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329857.3923297,
+      "content_type": "image/jpeg",
+      "sha256": "4df23920303cc0e8c049af88c43f1561901677e3467a28fd0cfbda1f83a9c057",
+      "cache_body": ".cache/gallica/b20c3944b6ddb3411fd8e1e419f64d0bd5e7747c769598e22b25e3786c4a4f48.body"
+    },
+    "222": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f222/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329859.9197664,
+      "content_type": "image/jpeg",
+      "sha256": "dcb8b8ce489c339d2f42232327aea3c0686f0a00df28c6fae8b311f51cb4f939",
+      "cache_body": ".cache/gallica/8e5798e1d3826f5348e0a75d2141bde385137513e5efa0feb5920000dde4d2c6.body"
+    },
+    "223": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f223/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329861.6371963,
+      "content_type": "image/jpeg",
+      "sha256": "12d913877b4a50dd55b064b1020597ed6099ceb845899f2e9c2aa8a3c9a138e1",
+      "cache_body": ".cache/gallica/2325f93f956e50b825b526cec9e351f61753c7d70a17dbe2a7a1523dd1e2b106.body"
+    },
+    "224": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f224/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329862.6222465,
+      "content_type": "image/jpeg",
+      "sha256": "c930621581e0c3b854b88bc847bf2f2334c125ffe55bc4c32b8feae838e5e3d4",
+      "cache_body": ".cache/gallica/30fc9b27fc9a3627a76aafedf0233c6d9f515365f542aa7ae2e98ac3f23878d6.body"
+    },
+    "225": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f225/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329863.4808583,
+      "content_type": "image/jpeg",
+      "sha256": "37dd6bf03d77d26807ef4abca82f1c3d80d0e6ac3c085675085dc783414b83d0",
+      "cache_body": ".cache/gallica/421df0b6b3db467be5c1452fbfc5f466ce17f49e5704fb05b491f89572e8b7dc.body"
+    },
+    "226": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f226/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329864.3422415,
+      "content_type": "image/jpeg",
+      "sha256": "bf136b7d7c75c8d4b1ce5af27f3747cc2e823e375608298efdc0d4d532e500ff",
+      "cache_body": ".cache/gallica/900fb21b69ee3a9585f1097a4c79f0ea325dfa1fb09f15aac6f782cd4196ffad.body"
+    },
+    "227": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f227/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329865.2230659,
+      "content_type": "image/jpeg",
+      "sha256": "f249f27ee09c23b62ded037f4b03f197d2e4b8af39e91f87714b42f3032e4dd0",
+      "cache_body": ".cache/gallica/3995c477b56128a48b8dbe2955365fd0ffa2c224d9eaff3442ffa2a703ae9a3b.body"
+    },
+    "228": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f228/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329866.3070924,
+      "content_type": "image/jpeg",
+      "sha256": "b9ec0990f4dad686937ccf49cdc31a881328ccae4edd8518a9a81364b8d96dd0",
+      "cache_body": ".cache/gallica/9c791f93257b96bd75127ba8590b4218209d59fc9976e7d7c02b36ac73bde85e.body"
+    },
+    "229": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f229/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329868.1097293,
+      "content_type": "image/jpeg",
+      "sha256": "ac743f73a2fd9608c4c45cc98330387744f3f9029a67b921bb99544d20e1c841",
+      "cache_body": ".cache/gallica/76ebfa501b2159b16ab2739d1684b843b04619d1edf08218b1c7a3b1336fb995.body"
+    },
+    "230": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f230/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329869.2520893,
+      "content_type": "image/jpeg",
+      "sha256": "24128543aa1e25323b743d9a276a7b1b0a2693064249f70ce8c4d46d9033832f",
+      "cache_body": ".cache/gallica/34bee6abedff1d4fefef14f5ad99720e4765e4ef0732c0e3d604bd5e268cc8d4.body"
+    },
+    "231": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f231/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329869.749229,
+      "content_type": "image/jpeg",
+      "sha256": "27f34db4e9169e2efa93b398fc0341559e29705580f684ef287223399b97c7dd",
+      "cache_body": ".cache/gallica/a05cb9a8b7a385d5964e34476f7429189feee8591706aeb63b8e97ff2b091d0c.body"
+    },
+    "232": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f232/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329871.32364,
+      "content_type": "image/jpeg",
+      "sha256": "e08beb8f40af1da5eb00c02609465dc8cfac60c8fbd6794020885d59c3badd67",
+      "cache_body": ".cache/gallica/861d3ad1f36ddc9aafa9f2c876d65d21f72dd77f22dca13827c3edda82cc03a6.body"
+    },
+    "233": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f233/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329873.676504,
+      "content_type": "image/jpeg",
+      "sha256": "9432f60ff6ecfdb2f6724cf7729d9f93e5c0654164a9c01caa939fe77643fdc7",
+      "cache_body": ".cache/gallica/45c7493b617996b9227b5ef642f0bd7a7fc67407089e654833f70d3fed5dd00a.body"
+    },
+    "234": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f234/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329874.942081,
+      "content_type": "image/jpeg",
+      "sha256": "837d18a1d10c646e3d1f8ab14eef37a588402a79c384a4c60d967e848101b100",
+      "cache_body": ".cache/gallica/24bcee23207eb2cb92dc46b33a1990c711172b5c8f5c3fc4936d8a8f4b1e8bc4.body"
+    },
+    "235": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f235/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329875.89137,
+      "content_type": "image/jpeg",
+      "sha256": "8268e3b8c7836bc7b896a06050446e84374df2e7f2a40c20335099e5a855e98c",
+      "cache_body": ".cache/gallica/60ed24b9d8de22a93babc99fa4029241bb09de396a39426e7636f8cda050eb1b.body"
+    },
+    "236": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f236/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329877.200421,
+      "content_type": "image/jpeg",
+      "sha256": "526c7306a7a50ac5e7fefdb24b0fc1d560edbad4e760853187fbee9a245eacd6",
+      "cache_body": ".cache/gallica/842f1098ee6027b549f792a89e481663ce923e438659ee3e01df844bebaa68db.body"
+    },
+    "237": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f237/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329877.9804933,
+      "content_type": "image/jpeg",
+      "sha256": "bc3c7d5ec5c27c3bded0cb558d2d650fda5126768799bbc50c438fe9c4bf66c6",
+      "cache_body": ".cache/gallica/09b2a55ed0b4cb1edd80e435f9962fe239750ba3a343089971cbf331475bbe9c.body"
+    },
+    "238": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f238/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329879.1306465,
+      "content_type": "image/jpeg",
+      "sha256": "edda757835ffc3910395095a8e5ff84dddf5b51f9b349bd26a2afb7002d4937d",
+      "cache_body": ".cache/gallica/c8711332b98e109a5926a6247a813361e58ba1387f93298c12f075da97d22ee5.body"
+    },
+    "239": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f239/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329880.0700445,
+      "content_type": "image/jpeg",
+      "sha256": "f63dca708ecf293c140d61c8ad9e084ecb3523cf3dab4b238207be293f5e1ba9",
+      "cache_body": ".cache/gallica/9b4e5653b69832150014464d2074c4d12502e78ffe7c8894dd0e2613a4bf6aef.body"
+    },
+    "240": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f240/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329880.8063233,
+      "content_type": "image/jpeg",
+      "sha256": "7b52de42b3abf3d9da73707afa9cdb251a1b26b172a1b7e3f8cb8eee09a4971a",
+      "cache_body": ".cache/gallica/402fd62c0452a1fd430a19672749ea2d133d03c885c3e765f158e210e493257e.body"
+    },
+    "241": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f241/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329882.149427,
+      "content_type": "image/jpeg",
+      "sha256": "b601d6534889d03cb76ba9cff89a3547c14220f55900c371839ca66c154a80f9",
+      "cache_body": ".cache/gallica/d24251462a04850e29f1f0ae93061f72621a4a57b5b3bae6c83234f5bdf6fc4c.body"
+    },
+    "242": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f242/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329882.7567756,
+      "content_type": "image/jpeg",
+      "sha256": "87554d286fc6dde35d05ff0db4ba799e703fa81d7fa4dcc05e402f3e9fb7080b",
+      "cache_body": ".cache/gallica/1d0524f03fc2f75b8b84e490c8f9eeb25b9b507c264c7668109f16b90600dfad.body"
+    },
+    "243": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f243/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329883.8782654,
+      "content_type": "image/jpeg",
+      "sha256": "1dcf8e6d724c3911e1d2d6ecf3b1488a6d6dbc9f8befeba4dd16212595abb017",
+      "cache_body": ".cache/gallica/7379120c89f628aea842170903d28fe98dfb9f1cacbd23014c063ed42c3ea09a.body"
+    },
+    "244": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f244/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329884.985896,
+      "content_type": "image/jpeg",
+      "sha256": "e5d28f6b58ef5a07faff17651006ec0cd627b183fd3f85c0f8258ec0e297a0d1",
+      "cache_body": ".cache/gallica/c8228b1008021a36d27084bb392e4a855317c51688006afa0db69b9c3b11e2bd.body"
+    },
+    "245": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f245/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329885.5993905,
+      "content_type": "image/jpeg",
+      "sha256": "fa09ddf1a704c6bf380cf0f5b2e6eadacd819a6854d4545388fd9350af9c76e7",
+      "cache_body": ".cache/gallica/0497e6925084fbca25b61d1eab1bb3120ae72252cc47763546cf292c5c5ebbde.body"
+    },
+    "246": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f246/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329886.705149,
+      "content_type": "image/jpeg",
+      "sha256": "e6076aeacb1dd218a41b3e15a88a11303cc2b0f7fbf3a18e116f10d0b480a973",
+      "cache_body": ".cache/gallica/9c94a740099176cca5ceb3973095204091a07477cd231caeebed926728eceb8b.body"
+    },
+    "247": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f247/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329887.7088716,
+      "content_type": "image/jpeg",
+      "sha256": "f565907cb4425de0bc4af98b1461a122f14c1c44aa9646e04438e7779fefc980",
+      "cache_body": ".cache/gallica/1076d99aad8347ab92004e586abd99c7e4fc0db2be809dadf812068b70ec79ad.body"
+    },
+    "248": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f248/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329888.9173448,
+      "content_type": "image/jpeg",
+      "sha256": "a1afbee041bed926add0d3bb8aae08d3bfcf390d80ba35c9760f6811f8641e33",
+      "cache_body": ".cache/gallica/82c0bc1db66da9aa308b3c97930911e7d66381a191cba867a9f2db2df54bb481.body"
+    },
+    "249": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f249/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329889.9013264,
+      "content_type": "image/jpeg",
+      "sha256": "fd85f1ba30e8e50b6f9c18457800e54030a8ed1e7ae2c14031d29d8905589aa0",
+      "cache_body": ".cache/gallica/f5ca3173ee6af0b22b8e50969b5ac8c3409ac88a6c9499f01883b10bdc2a285e.body"
+    },
+    "250": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f250/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329891.1289744,
+      "content_type": "image/jpeg",
+      "sha256": "72509f49c4a364dc5b6fb6a28ffde1ad9149e471b73c5946dedeca7443b3db4a",
+      "cache_body": ".cache/gallica/8a1378fb88a2d594931e339a5a659c02add38a56a864c0140b8baab2bf846ced.body"
+    },
+    "251": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f251/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329891.869505,
+      "content_type": "image/jpeg",
+      "sha256": "61e38dcc714aa14ef9904edadcd8673202c5c8ef4802e58dcdc4a23c827364b6",
+      "cache_body": ".cache/gallica/82ca629da14c7ae24b4f9f6eabeb54ae38f90b9c74c043ba5e12b7048ce36830.body"
+    },
+    "252": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f252/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329892.8505366,
+      "content_type": "image/jpeg",
+      "sha256": "e1f8d0b6130dd09606a539992c3eff7d8f9094632975e9d15d1b3bb61881a8ef",
+      "cache_body": ".cache/gallica/f69c3a4367db139ded5c41a2a61ebbd66fab7434e510ff804b2645c0e5002029.body"
+    },
+    "253": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f253/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329893.832914,
+      "content_type": "image/jpeg",
+      "sha256": "7aa8f3b143d559f8ff32b694352c237dd82bd962fa85db34d01abfa14c8aef06",
+      "cache_body": ".cache/gallica/aaee0099886228c04f975cc86a5f522964c3413853132f1372f859474ce806e7.body"
+    },
+    "254": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f254/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329894.8150995,
+      "content_type": "image/jpeg",
+      "sha256": "8f0a23fe7992218f0d39745938f777260ea362bf57f4a144f25b95e43040b488",
+      "cache_body": ".cache/gallica/f20a451f8e766408fadf20b1e44fa8085ddb4bace187860eb3c78c6a1cbc6c84.body"
+    },
+    "255": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f255/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329895.7979693,
+      "content_type": "image/jpeg",
+      "sha256": "f275d1aab8bd82f5ae9f7cc49eabb715ca1879623e326c36bd94c96be0daa5b2",
+      "cache_body": ".cache/gallica/e4341b3457b9cffce8d361d444e0c31176e0c46f673c27480af06f9261e7687e.body"
+    },
+    "256": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f256/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329897.0268087,
+      "content_type": "image/jpeg",
+      "sha256": "f623111dd8e09e6e0fb3993ec7c6444bb9e9df884354776828bb5bca77f600bd",
+      "cache_body": ".cache/gallica/a21e85885778f72bbc6ecbe2103aa0091d3dc6290cf0582e1098743f6bff8f42.body"
+    },
+    "257": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f257/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329898.1320415,
+      "content_type": "image/jpeg",
+      "sha256": "14833a987e6a4687b174ff0fbec6c728ff91b511f6ef25309cc7957e698b1dd9",
+      "cache_body": ".cache/gallica/9cea7abe23a8374896b52667523d7957a15314779f73d5a1fa0c70cfc50f5e58.body"
+    },
+    "258": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f258/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329899.1165576,
+      "content_type": "image/jpeg",
+      "sha256": "23cf87e05b401ff4bb7f9095fa4f21833e0f88263e158481783734650bd2beef",
+      "cache_body": ".cache/gallica/d882a3e25fa2e0bc9589262b9d0c382aa4e0b1f51470bf8e587411c034f4042a.body"
+    },
+    "259": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f259/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329899.975892,
+      "content_type": "image/jpeg",
+      "sha256": "223ece18ae1a203dc9fa9558ac86e7987d51b153508055aa32cd7dc8e9db9a52",
+      "cache_body": ".cache/gallica/2057934766822e56a5bcc76d28cb52d71d33bf8cb364d045ef0901675cef778f.body"
+    },
+    "260": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f260/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329910.0722327,
+      "content_type": "image/jpeg",
+      "sha256": "7aeb8de05a28990ca7c9021f060a2396043fe2640210602fa46449bb436444a7",
+      "cache_body": ".cache/gallica/08a5b2282451347dee77c0909e371bedabbb7297715688b2d4d86d09b36d84c9.body"
+    },
+    "261": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f261/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329910.5230474,
+      "content_type": "image/jpeg",
+      "sha256": "d1fe1f83ba042b7f7b777b416c81bfa412c6b51f699284108083cbe91e522fcb",
+      "cache_body": ".cache/gallica/1401e2e97202bb7492f34c50d457216b73701ecc2513c5dbf381e2c1e8705357.body"
+    },
+    "262": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f262/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329911.6644888,
+      "content_type": "image/jpeg",
+      "sha256": "384ef0fec9eb3b8231d064239033a0f498e74be561406cf0b767f7221ae6a526",
+      "cache_body": ".cache/gallica/df98d4379e43343c01945fef7d51c61f005c21a59c47db8611850304d3c0232b.body"
+    },
+    "263": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f263/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329912.7545652,
+      "content_type": "image/jpeg",
+      "sha256": "2a30b4bbac3cf14bd85f86aa6d10a1fba166c0a68f2bf4f9049577b3c2eeb7cf",
+      "cache_body": ".cache/gallica/dbe0866ec6742e12beca05829e69fac98fea5c66f140f1ddb55a8bb11fbf7544.body"
+    },
+    "264": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f264/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329913.5003376,
+      "content_type": "image/jpeg",
+      "sha256": "611941e80c4a8263a0f6e33e32b254b4a153bd81c246078645d84cc4ac2a5528",
+      "cache_body": ".cache/gallica/b8ddae4231a3c41bd524e563df62972515646558da3c1d3277089dbf972f673e.body"
+    },
+    "265": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f265/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329914.7212772,
+      "content_type": "image/jpeg",
+      "sha256": "fe0238ca1272b0ab397864ecdf8f17fdbafbfe52a2bf82f367e1188c7f3ec79f",
+      "cache_body": ".cache/gallica/5ef8f7f7f2b88f6ede7bf5be1e0a8aa203ff5cc6999dc7571ffb468549d8972f.body"
+    },
+    "266": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f266/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329915.706008,
+      "content_type": "image/jpeg",
+      "sha256": "1d9cf57d94214c85c8b42aa3a4146d3f40796ae01c7bed2b45ac8f60f000b325",
+      "cache_body": ".cache/gallica/33e18701bc2906a9bb4a8ecb090227458161bf7944cfe677fa7f9eb97735e63d.body"
+    },
+    "267": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f267/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329916.68803,
+      "content_type": "image/jpeg",
+      "sha256": "95a8a35c6539a1abe28adbee46b15376020d32dca71786617f635f3685b5f74d",
+      "cache_body": ".cache/gallica/699cf24cd8feaf6a29c3c2f7cfa91f574edac917e2ad41ffa7178bd41a38c8e5.body"
+    },
+    "268": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f268/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329918.4552648,
+      "content_type": "image/jpeg",
+      "sha256": "2f2be3818268f415dc9feafcb03e12967433d26a2d660f7a96688cff13a5c6ee",
+      "cache_body": ".cache/gallica/f3b642de26d9a619edfabd627b3e45a84de6dcd6748dbf5ae96b81fb328ef806.body"
+    },
+    "269": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f269/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329919.5160897,
+      "content_type": "image/jpeg",
+      "sha256": "afa3bf8c6935a4a7d971496c67ae23cded9f40f15aaf60ed6ea6d0ed449e99d8",
+      "cache_body": ".cache/gallica/349e61cca178c828f108a8adcf3910d86ea60319b14506f9496d23f336ca29a5.body"
+    },
+    "270": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f270/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329920.0776927,
+      "content_type": "image/jpeg",
+      "sha256": "36ebebfd7e1ab7b9ec0302ed3cabe6d6167ccc8ac393e23bff7cdbd7db71618c",
+      "cache_body": ".cache/gallica/580314d3ec9c4436f5ff8c46dc739fac3777f8aa84c04cf96a14942be0118fdf.body"
+    },
+    "271": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f271/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329921.1454964,
+      "content_type": "image/jpeg",
+      "sha256": "0a29884faa5925524067fafd185c801bd2343ae0d066bdc839c6176016fe35dc",
+      "cache_body": ".cache/gallica/98e4eb3fce79eae6d8eae02b68a90b345410cebd39501d13a89a61fc1557b3ab.body"
+    },
+    "272": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f272/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329922.338112,
+      "content_type": "image/jpeg",
+      "sha256": "ae581e7e6e0bc091b157569dc7f59a587b9be79830e68677707431505af223cc",
+      "cache_body": ".cache/gallica/79e720e2ca731b2616767dfa321c0680457708a19b1e93c5fa193af1d6bbb62a.body"
+    },
+    "273": {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k112791m/f273/full/256,/0/native.jpg",
+      "retrieved_unix": 1796329924.308224,
+      "content_type": "image/jpeg",
+      "sha256": "b28e29516d22e816ec3c1501f66ced3b83530f9fe12fa7dd03fc0e900607e859",
+      "cache_body": ".cache/gallica/219dca9cf311a7ea3993c70ca525488f341c83abd2ecfdf2fa7c3157c4bec560.body"
+    }
+  },
+  "failures": {}
+}

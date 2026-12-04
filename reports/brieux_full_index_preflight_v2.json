@@ -1,0 +1,22 @@
+{
+  "ark": "bpt6k6209312q",
+  "corpus_sha256": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+  "physical_pages": 126,
+  "included_count": 87,
+  "excluded_count": 39,
+  "partition_pass": true,
+  "archival_bytes_unchanged": true,
+  "removal_statistics": {
+    "minimum_boundary_pages": 9,
+    "removed_lines": {
+      "brieux-matching-folio": 68,
+      "brieux-running-title": 39,
+      "brieux-running-arabes": 14
+    },
+    "ignored_approval_rules": []
+  },
+  "status": "structural_preflight_only_not_locked",
+  "quality_gate_pass": true,
+  "preview_path": ".cache/phase1br/brieux_index_preflight.json",
+  "preview_sha256": "6ca46f7afb7d25be928264f647bb5bbae1ab432b34f25fe463558b1505156fbb"
+}

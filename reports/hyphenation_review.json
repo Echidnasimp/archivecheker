@@ -1,0 +1,172 @@
+{
+  "selection": "20 evenly spaced changed pages; first contextual join per page",
+  "source": "data/processed/pilot/corpus.jsonl",
+  "cleaning_version": "1a.1",
+  "counts": {
+    "clearly_correct": 19,
+    "uncertain": 0,
+    "apparently_incorrect": 1
+  },
+  "examples": [
+    {
+      "page": 3,
+      "raw": "édi- -\ntion",
+      "joined": "édition",
+      "context": "blio- -\nthèque scientifique internationale, avec figures dans le texte, 26 édi- -\ntion, caïtonné à l'anglaise.ù* 6 fr.\nLes Colonies françaises, par P. Gaffarel,i",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 7,
+      "raw": "pro- -\nvince",
+      "joined": "province",
+      "context": "A POPULATION\nmassif de la Kroumirie fait suite à celui de Beni-Saiah de la pro- -\nvince de Constantine il est traversé par la Medjerdah, qui va pren- -\ndre sa sou",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 9,
+      "raw": "fondè- -\nrent",
+      "joined": "fondèrent",
+      "context": "rtie incultes,\nmais couvertes des t-aces des établissements agricoles qu'y fondè- -\nrent les Romains. C'est aussi dans cette région que se trouvent les\nmagnifiques",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 12,
+      "raw": "habi- -\ntudes",
+      "joined": "habitudes",
+      "context": "r les caractères\nphysiques, ne se distinguent que par la religion, par les habi- -\ntudes sociales qui en découlent et par le genre d'occupations\nauxquelles ils se ",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 15,
+      "raw": "effon- -\ndrées",
+      "joined": "effondrées",
+      "context": "jouir d'une réelle\nprospérité. Cependant les industries nationales se sont effon- -\ndrées, à mesuré que les mœurs s'amollissaient et que la civilisa- -\ntion répandu",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 20,
+      "raw": "hecto- -\nlitres",
+      "joined": "hectolitres",
+      "context": "LA TUNJSIE\nméchia de dix hectares et l'impôt au dixième (1), soit sîx hecto- -\nlitres, la semence à un hectolitre par hectare, soit dixhecto-; -\ntitres pour la ",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 22,
+      "raw": "déplo-\nrable",
+      "joined": "déplorable",
+      "context": "'absence absolue\nde fumure et de sarclages; de là. en un mot, la situation déplo-\nrable de l'agricultnre dans un pays où sont réunies la plupart\ndes meilleures co",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 26,
+      "raw": "indi-\nquer",
+      "joined": "indiquer",
+      "context": "le et où l'eau\nest abondante à une légère profondeur, tout, dis-jc, semble indi-\nquer une prospérité en décadence. Les dattiers ont dû autrefois\ncouvrir l'île i",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 29,
+      "raw": "no- -\nvembre",
+      "joined": "novembre",
+      "context": "ion des oliviers. Un\ndécret de Mohamed Es-Sadok-Bey du 1er chaaban 1286 (5 no- -\nvembre 1869) dispense de l'impôt les oliviers? et les dattiers plan- -\ntés dans l",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 32,
+      "raw": "tou- -\njours",
+      "joined": "toujours",
+      "context": "rres; à l'abri\ndes brises rafraîchissantes de la mer, au milieu des sables tou- -\njours brûlants, que le dattier trouve les, conditions nécessaires\nà la productio",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 35,
+      "raw": "circon- -\nférence",
+      "joined": "circonférence",
+      "context": "as, des dunes de\nhuit à dix mètres de haut se dressent dans un point de la circon- -\nférence correspondant à la direction des vent»| les plus\nhabituels. Afin d'éviter ",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 38,
+      "raw": "pal- -\nmiers",
+      "joined": "palmiers",
+      "context": "LA TUSISIE\ndes oasis que le sable se dépose, arrêté qu'il est par les pal- -\nmiers et les autres arbres et par les talus des canaux d'irrigation.\nIl s'est fo",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 41,
+      "raw": "destruc- -\nteur",
+      "joined": "destructeur",
+      "context": "celle de Nefta,\net il sera plus facile de la protéger contre ce redoutable destruc- -\nteur des cultures du désert. t\nL'oasis d'El-Oudian, qui vient au troisième rang",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 44,
+      "raw": "com- -\nmencent",
+      "joined": "commencent",
+      "context": " par piastre.̃<̃̃'\nLes dattiers payent le khanoun à partir de l'âge où ils com- -\nmencent à porter des fruits. Les pieds mâles en sont exempts.\nAu Djerid, l'âge de ",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 46,
+      "raw": "voyons- -\nnous",
+      "joined": "voyonsnous",
+      "context": "sant et sont pour\nleurs habitants dp précieuses sources de bien-être aussi voyons- -\nnous toutes les oaisis entourées de villages stables. Il est donc du\ndevoir de ",
+      "classification": "apparently incorrect",
+      "reason": "French subject–verb inversion needs the lexical hyphen in `voyons-nous`; the saved cleaner produced `voyonsnous`."
+    },
+    {
+      "page": 49,
+      "raw": "habi- -\ntants",
+      "joined": "habitants",
+      "context": "AGRICULTURE INDIGÈNE\nNous avons vu au marché du Dar-el*Bey de l'Enfida dés habi- -\ntants de Soliman et de Nebeul qui avaient fait soixante ou soixante-\ndix kilomèt",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 52,
+      "raw": "catégo- -\nrie",
+      "joined": "catégorie",
+      "context": "s qu'il est assez\naisé de deviner, tels que classement des tabacs dans une catégo- -\nrie inférieure à celle qui leur revient réellement, évaluation\nexagérée de la ",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 55,
+      "raw": "quan- -\ntités",
+      "joined": "quantités",
+      "context": "a prévient dans\nune certaine mesure en faisant entrer en Tunisie d'énormes quan- -\ntités de tabacs très inférieurs qu'elle petit vendre à des'prix insi»\ngnifiants ",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 57,
+      "raw": "prédi- -\nlection",
+      "joined": "prédilection",
+      "context": "ns incultes et\narides de l'est et du sud de la Tunisie mais son terrain de prédi- -\nlection, celui où il existe en assez grande abondance pour que\nsa récolte soit rap",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    },
+    {
+      "page": 60,
+      "raw": "mono- -\npole",
+      "joined": "monopole",
+      "context": " qui viendraient\ns'y établir. Dans le but de protéger encore davantage son mono- -\npole, elle a tenté-d'empêcher les indigènes d'apporter de l'alfa",
+      "classification": "clearly correct",
+      "reason": "The contextual French word is split at the line boundary; joining restores that word."
+    }
+  ]
+}

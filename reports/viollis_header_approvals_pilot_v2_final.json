@@ -1,0 +1,101 @@
+{
+  "ark": "bpt6k4802281g",
+  "corpus_sha256": "2575b2e8b77b1490e4a78c14117b33c546dff70438a05ccb44aafb2529910fe4",
+  "rules": [
+    {
+      "id": "viollis-title-0",
+      "kind": "text",
+      "position": "top",
+      "text": "NOTRE TUNISIE",
+      "approved": true,
+      "reviewed_pages": [
+        22,
+        24
+      ],
+      "reason": "Visually confirmed running heading in the upper scan margin; exact boundary-only match.",
+      "scan_evidence": [
+        {
+          "physical_page": 22,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f22/full/256,/0/native.jpg",
+          "sha256": "a479da35403ac2d326a161db85f9719b20bf0a4a9706886648f4c71417b67d01"
+        },
+        {
+          "physical_page": 24,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f24/full/256,/0/native.jpg",
+          "sha256": "ea354f9f22161303a7c01f6d35ab0ac6d7c6cdc740ece663435ab92b101b58ed"
+        }
+      ]
+    },
+    {
+      "id": "viollis-title-1",
+      "kind": "text",
+      "position": "top",
+      "text": "LA VILLE AUX TROIS VISAGES",
+      "approved": true,
+      "reviewed_pages": [
+        23,
+        25
+      ],
+      "reason": "Visually confirmed running heading in the upper scan margin; exact boundary-only match.",
+      "scan_evidence": [
+        {
+          "physical_page": 23,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f23/full/256,/0/native.jpg",
+          "sha256": "f9d96f97209a06ad246676cf5cad48795309f58498f7bb86088967fc5e74bf40"
+        },
+        {
+          "physical_page": 25,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f25/full/256,/0/native.jpg",
+          "sha256": "5c37060e82907dbd1d197845b0d6d14bb6e1931768c320f8ff21fb0a434bacef"
+        }
+      ]
+    },
+    {
+      "id": "viollis-title-2",
+      "kind": "text",
+      "position": "top",
+      "text": "L'ISLAM, PATRIE DES TUNISIENS",
+      "approved": true,
+      "reviewed_pages": [
+        35,
+        37
+      ],
+      "reason": "Visually confirmed running heading in the upper scan margin; exact boundary-only match.",
+      "scan_evidence": [
+        {
+          "physical_page": 35,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f35/full/256,/0/native.jpg",
+          "sha256": "31f7ab60c38e403ca91fa4a52b76486055a5273ac09035ed4041e4dfffcdb57c"
+        },
+        {
+          "physical_page": 37,
+          "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f37/full/256,/0/native.jpg",
+          "sha256": "ef8395074308c6b2d0f6cc0b54d31a501bea8b0948106bd298a988d5c70f3e52"
+        }
+      ]
+    },
+    {
+      "id": "viollis-folio-top",
+      "kind": "page_number",
+      "position": "top",
+      "approved": true,
+      "reviewed_pages": [
+        23,
+        27
+      ],
+      "reason": "Scan-confirmed folios, sometimes serialized before main body by ALTO; remove only boundary numerals matching the authoritative printed label."
+    },
+    {
+      "id": "viollis-folio-bottom",
+      "kind": "page_number",
+      "position": "bottom",
+      "approved": true,
+      "reviewed_pages": [
+        23,
+        27
+      ],
+      "reason": "Scan-confirmed folios, sometimes serialized before main body by ALTO; remove only boundary numerals matching the authoritative printed label."
+    }
+  ],
+  "review_method": "Manual visual scan approval, not automatic frequency-based approval."
+}

@@ -1,0 +1,343 @@
+{
+  "ark": "bpt6k6209312q",
+  "policy_version": "pilot-v2.0",
+  "corpus_sha256": "9edd57e819ec210ea273815100778a30a3cd1c24fc1cc551f95e028c5ac81992",
+  "cleaning_version": "1br.3",
+  "raw_content_sha256": "370fe867111c54e038ec2213c4a146d13facc8b51df235bf4b014c6aef1df241",
+  "cleaned_content_sha256": "47df38b60a2cabc5b552192b1c85f1b6c50c91de08e424e98faab228b55a1daa",
+  "review_recorded_date": "2026-12-03",
+  "prose_checks": [
+    {
+      "physical_page": 11,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 17,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 22,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 28,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 32,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 39,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 43,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 49,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 54,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    },
+    {
+      "physical_page": 60,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Single-column travel/dialogue prose with coherent narrative turns; scan and OCR agree in sequence; residual OCR errors retained, not corrected."
+    }
+  ],
+  "hyphenation": {
+    "cleaning_version": "1br.3",
+    "systematic_false_joining": false,
+    "notes": "Contextual review after general grammatical-hyphen corrections; no systematic false pattern observed in the reviewed sample. This is not a character-accuracy claim.",
+    "candidate_count": 24,
+    "examples": [
+      {
+        "physical_page": 11,
+        "raw": "main- -\ntenant",
+        "cleaned": "maintenant",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ié ma promesse que depuis\nquinze jours je prépare notre voyage. C'est main- -\ntenant à ton tour de le préparer.\n— Comment cela ?",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 18,
+        "raw": "con- -\nquérants",
+        "cleaned": "conquérants",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ramme nous irons chez un\ngrand chef Arabe, un descendant des premiers con- -\nquérants, et je te montrerai ce que nous, les Français,\nnous avons déjà fait e",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 20,
+        "raw": "con- -\nstatèrent",
+        "cleaned": "constatèrent",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "par les indigènes et ils\néprouvèrent une certaine surprise lorsqu'ils con- -\nstatèrent qu'en Kabylie, le langage était tout différent.\nLeur surprise se fit ",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 23,
+        "raw": "sup- -\nportés",
+        "cleaned": "supportés",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "einte. Tu en jugeras\npar ce fait que parfois le terrain et les arbres sup- -\nportés par ce terrain n'ont pas le même propriétaire.\nL'oncle s'arrêta devan",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 24,
+        "raw": "égale- -\nment",
+        "cleaned": "également",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "vres et les riches.\nIls sont tous également déguenillés et s'ils sont égale- -\nment sales c'est que vraiment ils ont atteint sur ce\npoint la limite du po",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 24,
+        "raw": "celui- -\nlà",
+        "cleaned": "celui-là",
+        "operations": [
+          "preserve_grammatical_compound:1"
+        ],
+        "context": "ale en ce moment, je\nvais te donner tout de suite une explication sur celui- -\nlà. Si les Kabyles ont souvent et facilement, l'habitude\nde la parole en",
+        "classification": "clearly_correct",
+        "reason": "Retains the grammatical compound/inversion hyphen"
+      },
+      {
+        "physical_page": 24,
+        "raw": "com- -\nmunauté",
+        "cleaned": "communauté",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "t que leur existence en\nagglomération les a conduits à vivre dans une com- -\nmunauté très resserrée, à avoir les unes avec les autres\ndes relations très f",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 27,
+        "raw": "quoti- -\ndienne",
+        "cleaned": "quotidienne",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "bères\nTUNISIE-C —23 —\ndes besoins qui doivent être réglés pour la vie quoti- -\ndienne ; ils ont été ainsi conduits à se gouverner eux- -\nmêmes et à exercer",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 27,
+        "raw": "eux- -\nmêmes",
+        "cleaned": "eux-mêmes",
+        "operations": [
+          "preserve_grammatical_compound:1"
+        ],
+        "context": "ur la vie quoti- -\ndienne ; ils ont été ainsi conduits à se gouverner eux- -\nmêmes et à exercer les uns sur les autres un contrôle\nde tous les instants.",
+        "classification": "clearly_correct",
+        "reason": "Retains the grammatical compound/inversion hyphen"
+      },
+      {
+        "physical_page": 30,
+        "raw": "facile- -\nment",
+        "cleaned": "facilement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "en d'autres matières\nce sont ceux qui en ont le moins qui ont le plus facile- -\nment peur de la compromettre.\nUn cheval fut offert à l'oncle et un joli po",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 31,
+        "raw": "brusque- -\nment",
+        "cleaned": "brusquement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ier.\n— Compris, dit René.\nIl n'eut pas le temps d'ajouter un mot, car brusque- -\nment, une sursautante fusillade éclata près de lui.\nLes Arabes faisaient p",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 33,
+        "raw": "pro- -\nvidence",
+        "cleaned": "providence",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "orte de souverain, de\ngrand seigneur d'autrefois, protecteur, juge et pro- -\nvidence de tous ses sujets et nourrisseur de tous les\ngens que tu as vus à sa",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 33,
+        "raw": "re- -\nparlerons",
+        "cleaned": "reparlerons",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "dans l'Afrique du Nord,\ndes Berbères partout, puis Carthage dont nous re- -\nparlerons, puis l'invasion romaine dont nous reparlerons\naussi mais que nous po",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 40,
+        "raw": "recom- -\nmanda",
+        "cleaned": "recommanda",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": ", une telle confiance dans\nla générosité de l'émir Abou-Zékéria qu'il recom- -\nmanda ses filles au soin de ce prince. Saber, son\nesclave européen, les con",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 41,
+        "raw": "pré- -\ncédemment",
+        "cleaned": "précédemment",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " les gens de Oueddan\nvenaient de rompre le traité qu'ils avaient fait pré- -\ncédemment et qu'ils refusaient de remplir les con- -\nditions qui leur avaient é",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 41,
+        "raw": "con- -\nditions",
+        "cleaned": "conditions",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ils avaient fait pré- -\ncédemment et qu'ils refusaient de remplir les con- -\nditions qui leur avaient été imposées lors du siège de\nTripoli, Sidi Okba-Ibn",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 42,
+        "raw": "con- -\nfiture",
+        "cleaned": "confiture",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "mme originaire d'Egypte\nvint présenter au Khasnadar un vase rempli de con- -\nfiture, qu'il dit avoir payé 400 piastres. Le pacha\ninformé fit appeler l'ho",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 49,
+        "raw": "dis- -\nsimulées",
+        "cleaned": "dissimulées",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "tif et patient.\" Et il\najoute avec une admiration et une surprise non dis- -\nsimulées indiquant bien que ces qualités qu'il va\nénumérer sont des qualités r",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 50,
+        "raw": "monu- -\nments",
+        "cleaned": "monuments",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "isons, de sorte qu'ils\ndétruisirent toute la beauté, tout l'éclat des monu- -\nments de Kairouan. Rien de ce que les princes",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 51,
+        "raw": "dis- -\npersèrent",
+        "cleaned": "dispersèrent",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "qu'il y avait dans la\nville fut emporté ou détruit ; les habitants se dis- -\npersèrent au loin, et ainsi fut consommée cette grande\ncatastrophe.\nLa mentalit",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 51,
+        "raw": "émigra- -\ntion",
+        "cleaned": "émigration",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " sont les gens d'El- -\nAyaïcha qui racontent ainsi l'histoire de leur émigra- -\ntion de Tripolitaine en Tunisie.\nUn jour que les gens d'El-Ayaïcha célébra",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 53,
+        "raw": "con- -\nséquences",
+        "cleaned": "conséquences",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "n témoignage de l'abri\nqu'elle y trouva et de l'espoir d'échapper aux con- -\nséquences de leur acte et à la vengeance du chef des\nOuerghemma.\nNous approchon",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 54,
+        "raw": "pré- -\ndestinés",
+        "cleaned": "prédestinés",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "a communiqué une lumière\npar laquelle je saurai distinguer les hommes pré- -\ndestinés au paradis des réprouvés, gens voués à l'enfer.\nIl vous ordonne de fa",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      },
+      {
+        "physical_page": 57,
+        "raw": "tran- -\nquillement",
+        "cleaned": "tranquillement",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ent dans un précipice.\n, Et l'historien qui raconte ces faits conclut tran- -\nquillement ;\nC'est ainsi que Ibn-Toumert affermit sa\npuissance; et en ce jour, i",
+        "classification": "clearly_correct",
+        "reason": "Contextual French word is split at the line boundary; joining restores that word"
+      }
+    ]
+  }
+}

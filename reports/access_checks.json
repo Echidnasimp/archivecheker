@@ -1,0 +1,227 @@
+{
+  "inspection_date_local": "2026-12-01",
+  "timezone": "Europe/Paris",
+  "checks": [
+    {
+      "url": "https://api.bnf.fr/fr/api-document-de-gallica",
+      "outcome": "Accessible through curl outside restricted network sandbox; API documentation read."
+    },
+    {
+      "url": "https://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.title%20all%20%22Tunisie%22&maximumRecords=5",
+      "outcome": "Cloudflare HTML block response; no SRU XML returned",
+      "observed_text": "Sorry, you have been blocked"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/engine/search/sru?version=1.2&operation=searchRetrieve&query=dc.title%20all%20%22Tunisie%22&maximumRecords=5",
+      "http_status": 403,
+      "user_agent": "TunisianArchivesExplorer/0.1 (research; limited OCR audit)"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/OAIRecord?ark=bpt6k5738219s",
+      "http_status": 403,
+      "note": "Connectivity probe using the documentation's example, NOT a Tunisian corpus candidate."
+    }
+  ],
+  "restricted_shell_outcome": "Initial DNS failures; the HTTP 403 checks above used approved external network access.",
+  "verified_candidates": 4,
+  "ocr_pages_retrieved": 12,
+  "private_response_details": "Challenge HTML not retained because it included network-identifying information.",
+  "search_records_retrieved": 15,
+  "final_status": "SRU, metadata, pagination and sampled ALTO accessible via Python httpx; all 12 sampled plain-text requests returned HTTP 403.",
+  "plain_text_failures": [
+    {
+      "ark": "bpt6k6209312q",
+      "page": 13,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f13n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k6209312q",
+      "page": 63,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f63n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k6209312q",
+      "page": 113,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f113n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k112791m",
+      "page": 28,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f28n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k112791m",
+      "page": 137,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f137n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k112791m",
+      "page": 246,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f246n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k4802281g",
+      "page": 23,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f23n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k4802281g",
+      "page": 113,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f113n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k4802281g",
+      "page": 203,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f203n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k27978g",
+      "page": 17,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k27978g/f17n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k27978g",
+      "page": 81,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k27978g/f81n1.texteBrut"
+    },
+    {
+      "ark": "bpt6k27978g",
+      "page": 144,
+      "error": "HTTP 403: https://gallica.bnf.fr/ark:/12148/bpt6k27978g/f144n1.texteBrut"
+    }
+  ],
+  "successful_response_provenance": [
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k6209312q&E=ALTO&Deb=13",
+      "retrieved_unix": 1796139609.6777542,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "9a52e389d45bd21ed36c2af65310b6c4de498e6921a975c65566a3e0e6e5165e"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/Pagination?ark=bpt6k4802281g",
+      "retrieved_unix": 1796139677.4975247,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "d824dd4a88852bf079cf7c9bc1be1e7b14688b04635c2f29bd1680133ea30c04"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k27978g&E=ALTO&Deb=144",
+      "retrieved_unix": 1796139741.6458519,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "04c9ed2d96833253702f2bc38843416ce5884541815219a23c253eaf4121c2af"
+    },
+    {
+      "url": "https://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=%28dc.title+all+%22Tunisie%22+or+dc.subject+all+%22Tunisie%22%29+and+dc.date+%3E%3D+%221881%22+and+dc.date+%3C%3D+%221939%22+and+dc.type+all+%22monographie%22&startRecord=11&maximumRecords=5",
+      "retrieved_unix": 1796139510.3705177,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "9f0ee2b1001fd65408929482c233748fa78d0b8fe9d50a6ff15d5eeba5561c76"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/Pagination?ark=bpt6k112791m",
+      "retrieved_unix": 1796139638.5091555,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "5028eef87322dc682d82e1874eb0ad149b3ed77de32b374bf71837a5ebc3052a"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k6209312q&E=ALTO&Deb=113",
+      "retrieved_unix": 1796139624.7235143,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "61f4d4f1769e007872420fa229ef9163018b261aa7a854fcd3c56ca14f7ebf41"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/OAIRecord?ark=bpt6k112791m",
+      "retrieved_unix": 1796139637.5767605,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "adc839995424afac70c5544c4d3a8a4bf9f639ac94a7b64beef6ef87a0b055bd"
+    },
+    {
+      "url": "https://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=%28dc.title+all+%22Tunisie%22+or+dc.subject+all+%22Tunisie%22%29+and+dc.date+%3E%3D+%221881%22+and+dc.date+%3C%3D+%221939%22+and+dc.type+all+%22monographie%22&startRecord=1&maximumRecords=10",
+      "retrieved_unix": 1796139497.3787704,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "3ea1b52edbf14f54a8a701c79f52bb396dc74b5e6de98992363c1fa012d5532c"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k112791m&E=ALTO&Deb=246",
+      "retrieved_unix": 1796139663.6029031,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "ba09464f1a527448381a0b12f9f0ba088325535f5df48641c9c8559679601789"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/Pagination?ark=bpt6k6209312q",
+      "retrieved_unix": 1796139608.5584586,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "2fdcfd8112c18515185d9af2e31572a5830a0f44fa9981057c8991eace851beb"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/Pagination?ark=bpt6k27978g",
+      "retrieved_unix": 1796139716.5327795,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "49b43b6b5d1829c0fe0ecea5161c4e9fa8dbc9c7053e1ac4ec81b973ab81ddad"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k112791m&E=ALTO&Deb=137",
+      "retrieved_unix": 1796139650.6056743,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "4ab70ab6a1e410719d53091b400592afd444a44dad5305806783ae06959523aa"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k112791m&E=ALTO&Deb=28",
+      "retrieved_unix": 1796139639.6765237,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "bcb6afd0a50b60db26dae18d55788c3453cf2a87437c542447b835895fec0194"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k27978g&E=ALTO&Deb=81",
+      "retrieved_unix": 1796139728.7560678,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "943872239d6ebc9d399a5562c2171e6e274b96bbbc1ba099c2990024e4b5f671"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k4802281g&E=ALTO&Deb=203",
+      "retrieved_unix": 1796139702.680774,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "f8fa7c40b73b4c447752fb0708b5cf668cf74b78c19f7b7b8106c6d2d220216a"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/OAIRecord?ark=bpt6k27978g",
+      "retrieved_unix": 1796139715.8419218,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "ee76be3f907264e13436c72771ad27d9386e15cafeced62c1fea1d6fffe5b294"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k6209312q&E=ALTO&Deb=63",
+      "retrieved_unix": 1796139611.615951,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "2475d2ed7c2eaedf8da2e50feeddcbde94291297938c0b155ac3bca532abe5e3"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k27978g&E=ALTO&Deb=17",
+      "retrieved_unix": 1796139717.6778092,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "32a05eb0625a39f49cbf8ebc618b8b0ffa14efbc65c3c354f7b86ef0c576c48c"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/OAIRecord?ark=bpt6k6209312q",
+      "retrieved_unix": 1796139607.812474,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "db69bbc3af5563aba2e6c29970f2c64b2e871a68e2f2df80ff2b10ad97d7135a"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/OAIRecord?ark=bpt6k4802281g",
+      "retrieved_unix": 1796139676.551779,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "54a323ce71cffc17ff4ac61e87955716f9dcce3f3617aec0cea6533404907e74"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k4802281g&E=ALTO&Deb=23",
+      "retrieved_unix": 1796139678.721026,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "61b24ae560f1d99ad6e8163e26a5f615bd3495e7b87bd588d13231fa9363c207"
+    },
+    {
+      "url": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k4802281g&E=ALTO&Deb=113",
+      "retrieved_unix": 1796139689.632546,
+      "content_type": "application/xml;charset=UTF-8",
+      "sha256": "cab5a8098de9e5d551f8ff961a52779924aabcaec531b05f78a33efff46347a6"
+    }
+  ]
+}

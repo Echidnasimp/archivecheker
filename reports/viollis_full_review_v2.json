@@ -1,0 +1,434 @@
+{
+  "ark": "bpt6k4802281g",
+  "policy_version": "pilot-v2.0",
+  "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+  "cleaning_version": "1br.3",
+  "raw_content_sha256": "a59289068067326c0e2299d5a63c36a709333940bdc91f74aabd26797ff7ccbe",
+  "cleaned_content_sha256": "7067c159511a9bcad38337e31d090a64b84a2f46c1cc02d17fc7d946e48221e5",
+  "reviewed_on": "2026-12-04",
+  "prose_checks": [
+    {
+      "physical_page": 17,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Introduction on the late-1938 Italian claims: title and single-column paragraphs match the scan; bottom folio appears first in ALTO serialization.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f17/full/256,/0/native.jpg",
+        "retrieved_unix": 1796144410.8594148,
+        "content_type": "image/jpeg",
+        "sha256": "d536ca47603623a06d3aff75c994890bb94828801f65531f5ca52475d7a7a831",
+        "cache_body": ".cache/gallica/d95f31ed97cf10f793375511f920467a5e0d43d276db99f53a20536c5c9c602d.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 40,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Historical account of concessions, the 1881 intervention and Bardo treaty: readable chronological paragraphs in the printed order.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f40/full/256,/0/native.jpg",
+        "retrieved_unix": 1796144434.6275632,
+        "content_type": "image/jpeg",
+        "sha256": "ff67304701ec72fea5eb37660143cef3a6dfebfe0d9595d300590a9d78e5e549",
+        "cache_body": ".cache/gallica/aaeca012ac188b818d971e730b4e853f8ef13a32d9cd42fa084a86527912d250.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 62,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Kastally interview on officials, caïds and cheikhs: narrative and quoted responses follow the scan; occasional letter errors remain.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f62/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333056.0018644,
+        "content_type": "image/jpeg",
+        "sha256": "20cb8e46f3de81bc5066ff80c78036ed38dd1400e43ae651ba75d0d1cd0c035d",
+        "cache_body": ".cache/gallica/4dcae72166841dfa05f6c9e256a7e8a411c3cd0833cf77c475a59cf28acb8868.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 83,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Military tribunal chapter opening and Chedly Rhaïm arrest: prose follows the scan with chapter block and paragraphs in order.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f83/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333077.2498064,
+        "content_type": "image/jpeg",
+        "sha256": "093aa004e7ad214c7cfb79b0ec8e04680429ad8914baa7ee0e595ebdbbe10667",
+        "cache_body": ".cache/gallica/f252d9da4f7c4be8814e43ca878392c6da81500ef312dffbcf0c8fa112a9d436.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 105,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Italian population figures and conventions: quoted statistics and diplomatic history are ordered; OCR drops a letter in furent-elle.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f105/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333098.9512458,
+        "content_type": "image/jpeg",
+        "sha256": "a105a0dd45eede3a82796620439fca578dbe7e0c0a403c825bcd850926d93ab3",
+        "cache_body": ".cache/gallica/6a02454a3d35f8953498b7ffac9cb1390c0ead5792ade4e05381197e7a26c604.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 127,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Radio-Bari propaganda and a café listener scene: paragraph order and footnote placement are recognizable; footnote marker is imperfect.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f127/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333120.9774137,
+        "content_type": "image/jpeg",
+        "sha256": "389e5a91adafb61cda98bf96f16629555e0dc2703156b567d33718909369019e",
+        "cache_body": ".cache/gallica/33e7fdf4f8c05da49e00a4e7003c2ed242972725ec997e8aeec01fc4ced1a685.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 149,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Colons, profit and obligations to Tunisians: short opening quotation then critical questions follow the printed sequence.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f149/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333203.2783067,
+        "content_type": "image/jpeg",
+        "sha256": "5e1886d2751d0e7fe0e227fcbb7ebf96b673958aec54c5fcd2d745c33a4fcf2b",
+        "cache_body": ".cache/gallica/e667a50a26a4c2952b34b14d9ea4761e2e90fc253c7745b5a460636f2f8ed061.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 170,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Tâcheron subcontractors and wages: quoted account, separator and next-day incident remain in order.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f170/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333224.1683474,
+        "content_type": "image/jpeg",
+        "sha256": "e4c60c7dc6314bc7325a7eab1bab910b219086406802e2b6e052087b9715a9cd",
+        "cache_body": ".cache/gallica/9b2c809c7338d0521d8917bbc0df4ebc332816b451af744c7580d684c7f746f0.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 192,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Metlaoui hospital and workers’ settlements: narrative paragraphs agree with the scan; the contrast between hospital and housing remains readable.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f192/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333246.006184,
+        "content_type": "image/jpeg",
+        "sha256": "d5efb2eb761035b7b7dfe556f0eb8d36b42855d51d19a01e1b016d529d3e80ee",
+        "cache_body": ".cache/gallica/dd5c8d0d57bee3e0bed0e72238da529a0501c461da33cacaf9673ff0442bf773.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    },
+    {
+      "physical_page": 214,
+      "readable": true,
+      "reading_order_ok": true,
+      "notes": "Final discussion of Matéri, Guiga, Sfar and Bourguiba: closing paragraphs, date and FIN are readable in order.",
+      "scan": {
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f214/full/256,/0/native.jpg",
+        "retrieved_unix": 1796333268.2825167,
+        "content_type": "image/jpeg",
+        "sha256": "f1b205c81217b8e58b3194f7806890e8b06ac739bac77b1d24dd355ca385633e",
+        "cache_body": ".cache/gallica/d1a87252066784f2089160828fa7323d4fb6dca3c72f0168c241fd379e7ecf8c.body"
+      },
+      "comparison_scope": "Individual cached 256-pixel scan, layout and readable passages compared with ALTO; not a character-level accuracy measurement."
+    }
+  ],
+  "hyphenation": {
+    "cleaning_version": "1br.3",
+    "systematic_false_joining": true,
+    "notes": "Twenty deterministic applied joins reviewed. Targeted review of number compounds added where present. Failures are retained and block corpus locking; no individual words or archival bytes were changed.",
+    "examples": [
+      {
+        "physical_page": 17,
+        "raw": "dénon- -\nciation",
+        "cleaned": "dénonciation",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "se italienne domestiquée et\ndéchaînée et, à la fin de décembre 38, la dénon- -\nciation unilatérale par M. Mussolini des accords\nqu'il avait signés avec M. L",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, dénonciation is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 28,
+        "raw": "pro- -\npriétaires",
+        "cleaned": "propriétaires",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "st le cas de beaucoup de\nces anciennes demeures seigneuriales : leurs pro- -\npriétaires sont ruinés. C'est la ruine également dans\nles souks que voici...\nNou",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, propriétaires is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 43,
+        "raw": "mani- -\nfeste",
+        "cleaned": "manifeste",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "LE TRAITÉ DU BARDO\n— 33 —\n3\nel Din, s'adressant aux puissances par un mani- -\nfeste, réclamait l'indépendance des pays arabes et\nleur groupement en un va",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, manifeste is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 51,
+        "raw": "capi- -\ntaux",
+        "cleaned": "capitaux",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "lahs. Lorsque la France\nfit appel aux colons, ils arrivèrent munis de capi- -\ntaux et achetèrent des domaines aux propriétaires\ntunisiens. Ceux-ci, d'ab",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, capitaux is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 62,
+        "raw": "conve- -\nnons",
+        "cleaned": "convenons",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "de la vénalité des nôtres\navant le protectorat. Non seulement nous en conve- -\nnons, mais nous demandons instamment qu'aujour- -\nd'hui encore on exerce l",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, convenons is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 69,
+        "raw": "semblè- -\nrent",
+        "cleaned": "semblèrent",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "mettre ces derniers en\ndanger.\nD'autre part, ces mesures libérales ne semblè- -\nrent pas davantage obtenir la faveur des néo-des- -\ntauriens, assez indiff",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, semblèrent is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 79,
+        "raw": "poli- -\ntique",
+        "cleaned": "politique",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " France, profitent,\naussitôt après l'Anschluss, des difficultés de la poli- -\ntique extérieure et des dangers que court la France\npour ameuter le pays co",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, politique is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 87,
+        "raw": "briga- -\ndier",
+        "cleaned": "brigadier",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "compte, celui sur lequel\nrepose toute l'accusation, est un magnifique briga- -\ndier de gendarmerie solide et bien nourri. Pen- -\ndant toute l'audience, n",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, brigadier is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 99,
+        "raw": "cer- -\ntains",
+        "cleaned": "certains",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "femmes, de leurs enfants?\nLe leader destourien récrimine aussi contre cer- -\ntains de ses amis qui l'auraient abandonné. Vous\ndevinez lesquels. Mais n'a",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, certains is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 108,
+        "raw": "majo- -\nrité",
+        "cleaned": "majorité",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "aciens contre\n32 français.\nL'art et les moyens de guérir sont donc en majo- -\nrité entre les mains italiennes.\nPour les terres? Environ 80.000 hectares ",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, majorité is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 119,
+        "raw": "sa- -\ntirique",
+        "cleaned": "satirique",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "les mêmes articles, les\nmêmes caricatures passaient de l'Unione ou du sa- -\ntirique Coccode dans divers organes arabes. Les\nfactures de l' Ami du Peuple,",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, satirique is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 129,
+        "raw": "direc- -\ntion",
+        "cleaned": "direction",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ait en état de fonc- -\ntionner dès octobre, et qu'on en confierait la direc- -\ntion à un journaliste italien récemment expulsé de\nTunisie? Désignation qu",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, direction is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 144,
+        "raw": "ar-\nticlc",
+        "cleaned": "articlc",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " il ne cesse de ba-\ntailler. On sait qu'ils saisirent l'occasion d'un ar-\nticlc paru dans Tunis Socialiste, où il se per- -\nmettait de critiquer un g",
+        "classification": "clearly_correct",
+        "reason": "The break is within article, but the OCR has a final c instead of e; the join preserves that error and makes no spelling correction.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 158,
+        "raw": "cham- -\npêtres",
+        "cleaned": "champêtres",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "nchissez-vous la ceinture\nde beaux jardins fruitiers et d'habitations cham- -\npêtres où reviennent le soir la moitié des bourgeois\narabes de la ville, que",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, champêtres is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 169,
+        "raw": "salaire- -\nrecord",
+        "cleaned": "salairerecord",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "ux dockers, ils sont arrivés,\nindigènes comme Européens, à obtenir le salaire- -\nrecord de quarante francs par jour, le meilleur\nde la Tunisie! Ce qui n'est ",
+        "classification": "apparently_incorrect",
+        "reason": "Salaire-record is a hyphenated noun compound in the wage comparison; salairerecord is an incorrect concatenation.",
+        "error_pattern": "lexical_compound_hyphen_deleted",
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 183,
+        "raw": "bou- -\nquets",
+        "cleaned": "bouquets",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "SE CONTRE L'ITALIE\n— 173 —\ncesseur du capitaine Macquart, et quelques bou- -\nquets de palmiers.\nTout le reste se passe sous ferre, mais à ciel\nouvert. I",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, bouquets is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 191,
+        "raw": "ré- -\npondit",
+        "cleaned": "répondit",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "irecteurs, siégeant avec\nimportance derrière un majestueux bureau. Il ré- -\npondit sans aménité aux questions pourtant ano- -\ndines que je fus amenée à ",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, répondit is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 200,
+        "raw": "déli- -\ncate",
+        "cleaned": "délicate",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": " mon départ, s'entretenir\navec moi. Mme Guillon qui, malgré une santé déli- -\ncate, apporte à son mari le soutien de son intelli- -\ngent dévouement à to",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, délicate is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 208,
+        "raw": "tuni- -\nsiennes",
+        "cleaned": "tunisiennes",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "est particulièrement important\n— les membres des Chambres économiques tuni- -\nsiennes qui, jusqu'à présent, après élection, étaient\nsoumis au choix du gouv",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, tunisiennes is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 216,
+        "raw": "ra- -\ncisme",
+        "cleaned": "racisme",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "aboration\nfranco-tunisienne 146\nXVIII. — L'union des races opposée au ra- -\ncisme 154\nXIX. — L'eau et la défense contre l'Italie,,\nproblèmes du sud-tun",
+        "classification": "clearly_correct",
+        "reason": "In the recorded context, racisme is one ordinary inflected word split at the line boundary; joining preserves the sentence meaning.",
+        "error_pattern": null,
+        "sample_kind": "deterministic_20"
+      },
+      {
+        "physical_page": 168,
+        "raw": "dix- -\nsept",
+        "cleaned": "dixsept",
+        "operations": [
+          "join_clear_line_end_hyphenation:1"
+        ],
+        "context": "es! A onze ans, mousse\nsur un voilier, puis chauffeur sur un cargo; à dix- -\nsept ans il s'engage. La guerre. Salonique. Il rentre\npour combattre d'aut",
+        "classification": "apparently_incorrect",
+        "reason": "This is a French compound number in the stated amount/quantity. Removing the lexical hyphen concatenates its components incorrectly; the original OCR remains preserved.",
+        "error_pattern": "compound_number_hyphen_deleted",
+        "sample_kind": "targeted_compound_number_followup"
+      }
+    ]
+  },
+  "systematic_unreadable_prose": false,
+  "reading_order_pass": true,
+  "hyphenation_pass": false
+}

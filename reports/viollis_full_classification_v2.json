@@ -1,0 +1,3853 @@
+{
+  "ark": "bpt6k4802281g",
+  "policy_version": "pilot-v2.0",
+  "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+  "cleaning_version": "1br.3",
+  "raw_content_sha256": "a59289068067326c0e2299d5a63c36a709333940bdc91f74aabd26797ff7ccbe",
+  "cleaned_content_sha256": "7067c159511a9bcad38337e31d090a64b84a2f46c1cc02d17fc7d946e48221e5",
+  "body_start_page": 17,
+  "pages": [
+    {
+      "physical_page": 1,
+      "printed_page_label": "plat supérieur",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f1",
+      "category": "front_matter",
+      "subtype": "cover",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Plain red bound cover.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f1/full/256,/0/native.jpg",
+        "sha256": "87ac87e1fa10c3b8e88c95e71158dc0fa008c145bd4bc62cd2493a563831c71c",
+        "retrieved_unix": 1796144394.2624097,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 2,
+      "printed_page_label": "contreplat sup",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f2",
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Marbled endpaper.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f2/full/256,/0/native.jpg",
+        "sha256": "93c369e8642218570e2df5ab36e50310558e9be4afa782e68dbcdcc798d7f273",
+        "retrieved_unix": 1796144395.2578795,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 3,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f3",
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Marbled endpaper.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f3/full/256,/0/native.jpg",
+        "sha256": "90b4c8a231d9757277937f7d6e5f8cb36e79026dfc1d277a25d64bb05825f407",
+        "retrieved_unix": 1796144396.0916505,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 4,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f4",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f4/full/256,/0/native.jpg",
+        "sha256": "9d4f165a4b423b775a4e0ff52fff3c4d433324ed30ed9ea296bcfa40157342a5",
+        "retrieved_unix": 1796144396.9733584,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 5,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f5",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f5/full/256,/0/native.jpg",
+        "sha256": "79cbf5d5d2e19a9d81aede7b05be168d1d03b4bc27a2ec45670d5c505c2ab41e",
+        "retrieved_unix": 1796144398.202297,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 6,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f6",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f6/full/256,/0/native.jpg",
+        "sha256": "e30f71ec9a60a18c6861634ee32cde11c8a0963e59ab1384aa13db4ec7d677aa",
+        "retrieved_unix": 1796144399.1860995,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 7,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f7",
+      "category": "front_matter",
+      "subtype": "printed_wrapper",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Original illustrated printed wrapper with title.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f7/full/256,/0/native.jpg",
+        "sha256": "86d453710273343d79048abcb2917333e7f313c78efcf4ea7d21b7a06dd25a2a",
+        "retrieved_unix": 1796144400.116776,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 8,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f8",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f8/full/256,/0/native.jpg",
+        "sha256": "a709bb5312f539be98d910131e19810d52b539b1a7564fa00a5fa3ab632f0170",
+        "retrieved_unix": 1796144401.1501014,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 9,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f9",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f9/full/256,/0/native.jpg",
+        "sha256": "1de9a4cda5127e03c0a645182712b09aea4a6995809772fcb8a70e587cabbd99",
+        "retrieved_unix": 1796144402.257044,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 10,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f10",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f10/full/256,/0/native.jpg",
+        "sha256": "49273d8be4af2d69195b05e20f4dc13f1d86d73763c001aca1f5b3301f66cb92",
+        "retrieved_unix": 1796144403.3674152,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 11,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f11",
+      "category": "front_matter",
+      "subtype": "half_title",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Half-title and library marks.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f11/full/256,/0/native.jpg",
+        "sha256": "e1c554028e198b49a0af7f24eee936ec29b148351ab785fe54137391a2814e07",
+        "retrieved_unix": 1796144404.10092,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 12,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f12",
+      "category": "front_matter",
+      "subtype": "author_bibliography",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "List of works by the author.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f12/full/256,/0/native.jpg",
+        "sha256": "6617f408dea2f2a3e7eba6176cb075d0a1e4fd36d6a1fea084eab16b5856218d",
+        "retrieved_unix": 1796144404.8803484,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 13,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f13",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f13/full/256,/0/native.jpg",
+        "sha256": "2ed89efe09f0d0aa1bcc658e34067bd7aa23d08a9519f06576b94ce8542b8031",
+        "retrieved_unix": 1796144405.9680533,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 14,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f14",
+      "category": "illustration_or_caption",
+      "subtype": "map",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Regional map of North Africa.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f14/full/256,/0/native.jpg",
+        "sha256": "697e8406397d8ec9909af0cb88e83162b906199d61a80c0137467550bdb889dd",
+        "retrieved_unix": 1796144408.54822,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 15,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f15",
+      "category": "front_matter",
+      "subtype": "title_page",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Author, title and Gallimard imprint.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f15/full/256,/0/native.jpg",
+        "sha256": "b3a618b6b25612d9cd3cf2caadb7e2c1d2d95f02dfff34edff1b16c509af9bcd",
+        "retrieved_unix": 1796144409.124997,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 16,
+      "printed_page_label": "6",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f16",
+      "category": "front_matter",
+      "subtype": "edition_and_rights_notice",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Edition and copyright/reproduction notice.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f16/full/256,/0/native.jpg",
+        "sha256": "8fb97fe0f6e2a39ce41cf9b2a081ad1ce3e83554b753b5eaa453f8068b46fa9c",
+        "retrieved_unix": 1796144410.2480311,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 17,
+      "printed_page_label": "7",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f17",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f17/full/256,/0/native.jpg",
+        "sha256": "d536ca47603623a06d3aff75c994890bb94828801f65531f5ca52475d7a7a831",
+        "retrieved_unix": 1796144410.8594148,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 18,
+      "printed_page_label": "8",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f18",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f18/full/256,/0/native.jpg",
+        "sha256": "a95158940a732aa6aa6901855c20d35af6bc42e2a7e287e0f904ec432480f58b",
+        "retrieved_unix": 1796144412.2108703,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 19,
+      "printed_page_label": "9",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f19",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f19/full/256,/0/native.jpg",
+        "sha256": "23c7f2b9657d3ddd3724a9787985b3507d2835397be961f6c131f8e1c11fb6a6",
+        "retrieved_unix": 1796144414.1766253,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 20,
+      "printed_page_label": "10",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f20",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Blank leaf after substantive introduction.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f20/full/256,/0/native.jpg",
+        "sha256": "84da586bc01773df30336672f8cdb61e61b7631726fde06dfdf0d39848e8aa6c",
+        "retrieved_unix": 1796144414.8370745,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 21,
+      "printed_page_label": "11",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f21",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f21/full/256,/0/native.jpg",
+        "sha256": "5e4639cebade051bc380f094c8e7c6bfc41946bfa61b4c7b683457a980dbd351",
+        "retrieved_unix": 1796144415.4841468,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 22,
+      "printed_page_label": "12",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f22",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f22/full/256,/0/native.jpg",
+        "sha256": "a479da35403ac2d326a161db85f9719b20bf0a4a9706886648f4c71417b67d01",
+        "retrieved_unix": 1796144416.6508906,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 23,
+      "printed_page_label": "13",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f23",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f23/full/256,/0/native.jpg",
+        "sha256": "f9d96f97209a06ad246676cf5cad48795309f58498f7bb86088967fc5e74bf40",
+        "retrieved_unix": 1796144417.620064,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 24,
+      "printed_page_label": "14",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f24",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f24/full/256,/0/native.jpg",
+        "sha256": "ea354f9f22161303a7c01f6d35ab0ac6d7c6cdc740ece663435ab92b101b58ed",
+        "retrieved_unix": 1796144419.037837,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 25,
+      "printed_page_label": "15",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f25",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f25/full/256,/0/native.jpg",
+        "sha256": "5c37060e82907dbd1d197845b0d6d14bb6e1931768c320f8ff21fb0a434bacef",
+        "retrieved_unix": 1796144419.7935066,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 26,
+      "printed_page_label": "16",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f26",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f26/full/256,/0/native.jpg",
+        "sha256": "7479fd3b9872c0041f6f54f8de87d8ef9c18e5aeb1bc44721d3f6c0758891ac3",
+        "retrieved_unix": 1796144420.8124487,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 27,
+      "printed_page_label": "17",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f27",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f27/full/256,/0/native.jpg",
+        "sha256": "1398785ee5515f347aea97a824fa33917e2f0a4f04464c765a8f1a1a52ef2dcf",
+        "retrieved_unix": 1796144421.5498152,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 28,
+      "printed_page_label": "18",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f28",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f28/full/256,/0/native.jpg",
+        "sha256": "fba29828418219dc29d8d634a2901b11f3594f8a082705a7472d2a9f8fe84db2",
+        "retrieved_unix": 1796144422.7779856,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 29,
+      "printed_page_label": "19",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f29",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f29/full/256,/0/native.jpg",
+        "sha256": "5342fb7bd7ca67eafe5d54b6715b930a3437a5d295424c12e801a507e10579f2",
+        "retrieved_unix": 1796144423.5153117,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 30,
+      "printed_page_label": "20",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f30",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f30/full/256,/0/native.jpg",
+        "sha256": "b51e690032e71df214db1904ec2825805f1c73683939f4990065e7cc01c27d94",
+        "retrieved_unix": 1796144424.6239536,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 31,
+      "printed_page_label": "21",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f31",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f31/full/256,/0/native.jpg",
+        "sha256": "19f3df665fa613afad9d52c3f1246a8e00ef1a401b9ca3f9da69069ecc392541",
+        "retrieved_unix": 1796144425.7266693,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 32,
+      "printed_page_label": "22",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f32",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f32/full/256,/0/native.jpg",
+        "sha256": "e750c52fc38424e3357c4709372ba411b6948417179c6e6e139278f6c8093da3",
+        "retrieved_unix": 1796144426.587324,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 33,
+      "printed_page_label": "23",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f33",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f33/full/256,/0/native.jpg",
+        "sha256": "0b0bf6d67ff49591146ba726cfadbef56d178321a326b76329c2e79e5b94f4a4",
+        "retrieved_unix": 1796144427.553776,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 34,
+      "printed_page_label": "24",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f34",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f34/full/256,/0/native.jpg",
+        "sha256": "b4649e6f35d5eda8a0333a34d6f4fd7691ad7c71b0a9fea41beafab611066830",
+        "retrieved_unix": 1796144428.5703812,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 35,
+      "printed_page_label": "25",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f35",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f35/full/256,/0/native.jpg",
+        "sha256": "31f7ab60c38e403ca91fa4a52b76486055a5273ac09035ed4041e4dfffcdb57c",
+        "retrieved_unix": 1796144429.914758,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 36,
+      "printed_page_label": "26",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f36",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f36/full/256,/0/native.jpg",
+        "sha256": "296353be633afad70d87508b2992027eca7cb6ae5c17cdf4fc6314f7a6be1e1f",
+        "retrieved_unix": 1796144430.5217142,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 37,
+      "printed_page_label": "27",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f37",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f37/full/256,/0/native.jpg",
+        "sha256": "ef8395074308c6b2d0f6cc0b54d31a501bea8b0948106bd298a988d5c70f3e52",
+        "retrieved_unix": 1796144431.6251929,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 38,
+      "printed_page_label": "28",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f38",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f38/full/256,/0/native.jpg",
+        "sha256": "2523a5ef710e435def1f31b341584db41029137c2b7531e264e0df125c341799",
+        "retrieved_unix": 1796144432.7347472,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 39,
+      "printed_page_label": "29",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f39",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f39/full/256,/0/native.jpg",
+        "sha256": "155c9e423e7a44aa67ff3c72e5aa1fdea9aa9aa219e88d7498612a21ca828b43",
+        "retrieved_unix": 1796144433.719547,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 40,
+      "printed_page_label": "30",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f40",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f40/full/256,/0/native.jpg",
+        "sha256": "ff67304701ec72fea5eb37660143cef3a6dfebfe0d9595d300590a9d78e5e549",
+        "retrieved_unix": 1796144434.6275632,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 41,
+      "printed_page_label": "31",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f41",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f41/full/256,/0/native.jpg",
+        "sha256": "602fc8462ce053afdc09566c9a0dc4815d037aaa8be42a975cf39483d2c7cdbd",
+        "retrieved_unix": 1796144435.5600584,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 42,
+      "printed_page_label": "32",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f42",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f42/full/256,/0/native.jpg",
+        "sha256": "596c221215f1dd790b5cd1be1daa5521bfb46c94912b1c865b874208020bcb02",
+        "retrieved_unix": 1796144436.6410685,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 43,
+      "printed_page_label": "33",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f43",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f43/full/256,/0/native.jpg",
+        "sha256": "09f9c801fcd9a6c25a1939447dbc2b6d06ba9928be19aac1312f35dad5516c43",
+        "retrieved_unix": 1796144437.886928,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 44,
+      "printed_page_label": "34",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f44",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f44/full/256,/0/native.jpg",
+        "sha256": "85dc227878e86130d4faf1f2e63aa3e2b033e7e332751eb307c0e97dd5c8f6fd",
+        "retrieved_unix": 1796144438.782285,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 45,
+      "printed_page_label": "35",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f45",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f45/full/256,/0/native.jpg",
+        "sha256": "d1261e3576a18eed53e1cbd4e8c1a1e704d2f9d2984593ba96ade62c420a5823",
+        "retrieved_unix": 1796144439.73827,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 46,
+      "printed_page_label": "36",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f46",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f46/full/256,/0/native.jpg",
+        "sha256": "1594b430ea9a8098628eb6f866246edd2e29c8af64a6452311ba65daecc7a8d6",
+        "retrieved_unix": 1796144440.4904819,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 47,
+      "printed_page_label": "37",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f47",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f47/full/256,/0/native.jpg",
+        "sha256": "f43a2348ee9671bdc6d5c874caeb4c3f6d2b6c3999b22c759ba5972a100b5d7e",
+        "retrieved_unix": 1796144441.5794857,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 48,
+      "printed_page_label": "38",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f48",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f48/full/256,/0/native.jpg",
+        "sha256": "16724cce76f7d54584176b0e934df1f2df1a5bfe9a186b4ab69861beb659294d",
+        "retrieved_unix": 1796144442.5687823,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 49,
+      "printed_page_label": "39",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f49",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f49/full/256,/0/native.jpg",
+        "sha256": "aaad85dcc186cb5234ed2154767be3a8ecc41e23a1e32fee4423d62441a5ec16",
+        "retrieved_unix": 1796144443.5442514,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 50,
+      "printed_page_label": "40",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f50",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f50/full/256,/0/native.jpg",
+        "sha256": "5c1c1cf29e1d780c3db35ff50d1b8bd339b8014131e5cf2f75b6b25e6f44bc2d",
+        "retrieved_unix": 1796144444.6503704,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 51,
+      "printed_page_label": "41",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f51",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f51/full/256,/0/native.jpg",
+        "sha256": "14c11edba7143239146c4978d8fc72b57f5d16689841cc8c8b2edb9b234eb37f",
+        "retrieved_unix": 1796144445.6335828,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 52,
+      "printed_page_label": "42",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f52",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f52/full/256,/0/native.jpg",
+        "sha256": "2f42cfa6fe36d0bd51bc52a7588ca723fafe3f1bf13620e98627a6027a3aef4f",
+        "retrieved_unix": 1796144446.7414007,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 53,
+      "printed_page_label": "43",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f53",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f53/full/256,/0/native.jpg",
+        "sha256": "2edf3fb74f3f2b14b98b2e24227f78081ab80e1fa0758eef7705eaae38bf19eb",
+        "retrieved_unix": 1796144447.5996842,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 54,
+      "printed_page_label": "44",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f54",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f54/full/256,/0/native.jpg",
+        "sha256": "f1f5b6725055447fb8ff83c31242793f81ce1d87892020dfbf8117e8aa1f1475",
+        "retrieved_unix": 1796144448.4600503,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 55,
+      "printed_page_label": "45",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f55",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f55/full/256,/0/native.jpg",
+        "sha256": "d9da501edab13d67a4dfc9b3dfb29d333ac1193ce8bc4e5de9e25cb653d0596c",
+        "retrieved_unix": 1796144449.6892474,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 56,
+      "printed_page_label": "46",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f56",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f56/full/256,/0/native.jpg",
+        "sha256": "324c99e18dfc14b00843e1aaaa16bf08a7a5f8b769a0aac2522f30ae9ca64ac8",
+        "retrieved_unix": 1796144450.5522618,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 57,
+      "printed_page_label": "47",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f57",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f57/full/256,/0/native.jpg",
+        "sha256": "2aefd23326843e3359329f220d9468c44f5014d17b0a08f81207f16d6fd3a95d",
+        "retrieved_unix": 1796144451.600211,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 58,
+      "printed_page_label": "48",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f58",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f58/full/256,/0/native.jpg",
+        "sha256": "9a991f295ec19386024e214fcc1d04b882069e628d1aa0b0ad0e033bf5ff10cf",
+        "retrieved_unix": 1796144452.6378272,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 59,
+      "printed_page_label": "49",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f59",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f59/full/256,/0/native.jpg",
+        "sha256": "3c38534e97b986aca9555a2ab0d08cbe09bb93ac2517bf64bfde2c169c6093d3",
+        "retrieved_unix": 1796144453.6210527,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 60,
+      "printed_page_label": "50",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f60",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f60/full/256,/0/native.jpg",
+        "sha256": "b72aa5a36175e72ac30c0c7eaa7b78b0f7eec6b5f335fa03b0767538ba21b40b",
+        "retrieved_unix": 1796144454.797155,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 61,
+      "printed_page_label": "51",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f61",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f61/full/256,/0/native.jpg",
+        "sha256": "6a14bd052cfcbac43235e67a69a561b7fb2e8f37ce98f5df39faff391dcf5a7c",
+        "retrieved_unix": 1796333054.961253,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 62,
+      "printed_page_label": "52",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f62",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f62/full/256,/0/native.jpg",
+        "sha256": "20cb8e46f3de81bc5066ff80c78036ed38dd1400e43ae651ba75d0d1cd0c035d",
+        "retrieved_unix": 1796333056.0018644,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 63,
+      "printed_page_label": "53",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f63",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f63/full/256,/0/native.jpg",
+        "sha256": "b8d32185e5ab8bdb6f13987b7a3a330c0638951c012bc14d489b97b379154007",
+        "retrieved_unix": 1796333056.9251256,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 64,
+      "printed_page_label": "54",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f64",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f64/full/256,/0/native.jpg",
+        "sha256": "3a5206602cfcc5771587b4373436b30c0ab77ef8ddd9c5e07d6b1fba5c546827",
+        "retrieved_unix": 1796333057.9083865,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 65,
+      "printed_page_label": "55",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f65",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f65/full/256,/0/native.jpg",
+        "sha256": "496d8aba4f379ad8e8112cf3e4f83612bba1c93753bea9765b35cdb3a8fdd468",
+        "retrieved_unix": 1796333058.8924577,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 66,
+      "printed_page_label": "56",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f66",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f66/full/256,/0/native.jpg",
+        "sha256": "38f7831f9a54904f89a4bcb411bfd532aa89d8f3726b7cb1f148363b4c712d64",
+        "retrieved_unix": 1796333059.9987721,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 67,
+      "printed_page_label": "57",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f67",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f67/full/256,/0/native.jpg",
+        "sha256": "e55de477743a11e65fdef1f2f57dd83f5dc3cf9d1ce50a54e1d56656da6bce46",
+        "retrieved_unix": 1796333061.2321212,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 68,
+      "printed_page_label": "58",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f68",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f68/full/256,/0/native.jpg",
+        "sha256": "438126b8630b70d8b3c95ada45641ff1b3c95568822cdfa12ce20db51ee5b468",
+        "retrieved_unix": 1796333062.0871468,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 69,
+      "printed_page_label": "59",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f69",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f69/full/256,/0/native.jpg",
+        "sha256": "325b82be59695aa2800b448c511e29650ced58a77825a6f27ba424b1f9af6790",
+        "retrieved_unix": 1796333062.965941,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 70,
+      "printed_page_label": "60",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f70",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f70/full/256,/0/native.jpg",
+        "sha256": "1e2c164b54bdd45f9f0472b541bd79ec732f1a933581b3551f826ed82955ebd9",
+        "retrieved_unix": 1796333063.9581807,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 71,
+      "printed_page_label": "61",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f71",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f71/full/256,/0/native.jpg",
+        "sha256": "7d2cf54c2bebfd40ee6a3439faba97504ccc0c40e23906342bf1a1c3864f3442",
+        "retrieved_unix": 1796333065.1588807,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 72,
+      "printed_page_label": "62",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f72",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f72/full/256,/0/native.jpg",
+        "sha256": "d1bc4ba291598d249046ae70919a9016c8d7c35815a0e046dbe8f42efe09c47d",
+        "retrieved_unix": 1796333065.8980281,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 73,
+      "printed_page_label": "63",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f73",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f73/full/256,/0/native.jpg",
+        "sha256": "cef5c798eb4da65b1e383e768d8fddaa1a0121b2078256db62c016a0540308eb",
+        "retrieved_unix": 1796333067.0016353,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 74,
+      "printed_page_label": "64",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f74",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f74/full/256,/0/native.jpg",
+        "sha256": "245f6cfce0e3594e84d67140e5bf5565e55c210b8c3fcc06fee892efa66da0d0",
+        "retrieved_unix": 1796333068.1257362,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 75,
+      "printed_page_label": "65",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f75",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f75/full/256,/0/native.jpg",
+        "sha256": "0cd299e991c1e9263a0f870209962746926a0f9306c772c171ffb029e4d54eef",
+        "retrieved_unix": 1796333068.932584,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 76,
+      "printed_page_label": "66",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f76",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f76/full/256,/0/native.jpg",
+        "sha256": "80639f982053eb364d61bf37ec90e4237516c30a7cabe581388ec91cba49110c",
+        "retrieved_unix": 1796333069.9656382,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 77,
+      "printed_page_label": "67",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f77",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f77/full/256,/0/native.jpg",
+        "sha256": "c636d8cea6b45a28fc5d9385445b326175c086f8f2e4f1e8f031fa1ff36bb6b9",
+        "retrieved_unix": 1796333071.0576816,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 78,
+      "printed_page_label": "68",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f78",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f78/full/256,/0/native.jpg",
+        "sha256": "7af0d2de44fcd2b6d9a6a84402d9df5f1006ca12b6347129502d47cd975fb71e",
+        "retrieved_unix": 1796333072.1628816,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 79,
+      "printed_page_label": "69",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f79",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f79/full/256,/0/native.jpg",
+        "sha256": "d2b01b2675e9c8ceecc259f252a64b9cf28d07d44d6ec76a93a7016bd48d1e08",
+        "retrieved_unix": 1796333073.0260162,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 80,
+      "printed_page_label": "70",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f80",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f80/full/256,/0/native.jpg",
+        "sha256": "b6de6c8011468b1195d59ef59755c098186879454ae9d90c4857685d83307200",
+        "retrieved_unix": 1796333073.9786952,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 81,
+      "printed_page_label": "71",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f81",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f81/full/256,/0/native.jpg",
+        "sha256": "6f815f2cbee3730a02f02b2752d8223c02150baa83f71dd18588aaecfb3633df",
+        "retrieved_unix": 1796333074.9478672,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 82,
+      "printed_page_label": "72",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f82",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f82/full/256,/0/native.jpg",
+        "sha256": "d3b3f314d1b5d8ee53bc9692323c25076fa2620ba036a02b538e055daec5dba7",
+        "retrieved_unix": 1796333076.217088,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 83,
+      "printed_page_label": "73",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f83",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f83/full/256,/0/native.jpg",
+        "sha256": "093aa004e7ad214c7cfb79b0ec8e04680429ad8914baa7ee0e595ebdbbe10667",
+        "retrieved_unix": 1796333077.2498064,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 84,
+      "printed_page_label": "74",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f84",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f84/full/256,/0/native.jpg",
+        "sha256": "9257688f89479677333524f4804dc867967512dfdbb664ae840e9ef37b0ac193",
+        "retrieved_unix": 1796333078.206197,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 85,
+      "printed_page_label": "75",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f85",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f85/full/256,/0/native.jpg",
+        "sha256": "32c0590d7ec231ad5cf8a574e6607cd7f6fa70b235bbde9a6eaa9830369779f7",
+        "retrieved_unix": 1796333079.019858,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 86,
+      "printed_page_label": "76",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f86",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f86/full/256,/0/native.jpg",
+        "sha256": "282f991306f2e31139a2b916d63e811b69e22098ccffc7e3570ee48492fd30cf",
+        "retrieved_unix": 1796333080.1723626,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 87,
+      "printed_page_label": "77",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f87",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f87/full/256,/0/native.jpg",
+        "sha256": "8aa99bc2749260b2467866d1d2511db2144d6061f7378e722777c294574449bb",
+        "retrieved_unix": 1796333081.0322819,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 88,
+      "printed_page_label": "78",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f88",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f88/full/256,/0/native.jpg",
+        "sha256": "05ac0c988fa4d2e85500cdaf71a80466730d1f1265a4566c3f082e51a52194bc",
+        "retrieved_unix": 1796333082.123417,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 89,
+      "printed_page_label": "79",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f89",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f89/full/256,/0/native.jpg",
+        "sha256": "8344fa9afc804591c6d148bed00f5882358e61ad3f526e352d6d7cb74f2f511e",
+        "retrieved_unix": 1796333082.9761744,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 90,
+      "printed_page_label": "80",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f90",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f90/full/256,/0/native.jpg",
+        "sha256": "308e3e2446e948ff208ed7311e0436cf9d7980471232ea17198820da74b954a2",
+        "retrieved_unix": 1796333083.9612749,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 91,
+      "printed_page_label": "81",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f91",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f91/full/256,/0/native.jpg",
+        "sha256": "8deca8e38c5381a5f3c9673fab857152ac7122126eed4cbb3cd7e8651f59abfa",
+        "retrieved_unix": 1796333085.3104358,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 92,
+      "printed_page_label": "82",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f92",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f92/full/256,/0/native.jpg",
+        "sha256": "6b649dc05caf2b4316ae6c5ddc9716ba1ca09a544f64728fcf69d16391c0ec3f",
+        "retrieved_unix": 1796333086.2938316,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 93,
+      "printed_page_label": "83",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f93",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f93/full/256,/0/native.jpg",
+        "sha256": "b761798ac1ce067bf9e6594a8fe96e7cc7b71074d78b8dae2eb18ba0d4954bc8",
+        "retrieved_unix": 1796333087.0358915,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 94,
+      "printed_page_label": "84",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f94",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f94/full/256,/0/native.jpg",
+        "sha256": "bc6ef7ff650a5b21081b5c1247103bd3d1f79c0d8b7e032b7a2d352f470cb8b2",
+        "retrieved_unix": 1796333088.0151117,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 95,
+      "printed_page_label": "85",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f95",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f95/full/256,/0/native.jpg",
+        "sha256": "845a2bd6a58a469b66063a91774c0bf3fa5d4d3b538c4276cea600f2385f342e",
+        "retrieved_unix": 1796333089.369243,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 96,
+      "printed_page_label": "86",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f96",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f96/full/256,/0/native.jpg",
+        "sha256": "bde31defaf3e7bc27bd03a66f2c8f773bd6efc4b08a2aae80975423c48d4089b",
+        "retrieved_unix": 1796333090.2266319,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 97,
+      "printed_page_label": "87",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f97",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f97/full/256,/0/native.jpg",
+        "sha256": "b229dd8f8deb4a56ae8623a8ccca841bfc5ed46fa23219e1582ee13e34017e09",
+        "retrieved_unix": 1796333091.2095058,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 98,
+      "printed_page_label": "88",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f98",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f98/full/256,/0/native.jpg",
+        "sha256": "2c4a24f4fcbde6ace1eadc2c425fff90867473c6c914196e54709f5682a8db60",
+        "retrieved_unix": 1796333092.069618,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 99,
+      "printed_page_label": "89",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f99",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f99/full/256,/0/native.jpg",
+        "sha256": "0f6f0f8f86e48c439f164b4809283023bd266bd83015588f9407ceef817d095a",
+        "retrieved_unix": 1796333092.929322,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 100,
+      "printed_page_label": "90",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f100",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f100/full/256,/0/native.jpg",
+        "sha256": "7145edc0f9ab80eb89c309ff89f992be5388e34cdfd3c1b74d2feb1b5896626f",
+        "retrieved_unix": 1796333093.9862845,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 101,
+      "printed_page_label": "91",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f101",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f101/full/256,/0/native.jpg",
+        "sha256": "08e09604923a890d724664649df41146b72f2dda00d20dcfa3abeb00458c6cfa",
+        "retrieved_unix": 1796333095.3879416,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 102,
+      "printed_page_label": "92",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f102",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f102/full/256,/0/native.jpg",
+        "sha256": "8f02dd5262d77321aeda3ea44dbbd003797a8d077177780282ef4c7b2804967c",
+        "retrieved_unix": 1796333096.0024884,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 103,
+      "printed_page_label": "93",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f103",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f103/full/256,/0/native.jpg",
+        "sha256": "4d11c714fc4d3873eb72e3a602fe83576a3c610c35c2f8dd3a4ca680c9d008b2",
+        "retrieved_unix": 1796333097.107286,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 104,
+      "printed_page_label": "94",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f104",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f104/full/256,/0/native.jpg",
+        "sha256": "9786ccf4df942f0f926dcf4fcfb89d7f8b565c75e32f438bae8bdcf5c8808d9b",
+        "retrieved_unix": 1796333097.9680254,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 105,
+      "printed_page_label": "95",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f105",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f105/full/256,/0/native.jpg",
+        "sha256": "a105a0dd45eede3a82796620439fca578dbe7e0c0a403c825bcd850926d93ab3",
+        "retrieved_unix": 1796333098.9512458,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 106,
+      "printed_page_label": "96",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f106",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f106/full/256,/0/native.jpg",
+        "sha256": "87f1b1589aa9dcdc4d16397e300dbbe03fd5668eef4787ecc8c413b58bffa749",
+        "retrieved_unix": 1796333099.964812,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 107,
+      "printed_page_label": "97",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f107",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f107/full/256,/0/native.jpg",
+        "sha256": "4176dc0ccfa6147ccaead05bdd15f372b8ec55b79257e94a006411bda439a836",
+        "retrieved_unix": 1796333100.9316516,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 108,
+      "printed_page_label": "98",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f108",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f108/full/256,/0/native.jpg",
+        "sha256": "37b534fc63c8b086b59ca427ee6448eb660b8025fe7cdbbe96b62fabc32c98f7",
+        "retrieved_unix": 1796333102.2676725,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 109,
+      "printed_page_label": "99",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f109",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f109/full/256,/0/native.jpg",
+        "sha256": "81d0ad4e2a9b425cb798d32de597db1a306a1d48bc41bfe9be9af80748fc6768",
+        "retrieved_unix": 1796333102.8897467,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 110,
+      "printed_page_label": "100",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f110",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f110/full/256,/0/native.jpg",
+        "sha256": "ba7ad27a2867b54b8f1018087004f8e2d4c2def28767e12377759b7fc49a55c2",
+        "retrieved_unix": 1796333103.988944,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 111,
+      "printed_page_label": "101",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f111",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f111/full/256,/0/native.jpg",
+        "sha256": "983072ab0cd7eb2357c875091b4c516dd4622be2bc8ad6d187323f4d79e025c7",
+        "retrieved_unix": 1796333104.983532,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 112,
+      "printed_page_label": "102",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f112",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f112/full/256,/0/native.jpg",
+        "sha256": "1b73fd1b121dccd6e99b00f52823af4a40896ba0b9e7fda307a44bb1543a2c31",
+        "retrieved_unix": 1796333105.9544423,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 113,
+      "printed_page_label": "103",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f113",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f113/full/256,/0/native.jpg",
+        "sha256": "a3bbb29e65ae0625d009b61d168780125c63e2a4e04019cf376eea14a0ea5305",
+        "retrieved_unix": 1796333106.9409041,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 114,
+      "printed_page_label": "104",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f114",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f114/full/256,/0/native.jpg",
+        "sha256": "a1c887975e86b328818c0a7ab91a865464f463255553269f0259957135e8ccce",
+        "retrieved_unix": 1796333107.9627466,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 115,
+      "printed_page_label": "105",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f115",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f115/full/256,/0/native.jpg",
+        "sha256": "df7ff5bcff48707c5ae14da9ca54e48ca3a99ed2f0fbfbf4a9fb9a9d82ce118d",
+        "retrieved_unix": 1796333109.026511,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 116,
+      "printed_page_label": "106",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f116",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f116/full/256,/0/native.jpg",
+        "sha256": "8101921771e4ee2b0af0fe5f36fd3b854d562fdbc9bcb5cb5902fedb5a33d0ad",
+        "retrieved_unix": 1796333110.0114968,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 117,
+      "printed_page_label": "107",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f117",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f117/full/256,/0/native.jpg",
+        "sha256": "2a278b8ef0980aad2def8f7a5321ce2057f15a224e5c54b7c82ddff2e803f3c8",
+        "retrieved_unix": 1796333111.0402315,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 118,
+      "printed_page_label": "108",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f118",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f118/full/256,/0/native.jpg",
+        "sha256": "b101e6baea783d62330aa2e44d14e6231468e3e05b79eb12f59046929aaeca84",
+        "retrieved_unix": 1796333112.099447,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 119,
+      "printed_page_label": "109",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f119",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f119/full/256,/0/native.jpg",
+        "sha256": "1e105710d07c61fa348b0b9ef056da41efab082c7ecf0bcfa515003b19b67e38",
+        "retrieved_unix": 1796333113.0802586,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 120,
+      "printed_page_label": "110",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f120",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f120/full/256,/0/native.jpg",
+        "sha256": "e29bbe7df9a2017ffed9aca4b5ee7d5700b6f06846ac0ecb244f9622a6e8c41e",
+        "retrieved_unix": 1796333114.0419264,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 121,
+      "printed_page_label": "111",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f121",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f121/full/256,/0/native.jpg",
+        "sha256": "081b4c5974bafd35762d29d103cf743eb1fb41de276347ca574d9fcff39de941",
+        "retrieved_unix": 1796333114.8064752,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 122,
+      "printed_page_label": "112",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f122",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f122/full/256,/0/native.jpg",
+        "sha256": "76cc7718edf20a6be3d0aaea4089f0a7d5dc3e42fd15917b1d9e10cd3b93e828",
+        "retrieved_unix": 1796333116.2266567,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 123,
+      "printed_page_label": "113",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f123",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f123/full/256,/0/native.jpg",
+        "sha256": "ba5b2b62fc4e2af7c3f918c295148b8673e73d5968b06b752a8a8dba532c7e56",
+        "retrieved_unix": 1796333116.9926033,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 124,
+      "printed_page_label": "114",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f124",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f124/full/256,/0/native.jpg",
+        "sha256": "a3a307d6e49e96a5a401429b011d24d0e27c6fa7dfe5fc0fa2697d53e4fbd902",
+        "retrieved_unix": 1796333118.2448018,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 125,
+      "printed_page_label": "115",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f125",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f125/full/256,/0/native.jpg",
+        "sha256": "786a031d272a0da6bd220b4e572b818cedd60ec54a2afe37458147d2a0b620d5",
+        "retrieved_unix": 1796333118.9807212,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 126,
+      "printed_page_label": "116",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f126",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f126/full/256,/0/native.jpg",
+        "sha256": "6fe1b94f3508ec22ac66a084bd91d520d0cb002f109b47357dc15d52179abaee",
+        "retrieved_unix": 1796333119.9546328,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 127,
+      "printed_page_label": "117",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f127",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f127/full/256,/0/native.jpg",
+        "sha256": "389e5a91adafb61cda98bf96f16629555e0dc2703156b567d33718909369019e",
+        "retrieved_unix": 1796333120.9774137,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 128,
+      "printed_page_label": "118",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f128",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f128/full/256,/0/native.jpg",
+        "sha256": "ee432d98421af4c028a5aabf8bf38e54064d61ae22834799f94478f5cb552dd3",
+        "retrieved_unix": 1796333122.0548296,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 129,
+      "printed_page_label": "119",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f129",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f129/full/256,/0/native.jpg",
+        "sha256": "8e0a487751fbc0cf44e21a6f4ecbb4bb6110fe3eb5f8aee06b7e9d28c26ca478",
+        "retrieved_unix": 1796333123.0355787,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 130,
+      "printed_page_label": "120",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f130",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f130/full/256,/0/native.jpg",
+        "sha256": "81b0cff769459717d27c43c195570e20ae66744b6a5680aa4364585947458c41",
+        "retrieved_unix": 1796333124.0180507,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 131,
+      "printed_page_label": "121",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f131",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f131/full/256,/0/native.jpg",
+        "sha256": "7632986d2cc52263e9432dfe0eb2aee14c42284a000d372f691b9326c11d9ac5",
+        "retrieved_unix": 1796333124.9276686,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 132,
+      "printed_page_label": "122",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f132",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f132/full/256,/0/native.jpg",
+        "sha256": "44703f07f3763cb95e60034d22705824165e0ae17437f4115f7a68d7b1c73ce2",
+        "retrieved_unix": 1796333126.3533134,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 133,
+      "printed_page_label": "123",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f133",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f133/full/256,/0/native.jpg",
+        "sha256": "e9148efbe517435d81866c345a2f3184dd4428066eb21ce2f4d0c47694852a8a",
+        "retrieved_unix": 1796333127.0913427,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 134,
+      "printed_page_label": "124",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f134",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f134/full/256,/0/native.jpg",
+        "sha256": "7e281cf39ff96f70b16a0e56ceb6a2885edfbf5384dc9a7a49471446bf60a6f2",
+        "retrieved_unix": 1796333128.1437366,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 135,
+      "printed_page_label": "125",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f135",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f135/full/256,/0/native.jpg",
+        "sha256": "21b94124de70b011f2a3e6280046fc8ba1dc0254061fbcfb09019846d09c0dcd",
+        "retrieved_unix": 1796333189.0590901,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 136,
+      "printed_page_label": "126",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f136",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f136/full/256,/0/native.jpg",
+        "sha256": "a7481509ace83b90c1158abe9d29a527cb803c913cf1443b455f2c8bcf7d9f94",
+        "retrieved_unix": 1796333189.9393787,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 137,
+      "printed_page_label": "127",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f137",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f137/full/256,/0/native.jpg",
+        "sha256": "2e23eb868af1f56542ccef31099fd341b4719073b532c99fc4e08931e4654122",
+        "retrieved_unix": 1796333191.0732577,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 138,
+      "printed_page_label": "128",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f138",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f138/full/256,/0/native.jpg",
+        "sha256": "2cbb9ab1721f596a03969da901de7a569d0df0fa3efca183af4cb8707f7e058e",
+        "retrieved_unix": 1796333192.0839777,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 139,
+      "printed_page_label": "129",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f139",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f139/full/256,/0/native.jpg",
+        "sha256": "666f48e40d622366b4a731b33ad4fe6cfb9b7ef4b9a696f6e9782ba75019b39b",
+        "retrieved_unix": 1796333193.0255966,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 140,
+      "printed_page_label": "130",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f140",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f140/full/256,/0/native.jpg",
+        "sha256": "8707838b6ee636a7e72fb740e6a4042d776060eb8f660ee0b111b2efe256ebcf",
+        "retrieved_unix": 1796333194.1763082,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 141,
+      "printed_page_label": "131",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f141",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f141/full/256,/0/native.jpg",
+        "sha256": "528ac19f69e67bcd008d583f68edfaa0871412b5d12af737d69c683a9108d7ed",
+        "retrieved_unix": 1796333194.8674612,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 142,
+      "printed_page_label": "132",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f142",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f142/full/256,/0/native.jpg",
+        "sha256": "972743276f28879cce3df0b76115a7f6bc44010f0c7208270651537430ee8669",
+        "retrieved_unix": 1796333196.1524956,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 143,
+      "printed_page_label": "133",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f143",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f143/full/256,/0/native.jpg",
+        "sha256": "d1ca7f23e71599cbd654528754d258c68c0eaa6d00412b3abcd3fd1328b18836",
+        "retrieved_unix": 1796333197.1341162,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 144,
+      "printed_page_label": "134",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f144",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f144/full/256,/0/native.jpg",
+        "sha256": "81e25668004c74eda81ea154ad132f4867b2f4f2b4e03d1ce6603af16e775e5b",
+        "retrieved_unix": 1796333198.1150239,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 145,
+      "printed_page_label": "135",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f145",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f145/full/256,/0/native.jpg",
+        "sha256": "003453e1b7a9a26c6092239288d3cc38452365d7584bd52f0e0aaf65e9d1a720",
+        "retrieved_unix": 1796333198.9759932,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 146,
+      "printed_page_label": "136",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f146",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f146/full/256,/0/native.jpg",
+        "sha256": "15d2eab40b2cece0be3effac3a1e3a67595ee95a467568d8777cfdaca7aec3e5",
+        "retrieved_unix": 1796333200.327264,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 147,
+      "printed_page_label": "137",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f147",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f147/full/256,/0/native.jpg",
+        "sha256": "9fdfde7ca747ff22e6083e37ff14520c0ee8d46babf67435280df7225d995e62",
+        "retrieved_unix": 1796333201.0656374,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 148,
+      "printed_page_label": "138",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f148",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f148/full/256,/0/native.jpg",
+        "sha256": "25b5989cc2c2b367e771c94e5be4ad2b0c9d3d8ceab000d234ca09038929a832",
+        "retrieved_unix": 1796333201.9510443,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 149,
+      "printed_page_label": "139",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f149",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f149/full/256,/0/native.jpg",
+        "sha256": "5e1886d2751d0e7fe0e227fcbb7ebf96b673958aec54c5fcd2d745c33a4fcf2b",
+        "retrieved_unix": 1796333203.2783067,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 150,
+      "printed_page_label": "140",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f150",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f150/full/256,/0/native.jpg",
+        "sha256": "6a4fd2c688ffba606e83647efcecedabe1ac8b40b58c95de8d92e8af9916e45a",
+        "retrieved_unix": 1796333204.1947024,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 151,
+      "printed_page_label": "141",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f151",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f151/full/256,/0/native.jpg",
+        "sha256": "905e60abc6b929e163faaeb61f1ce3cc6aceca8282cd7e6c01a16718fdde843a",
+        "retrieved_unix": 1796333205.1022635,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 152,
+      "printed_page_label": "142",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f152",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f152/full/256,/0/native.jpg",
+        "sha256": "f120256acafd95ecd90bbbc7e98349ce473abdb536bd6f68f6184c8c94eaeacf",
+        "retrieved_unix": 1796333206.1419837,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 153,
+      "printed_page_label": "143",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f153",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f153/full/256,/0/native.jpg",
+        "sha256": "3a9801d977a724362577d097f9d76e419d5bcf9950e12126bd622a96c969accd",
+        "retrieved_unix": 1796333207.087234,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 154,
+      "printed_page_label": "144",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f154",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f154/full/256,/0/native.jpg",
+        "sha256": "5a19a2ae7462cb41c37d68dce4f7a8e5699001c09b5769f3b33c9e3feebc3444",
+        "retrieved_unix": 1796333208.0670402,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 155,
+      "printed_page_label": "145",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f155",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f155/full/256,/0/native.jpg",
+        "sha256": "5a12f30e1c7227e8888f04f76cfa4c95435ad32108768b9b9ce6e95a21ab7b93",
+        "retrieved_unix": 1796333209.0510106,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 156,
+      "printed_page_label": "146",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f156",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f156/full/256,/0/native.jpg",
+        "sha256": "f10058a56fffd18e1221eeac6a592b1467ffa207c7a8e000e9d26bcf8cd272b6",
+        "retrieved_unix": 1796333210.2100065,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 157,
+      "printed_page_label": "147",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f157",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f157/full/256,/0/native.jpg",
+        "sha256": "92d5f6d63c4359177792ae234ae0ff388425c23a4d203b84e947d5142d2790b0",
+        "retrieved_unix": 1796333211.0281994,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 158,
+      "printed_page_label": "148",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f158",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f158/full/256,/0/native.jpg",
+        "sha256": "3b1db73a5c0d59ca6d23a27f3fadecae5473c0d5ff5ee9fbbef5dc91413276d4",
+        "retrieved_unix": 1796333212.1244214,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 159,
+      "printed_page_label": "149",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f159",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f159/full/256,/0/native.jpg",
+        "sha256": "102c4caa4a9a97f04207159ebf6a4ad19ad4658fdb8468c3d8a1d217abdb0cd8",
+        "retrieved_unix": 1796333213.3539522,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 160,
+      "printed_page_label": "150",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f160",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f160/full/256,/0/native.jpg",
+        "sha256": "428dc06956f39d649aa95158795e57e13e17d5967120f1b50af5cfa92206ead9",
+        "retrieved_unix": 1796333214.0894542,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 161,
+      "printed_page_label": "151",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f161",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f161/full/256,/0/native.jpg",
+        "sha256": "e374d92cf65f19168af209d0833b59466f080dfe60218b8d8d70fde07483f2ec",
+        "retrieved_unix": 1796333215.0732613,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 162,
+      "printed_page_label": "152",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f162",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f162/full/256,/0/native.jpg",
+        "sha256": "4e0fca5a0c425b56b5b214750266e1d7687cee42479e2985a8aecea1ba174a91",
+        "retrieved_unix": 1796333216.5501807,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 163,
+      "printed_page_label": "153",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f163",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f163/full/256,/0/native.jpg",
+        "sha256": "0a436683eac32a9a97b816918e30e85fe34ff76c67ca1c767998d045c49b24eb",
+        "retrieved_unix": 1796333217.0827868,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 164,
+      "printed_page_label": "154",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f164",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f164/full/256,/0/native.jpg",
+        "sha256": "90842e9977146e1fbe46dfea9bd64a493f074537399c21034ea221aee1f6b28c",
+        "retrieved_unix": 1796333218.2675855,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 165,
+      "printed_page_label": "155",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f165",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f165/full/256,/0/native.jpg",
+        "sha256": "077e4986e2f45f20f3cb6be95b9b4313c9a48521e781d9e16dd2bb1dfb89e283",
+        "retrieved_unix": 1796333219.2380373,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 166,
+      "printed_page_label": "156",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f166",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f166/full/256,/0/native.jpg",
+        "sha256": "bc3441612a433b885a5be75b1743aa3e3b901f3cfeaba14f17a6e17ba31f18a9",
+        "retrieved_unix": 1796333220.2335474,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 167,
+      "printed_page_label": "157",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f167",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f167/full/256,/0/native.jpg",
+        "sha256": "c262e53938f456c3de4299f553a5956a19d0d07a1bd26a2aafae903fed9622e0",
+        "retrieved_unix": 1796333221.1534266,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 168,
+      "printed_page_label": "158",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f168",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f168/full/256,/0/native.jpg",
+        "sha256": "8d430db2a2da15aa61c76e2b2e8c9ee0cc3f99d4aa05c47e54fd3f0be44c7818",
+        "retrieved_unix": 1796333221.9972184,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 169,
+      "printed_page_label": "159",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f169",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f169/full/256,/0/native.jpg",
+        "sha256": "5e5d9ebefbc43778cbed3bbbe63bdd9588f96dfb472e8482e4eb11de0a1de9e8",
+        "retrieved_unix": 1796333223.0597515,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 170,
+      "printed_page_label": "160",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f170",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f170/full/256,/0/native.jpg",
+        "sha256": "e4c60c7dc6314bc7325a7eab1bab910b219086406802e2b6e052087b9715a9cd",
+        "retrieved_unix": 1796333224.1683474,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 171,
+      "printed_page_label": "161",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f171",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f171/full/256,/0/native.jpg",
+        "sha256": "365ba2ee484cc19cdfb0759e57db1b1a3a323c9529173eae6d8eb7369760be41",
+        "retrieved_unix": 1796333225.3964798,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 172,
+      "printed_page_label": "162",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f172",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f172/full/256,/0/native.jpg",
+        "sha256": "f4851f19170c69039d559174ca18e6186ec8692132a001f3b16905db40028757",
+        "retrieved_unix": 1796333225.9654243,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 173,
+      "printed_page_label": "163",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f173",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f173/full/256,/0/native.jpg",
+        "sha256": "52f11eaa5a97619472da03ebbf1f905f8a286a6b065c8f13f8f21473c3b834cd",
+        "retrieved_unix": 1796333226.9725256,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 174,
+      "printed_page_label": "164",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f174",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f174/full/256,/0/native.jpg",
+        "sha256": "2adb4b6fa9c4c74e8cccc32bdb3a7d73b760c6b4e8c22a1787572ba55c15d299",
+        "retrieved_unix": 1796333227.9300249,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 175,
+      "printed_page_label": "165",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f175",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f175/full/256,/0/native.jpg",
+        "sha256": "0aabee6ccfd3a5fc350abe21b2837c5122a05f5124d4339d11654a7b5dd61119",
+        "retrieved_unix": 1796333229.081644,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 176,
+      "printed_page_label": "166",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f176",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f176/full/256,/0/native.jpg",
+        "sha256": "41412a951b7f526aa8dc68739a5e00a8f9080b42ae1984553e648a9ca57b69f0",
+        "retrieved_unix": 1796333230.3102791,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 177,
+      "printed_page_label": "167",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f177",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f177/full/256,/0/native.jpg",
+        "sha256": "decf1677b36224b664f1f79cfcccd51a352f0e795ac372186c77142e75ad743c",
+        "retrieved_unix": 1796333231.0464094,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 178,
+      "printed_page_label": "168",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f178",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f178/full/256,/0/native.jpg",
+        "sha256": "c224f5b34b979897113678e491c32db9e69b30139307ec5d9c01aa22047f5c41",
+        "retrieved_unix": 1796333232.4002652,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 179,
+      "printed_page_label": "169",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f179",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f179/full/256,/0/native.jpg",
+        "sha256": "63041bed4fd88125f5be51e077d647e18382a16b5396c7f26627b7a87fe0b7bf",
+        "retrieved_unix": 1796333232.9638608,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 180,
+      "printed_page_label": "170",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f180",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f180/full/256,/0/native.jpg",
+        "sha256": "a76118aff74335d510408062df1e4cbe4e5706c8ecb62299e792fafccc75f9b5",
+        "retrieved_unix": 1796333234.1200778,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 181,
+      "printed_page_label": "171",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f181",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f181/full/256,/0/native.jpg",
+        "sha256": "2945c19b222ab361a8beacdbf086880f07f642691568145af2952ce4370a87d4",
+        "retrieved_unix": 1796333235.1016755,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 182,
+      "printed_page_label": "172",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f182",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f182/full/256,/0/native.jpg",
+        "sha256": "70c5d2bf77bf34918fba6bd5f973ef3d41a7a3046d28bbcd11dbe98ac550d43d",
+        "retrieved_unix": 1796333236.3092654,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 183,
+      "printed_page_label": "173",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f183",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f183/full/256,/0/native.jpg",
+        "sha256": "e79d9adaa62df7ea14650e93711d204540df3e3f86c9bb18c275cd9351dbd8ad",
+        "retrieved_unix": 1796333237.0459838,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 184,
+      "printed_page_label": "174",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f184",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f184/full/256,/0/native.jpg",
+        "sha256": "009d4ecfd0d57f5786eaf8e0a0e8a410e825d505dd2eb70d6dd1c43208d1ae84",
+        "retrieved_unix": 1796333238.1755707,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 185,
+      "printed_page_label": "175",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f185",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f185/full/256,/0/native.jpg",
+        "sha256": "4a6da77b903170f057ecbfb85ef6e5655e0c647a05e04d7d1148e702122886c4",
+        "retrieved_unix": 1796333239.0344946,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 186,
+      "printed_page_label": "176",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f186",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f186/full/256,/0/native.jpg",
+        "sha256": "58869a09834fee1d32a3cb892eae205d04ff3b950c004d55529980e3a094a917",
+        "retrieved_unix": 1796333240.6344998,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 187,
+      "printed_page_label": "177",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f187",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f187/full/256,/0/native.jpg",
+        "sha256": "b8962fd604d61f522d1460ad2290c4eb14dda534079aa6efad02e81c4d14e59c",
+        "retrieved_unix": 1796333241.1387513,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 188,
+      "printed_page_label": "178",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f188",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f188/full/256,/0/native.jpg",
+        "sha256": "c8058bceb4142790f293fdcb0104eaecd33e752197e65114a011a03cdad35f20",
+        "retrieved_unix": 1796333242.0861852,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 189,
+      "printed_page_label": "179",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f189",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f189/full/256,/0/native.jpg",
+        "sha256": "a00a45c8ee0b54146d47b94d6c3a4d45d15ce8b74be61216d26da46825fdc655",
+        "retrieved_unix": 1796333243.1075304,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 190,
+      "printed_page_label": "180",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f190",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f190/full/256,/0/native.jpg",
+        "sha256": "ee73485cd8f233d2d78cfb15c7dbdf8d1a01dbc0317b8d728f8322dfb6191f5e",
+        "retrieved_unix": 1796333244.0739267,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 191,
+      "printed_page_label": "181",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f191",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f191/full/256,/0/native.jpg",
+        "sha256": "fdce638b7d4a7eb476bf25541a8c8c857474498accdae17bea2da0ea8251685b",
+        "retrieved_unix": 1796333245.3009477,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 192,
+      "printed_page_label": "182",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f192",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f192/full/256,/0/native.jpg",
+        "sha256": "d5efb2eb761035b7b7dfe556f0eb8d36b42855d51d19a01e1b016d529d3e80ee",
+        "retrieved_unix": 1796333246.006184,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 193,
+      "printed_page_label": "183",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f193",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f193/full/256,/0/native.jpg",
+        "sha256": "e4aa252af89066d355a33370248eedf1bb8a0194aa0410fd5c3dec6635507473",
+        "retrieved_unix": 1796333247.1036603,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 194,
+      "printed_page_label": "184",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f194",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f194/full/256,/0/native.jpg",
+        "sha256": "a91fe44eb3cbf69964b5361abef15ccf657fb6bfdf75bcffc2a87a086414409f",
+        "retrieved_unix": 1796333248.006981,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 195,
+      "printed_page_label": "185",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f195",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f195/full/256,/0/native.jpg",
+        "sha256": "886fee54503f9952c6e66424b14c042ffe83920111245feb51da2dcf48beade6",
+        "retrieved_unix": 1796333249.0302787,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 196,
+      "printed_page_label": "186",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f196",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f196/full/256,/0/native.jpg",
+        "sha256": "cf9f849b6e2eabbd4ef5ce2114fcc0b1ee1980b7a69dfaf88638c878a58d0030",
+        "retrieved_unix": 1796333249.9715004,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 197,
+      "printed_page_label": "187",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f197",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f197/full/256,/0/native.jpg",
+        "sha256": "69f71e62eb9ec3f2935247334f9198ed3ffc1e4d977d4e643600345c1267b28f",
+        "retrieved_unix": 1796333251.1034114,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 198,
+      "printed_page_label": "188",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f198",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f198/full/256,/0/native.jpg",
+        "sha256": "0e47ac43149cde03138a3ec57c767234f4b1d0d1052b71aafd023fd637810a49",
+        "retrieved_unix": 1796333251.9945745,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 199,
+      "printed_page_label": "189",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f199",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f199/full/256,/0/native.jpg",
+        "sha256": "f906516fb40a3328076212ee43add4bf01083ea0de09ab6f51494a4e41a462de",
+        "retrieved_unix": 1796333253.0409515,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 200,
+      "printed_page_label": "190",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f200",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f200/full/256,/0/native.jpg",
+        "sha256": "8572f83e9c61b678dc76ad95846d0b9639aa3738202486667cf3a0e297297c87",
+        "retrieved_unix": 1796333254.2714813,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 201,
+      "printed_page_label": "191",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f201",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f201/full/256,/0/native.jpg",
+        "sha256": "49eeac3299af781609edf620c824b28d1607d1546b08b2a308c49b8a35f10653",
+        "retrieved_unix": 1796333255.173751,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 202,
+      "printed_page_label": "192",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f202",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f202/full/256,/0/native.jpg",
+        "sha256": "839a7fc6ba101cd963f8823c87374797075bb8afa7f44b3caa4ec5c153fe4e68",
+        "retrieved_unix": 1796333255.992551,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 203,
+      "printed_page_label": "193",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f203",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f203/full/256,/0/native.jpg",
+        "sha256": "ae615d3ccae57f6b600771ac146b8db70a750bc4a9205ef9f75840f4bd6e97e2",
+        "retrieved_unix": 1796333257.2195487,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 204,
+      "printed_page_label": "194",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f204",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f204/full/256,/0/native.jpg",
+        "sha256": "6f06dc63381dce6d4a4bd97019d6b5286b63d7bf424b4b3ff8324c68ecca5234",
+        "retrieved_unix": 1796333258.0809875,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 205,
+      "printed_page_label": "195",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f205",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f205/full/256,/0/native.jpg",
+        "sha256": "2d593f6954d00f6a51c837dfbbc557682eb95a864303b781cf1d80cd15f4d22b",
+        "retrieved_unix": 1796333259.0659657,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 206,
+      "printed_page_label": "196",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f206",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f206/full/256,/0/native.jpg",
+        "sha256": "d822c8be037edbff6c5b1bb3c6faf18beef3b0c2b7d04c31dd41d82088c10547",
+        "retrieved_unix": 1796333260.2922149,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 207,
+      "printed_page_label": "197",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f207",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f207/full/256,/0/native.jpg",
+        "sha256": "183bdd9db187888712b63c1945a8e295f82e0067822b7d8bad1f5bc48a118c8b",
+        "retrieved_unix": 1796333261.0315173,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 208,
+      "printed_page_label": "198",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f208",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f208/full/256,/0/native.jpg",
+        "sha256": "b8150ba58fed2615eee5b67447c120b602b2fb0038742599f55ebbb1f6dd500c",
+        "retrieved_unix": 1796333262.0128706,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 209,
+      "printed_page_label": "199",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f209",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f209/full/256,/0/native.jpg",
+        "sha256": "dab81f0985553550242783fb8bb94dc25a63f3daf00c170714c2c250a74edd90",
+        "retrieved_unix": 1796333263.1184537,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 210,
+      "printed_page_label": "200",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f210",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f210/full/256,/0/native.jpg",
+        "sha256": "747168852b0c661097320b2df3f01536b78213afb850d8fa6a719e7cc5dc07ca",
+        "retrieved_unix": 1796333264.2261074,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 211,
+      "printed_page_label": "201",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f211",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f211/full/256,/0/native.jpg",
+        "sha256": "ceab4eb606b9b4057c6b826348193407d91f7f571eead8edaadd51cce95c291f",
+        "retrieved_unix": 1796333265.085163,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 212,
+      "printed_page_label": "202",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f212",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f212/full/256,/0/native.jpg",
+        "sha256": "40cc8c33432c3c7125deec8b53367684a184f40f872addc279a8c02d8ed67483",
+        "retrieved_unix": 1796333266.223719,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 213,
+      "printed_page_label": "203",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f213",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f213/full/256,/0/native.jpg",
+        "sha256": "bddf1c11a286a3e5a04f2a6d4bc2fcdeb0f911127fd2b410c94a103cab394cd4",
+        "retrieved_unix": 1796333267.2994244,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 214,
+      "printed_page_label": "204",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f214",
+      "category": "body_prose",
+      "subtype": "body_prose",
+      "contains_body_prose": true,
+      "ocr_usable": true,
+      "justification": "Reviewed scan contains continuous prose; OCR is nonblank/nonshort",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f214/full/256,/0/native.jpg",
+        "sha256": "f1b205c81217b8e58b3194f7806890e8b06ac739bac77b1d24dd355ca385633e",
+        "retrieved_unix": 1796333268.2825167,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 215,
+      "printed_page_label": "205",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f215",
+      "category": "front_matter",
+      "subtype": "contents",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "First contents page.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f215/full/256,/0/native.jpg",
+        "sha256": "e9957ea1e5a2cc885c9447744146e548a25661c4ca5e333aa90d54664b3fb1db",
+        "retrieved_unix": 1796333269.288368,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 216,
+      "printed_page_label": "206",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f216",
+      "category": "front_matter",
+      "subtype": "contents",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Second contents page.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f216/full/256,/0/native.jpg",
+        "sha256": "c27744c446df0de4f5aeee9c5332365a4ea58305f49b5241dd7b927560755e9a",
+        "retrieved_unix": 1796333270.3690798,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 217,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f217",
+      "category": "front_matter",
+      "subtype": "colophon",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Achevé d’imprimer: printer and date.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f217/full/256,/0/native.jpg",
+        "sha256": "4a5311c34ca38584254cb79f38c74a157f183f61d9cd8510cf0b515930694778",
+        "retrieved_unix": 1796333271.2294168,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 218,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f218",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f218/full/256,/0/native.jpg",
+        "sha256": "8bc8451967dc5619f2cd017de5fd115730806171b83c267b95129254de2b82c4",
+        "retrieved_unix": 1796333272.0793312,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 219,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f219",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f219/full/256,/0/native.jpg",
+        "sha256": "9177c6246e4e07216cc153c8665d367cfb82500c626ce6a4ca8551b5358fcc9d",
+        "retrieved_unix": 1796333273.1975522,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 220,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f220",
+      "category": "front_matter",
+      "subtype": "publisher_advertisement",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Rear printed wrapper advertising other publications.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f220/full/256,/0/native.jpg",
+        "sha256": "10364be8a9f22c136562c6b17a2672ef20f7a4ca592b47c46d202c80658951b3",
+        "retrieved_unix": 1796333274.0745757,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 221,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f221",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f221/full/256,/0/native.jpg",
+        "sha256": "f68080da4543d82fdf77b61b2292c19fe2104502ba7295b13c49e587b255a089",
+        "retrieved_unix": 1796333275.288868,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 222,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f222",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f222/full/256,/0/native.jpg",
+        "sha256": "3f13956b499cc607ded92dccc6665b52491dec71da0747df0d78edd9cb3517cd",
+        "retrieved_unix": 1796333276.4773262,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 223,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f223",
+      "category": "front_matter",
+      "subtype": "blank_leaf",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Visually blank leaf; no printed body prose.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f223/full/256,/0/native.jpg",
+        "sha256": "10b292157c31964bf63ebec279bcd197753f626413bf2da0f88954d26ecce374",
+        "retrieved_unix": 1796333277.0501041,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 224,
+      "printed_page_label": null,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f224",
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Marbled rear endpaper.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f224/full/256,/0/native.jpg",
+        "sha256": "1924219d2d78f0230f3d92840d5c5112b2951035f8b57da1d21fef9332b6a8e7",
+        "retrieved_unix": 1796333278.1105485,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 225,
+      "printed_page_label": "contreplat inf",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f225",
+      "category": "front_matter",
+      "subtype": "endpaper",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Marbled rear pastedown.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f225/full/256,/0/native.jpg",
+        "sha256": "df0a6228cbfd705f92a068ad8636eaaf7456fbea6f6927ed08451b0d0b3b6931",
+        "retrieved_unix": 1796333279.58582,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    },
+    {
+      "physical_page": 226,
+      "printed_page_label": "plat inférieur",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f226",
+      "category": "front_matter",
+      "subtype": "cover",
+      "contains_body_prose": false,
+      "ocr_usable": false,
+      "justification": "Plain red back binding with modern barcode.",
+      "scan": {
+        "reviewed": true,
+        "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k4802281g/f226/full/256,/0/native.jpg",
+        "sha256": "9e3141db182d54023f3aaab1ebe12a8f0c8e4b9268c493107c5c6b078ad05d5e",
+        "retrieved_unix": 1796333280.0757883,
+        "method": "Manual scan review; ambiguous/short pages inspected individually"
+      }
+    }
+  ]
+}
