@@ -1,0 +1,50 @@
+{
+  "byte_identical": true,
+  "first_build_sha256": {
+    "chunks.jsonl": "a3100ef882ba73cf06847984a378b666131b193c20bc2dd6dfa21b205f4f329e",
+    "chunks.metadata.json": "02cd1df9e03e24da02df273723921fad30935ab270edc459264da2adb1ed45b3"
+  },
+  "second_build_sha256": {
+    "chunks.jsonl": "a3100ef882ba73cf06847984a378b666131b193c20bc2dd6dfa21b205f4f329e",
+    "chunks.metadata.json": "02cd1df9e03e24da02df273723921fad30935ab270edc459264da2adb1ed45b3"
+  },
+  "metadata": {
+    "chunking_policy": {
+      "version": "2a.chunks1",
+      "target_words": 300,
+      "minimum_words": 250,
+      "maximum_words": 350,
+      "overlap_words": 30,
+      "offset_unit": "Python Unicode character indices, half-open, in exact index_text",
+      "warning_mapping": "All literal result occurrences overlapping a chunk; page fallback if none. Conservative, may overattribute repeated fragments."
+    },
+    "manifest_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+    "source_export": "data/processed/full/locked_v2_1/retrieval_content_v2_1.jsonl",
+    "source_export_sha256": "be7c1654e23dfcf0ffb0677d4363306b22d41d901ec706ed889702785cefadeb",
+    "chunk_count": 552,
+    "page_count": 542,
+    "document_count": 3,
+    "chunks_per_document": {
+      "bpt6k112791m": 268,
+      "bpt6k4802281g": 197,
+      "bpt6k6209312q": 87
+    },
+    "chunks_sha256": "a3100ef882ba73cf06847984a378b666131b193c20bc2dd6dfa21b205f4f329e",
+    "total_words_including_overlap": 143799,
+    "chunks_with_reviewed_uncertainty": 232
+  },
+  "represented_pages": 542,
+  "word_counts": {
+    "minimum": 39,
+    "median": 265.0,
+    "maximum": 349,
+    "mean": 260.5054347826087,
+    "under_250": 203,
+    "250_through_350": 349
+  },
+  "page_counts_by_ark": {
+    "bpt6k112791m": 258,
+    "bpt6k4802281g": 197,
+    "bpt6k6209312q": 87
+  }
+}

@@ -187,8 +187,90 @@ def main() -> int:
     rebind.add_argument("--reference", type=Path, required=True)
     rebind.add_argument("--corpus", type=Path, required=True)
     rebind.add_argument("--output", type=Path, required=True)
+    build = sub.add_parser("build-chunks", help="Derive deterministic page-contained chunks")
+    build.add_argument("--manifest", type=Path, default=Path("data/corpus_manifest.yaml"))
+    build.add_argument("--output", type=Path, default=Path("data/processed/phase2a"))
+    for verb in ["search", "evaluate", "serve"]:
+        command = sub.add_parser(verb)
+        command.add_argument("--manifest", type=Path, default=Path("data/corpus_manifest.yaml"))
+        command.add_argument("--chunks", type=Path, default=Path("data/processed/phase2a"))
+        if verb == "search":
+            command.add_argument("--query", required=True)
+            command.add_argument("--limit", type=int, default=5)
+            command.add_argument("--json", action="store_true")
+        elif verb == "evaluate":
+            command.add_argument(
+                "--questions", type=Path, default=Path("data/evaluation/questions_v1.json")
+            )
+            command.add_argument(
+                "--output", type=Path, default=Path("reports/retrieval_evaluation_v1.json")
+            )
+        else:
+            command.add_argument("--host", default="127.0.0.1")
+            command.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
     try:
+        if args.command == "build-chunks":
+            from .chunking import build_chunks
+
+            print(
+                json.dumps(build_chunks(args.manifest, args.output), ensure_ascii=False, indent=2)
+            )
+            return 0
+        if args.command in {"search", "evaluate", "serve"}:
+            from .bm25 import BM25
+            from .chunking import load_chunks
+
+            rows, metadata = load_chunks(args.chunks, args.manifest)
+            engine = BM25(rows, metadata)
+            if args.command == "serve":
+                if (
+                    args.host not in {"127.0.0.1", "localhost", "::1"}
+                    or not 1 <= args.port <= 65535
+                ):
+                    raise ValueError("Serve requires a loopback host and a valid port")
+                try:
+                    import uvicorn
+
+                    from .webapp import create_app
+                except ImportError as exc:
+                    raise ValueError("Install requirements-phase2.txt before serving") from exc
+                uvicorn.run(create_app(engine), host=args.host, port=args.port)
+            elif args.command == "evaluate":
+                from .evaluation import evaluate
+
+                result = evaluate(engine, args.questions, args.manifest)
+                atomic_write(
+                    args.output, (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode()
+                )
+                print(
+                    json.dumps(
+                        {"overall": result["overall"], "by_language": result["by_language"]},
+                        indent=2,
+                    )
+                )
+            else:
+                if not args.query.strip() or len(args.query) > 500 or not 1 <= args.limit <= 50:
+                    raise ValueError("Query must have 1–500 characters; limit must be 1–50")
+                hits = engine.search(args.query, args.limit)
+                if args.json:
+                    print(json.dumps(hits, ensure_ascii=False, indent=2))
+                else:
+                    print(f"BM25 · {len(hits)} result(s) · no generated answers")
+                    for hit in hits:
+                        print(
+                            f"\n{hit['rank']}. {hit['title']} ({hit['publication_year']}) "
+                            f"· score {hit['score']:.3f}"
+                        )
+                        print(
+                            f"Physical page {hit['physical_page']} "
+                            f"· printed {hit['printed_page_label']} · {hit['chunk_id']}"
+                        )
+                        print(hit["excerpt"])
+                        print(hit["source_url"])
+                        if hit["warning_flags"]:
+                            print("OCR/source flags: " + ", ".join(hit["warning_flags"]))
+            return 0
         if args.command == "rebind-evidence":
             rebind_evidence(args.source, args.reference, args.corpus, args.output)
             print(f"Wrote new bound evidence: {args.output}; original preserved")

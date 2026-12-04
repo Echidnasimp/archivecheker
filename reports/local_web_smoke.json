@@ -1,0 +1,76 @@
+{
+  "server_command": [
+    "/home/dhaker/Documents/tun/tunisian-archives-explorer/.cache/tools/bin/uv",
+    "run",
+    "tunisian-archives",
+    "serve",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8000"
+  ],
+  "health": {
+    "status": "ok",
+    "engine": "BM25",
+    "chunk_count": 552,
+    "page_count": 542,
+    "manifest_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+    "chunks_sha256": "a3100ef882ba73cf06847984a378b666131b193c20bc2dd6dfa21b205f4f329e",
+    "tokenization_version": "2a.frlex1",
+    "parameters": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "documents": [
+      {
+        "ark": "bpt6k112791m",
+        "title": "La Tunisie / par J.-L. de Lanessan,...",
+        "year": 1887,
+        "physical_pages": 273,
+        "indexable_pages": 258
+      },
+      {
+        "ark": "bpt6k6209312q",
+        "title": "Tunisie / par Brieux,...",
+        "year": 1912,
+        "physical_pages": 126,
+        "indexable_pages": 87
+      },
+      {
+        "ark": "bpt6k4802281g",
+        "title": "Notre Tunisie / Andrée Viollis",
+        "year": 1939,
+        "physical_pages": 226,
+        "indexable_pages": 197
+      }
+    ]
+  },
+  "requests": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/?q=imp%C3%B4ts",
+      "status": 200
+    },
+    {
+      "route": "/api/search?q=imp%C3%B4ts&limit=5",
+      "status": 200
+    },
+    {
+      "route": "/api/search?q=test&limit=0",
+      "status": 422
+    },
+    {
+      "route": "/api/search?q=%20",
+      "status": 422
+    },
+    {
+      "route": "/static/style.css",
+      "status": 200
+    }
+  ],
+  "server_stopped": true,
+  "log": ".cache/phase2a/web-smoke.log"
+}

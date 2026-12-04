@@ -1,0 +1,698 @@
+{
+  "dataset_version": "2a.draft1",
+  "authorship": "AI-assisted; pending owner review",
+  "manifest_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+  "scope": "Supported French excerpts with multilingual queries; one positive page per question, other relevant pages may be unjudged.",
+  "questions": [
+    {
+      "question_id": "draft1-bpt6k112791m-01",
+      "language": "fr",
+      "query": "Quelle superficie Lanessan attribue-t-il à la Tunisie, par comparaison avec la France ?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 5,
+      "relevant_pages": [
+        "bpt6k112791m/f5"
+      ],
+      "supporting_excerpt": "Avec une superficie généralement évaluée à onze ou douze\nmillions d'hectares, c'est-à-dire ayant un peu moins du quart de\nla France, la Tunisie présente à peu près la forme d'un grand rectangle baigné par la mer au nord et à l'est, où ses bords sont\ncreusés d'un grand nombre de golfes ou de baies, contigu par\nson bord",
+      "support_char_start": 271,
+      "support_char_end": 590,
+      "source_page_text_sha256": "6286cddf4cd8f7e476f2421d3c9b038e0f171a7bcb4a5126dc118b71256fc9ab",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f5",
+      "printed_page_label": "1",
+      "rationale": "Description géographique chiffrée, attribuée à l’auteur.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-02",
+      "language": "fr",
+      "query": "Comment le déplacement du sable menace-t-il les sources et les palmiers des oasis ?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 35,
+      "relevant_pages": [
+        "bpt6k112791m/f35"
+      ],
+      "supporting_excerpt": "Le mal est surtout causé par le sable que les vents enlèvent de la\ncrête des dunes et qu'ils abandonnent au pied de l'obstacle formé\npar les palmiers.\nLe sol des oasis a été ainsi graduellement exhaussé au point\nque chacune semble reposer sur un petit monticule de sable, plus\nhaut que ta plaine voisine et dont le",
+      "support_char_start": 350,
+      "support_char_end": 664,
+      "source_page_text_sha256": "c6df8719cf90a6090f3b3acb26fda1532bf66abaa03e40066b18724c68009d9f",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f35",
+      "printed_page_label": "31",
+      "rationale": "Explication du mécanisme d’ensablement des plantations et sources.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-03",
+      "language": "fr",
+      "query": "Pourquoi l’administration devrait-elle surveiller la récolte de l’alfa ?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 63,
+      "relevant_pages": [
+        "bpt6k112791m/f63"
+      ],
+      "supporting_excerpt": "Cette plante croît spontanément et en\ngrande quantité dans les régions qui lui conviennent; mais si\nla récolte est mal faite, si l'on coupe les tiges au lieu dé les\ndétacher, ce qui est un peu plus long, elle ne tarde pas à périr.\nIl est donc indispensable que l'administration se préoccupe de\nsurveiller son",
+      "support_char_start": 468,
+      "support_char_end": 776,
+      "source_page_text_sha256": "3dbf1a26c729f235a6b1d2d18e135702129c8eb8de5cea728a4342cce6ac62eb",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f63",
+      "printed_page_label": "59",
+      "rationale": "Le passage décrit la fragilité de la plante lors d’une mauvaise récolte.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-04",
+      "language": "fr",
+      "query": "Selon Lanessan, comment les Européens ont-ils obtenu les terres de leurs domaines agricoles ?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 93,
+      "relevant_pages": [
+        "bpt6k112791m/f93"
+      ],
+      "supporting_excerpt": "Je m'empresse\nd'ajouter que pas un seul d'entre eux ne provient de concessions\ngratuites, mais que tous ont été achetés aux indigènes à beaux\ndeniers comptant. C'est en grande partie à cette circonstance\nqu'il faut attribuer, selon moi, le rapide développement de la\ncolonisation française dans la Régence. Ayant S-",
+      "support_char_start": 290,
+      "support_char_end": 605,
+      "source_page_text_sha256": "6a2839ae9a1582f10c421d3e3d662d69bb0715fc39f1eccea8eaac91b9a384ec",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f93",
+      "printed_page_label": "89",
+      "rationale": "Jugement colonial sur achats et concessions; à lire comme une assertion du texte.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-05",
+      "language": "fr",
+      "query": "Quels obstacles Lanessan associe-t-il à l’établissement de la petite propriété ?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 121,
+      "relevant_pages": [
+        "bpt6k112791m/f121"
+      ],
+      "supporting_excerpt": "Celle-ci, en\neffet, ne saurait exister dans un pays encore inculte, inhabité et\ndépourvu de voies de communication.\nCe qui caractérise essentiellement le petit propriétaire, c'est\nqu'ayant engagé dans l'agriculture la totalité ou, du moins, la\nplus grande partie de sa fortune, il faut que, dès le premier\njour, la",
+      "support_char_start": 757,
+      "support_char_end": 1071,
+      "source_page_text_sha256": "05afc9bffc949ef4a3b5bc53f8142ca1004829d264d8186f259f017e70d132b3",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f121",
+      "printed_page_label": "117",
+      "rationale": "Il relie petite propriété, mise en culture et voies de communication.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-06",
+      "language": "fr",
+      "query": "Quel changement la juridiction française aurait-elle apporté au recouvrement des créances ?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 151,
+      "relevant_pages": [
+        "bpt6k112791m/f151"
+      ],
+      "supporting_excerpt": "En supprimant cette disposition,\nl'introduction de la juridiction française en Tunisie a rendu plus\ndifficile encore qu'elle ne l'était autrefois la rentrée des créances;\nmais, en revanche, elle a eu pour effet de restreindre dans une\ntrès large mesure l'emploi des procédés usuraires dont nous\nvenons d'esquisser le",
+      "support_char_start": 630,
+      "support_char_end": 946,
+      "source_page_text_sha256": "278dcb70871937b1d1c33e119901b4c05abc650911e9c61e4029269bfb2cc556",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f151",
+      "printed_page_label": "147",
+      "rationale": "Analyse de la contrainte par corps et du recouvrement; assertion de l’auteur.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-07",
+      "language": "en",
+      "query": "Which uses of salt received exceptions or reduced prices under the monopoly?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 180,
+      "relevant_pages": [
+        "bpt6k112791m/f180"
+      ],
+      "supporting_excerpt": "Le même décret fixe le prix du sel dans toute la Régence en\nétablissant un prix spécial, moins élevé de plus de moitié pour\ncelui destiné à la salure des olives, « mais à la condition que les\npropriétaires d'olives qui voudront jouir de ce prix de faveur\nse soumettront à toutes les prescriptions, formalités et",
+      "support_char_start": 378,
+      "support_char_end": 689,
+      "source_page_text_sha256": "ae26556c230ac6cf89005cb402ce6441c53f7a5810e01f78a36f8c8ebc65a5b7",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f180",
+      "printed_page_label": "176",
+      "rationale": "French evidence describes reduced salt prices for olive salting; preceding prose discusses fish.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-08",
+      "language": "en",
+      "query": "Why did Lanessan consider Bizerte preferable to Malta for a military and commercial port?",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 211,
+      "relevant_pages": [
+        "bpt6k112791m/f211"
+      ],
+      "supporting_excerpt": "Quant\nà la sêreté, Bizerte est supérieur à Malte en ee que Malte n'a\npas de rade, tandis que Bizerïe offre aux navires qui l'abordent\nla magnifique rade naturelle que forme son golfe. Bizerte offre\nencore sur Malte un autre- avantage important. Le port de Malte\nest creusé dans une île à peu près improductive,",
+      "support_char_start": 94,
+      "support_char_end": 404,
+      "source_page_text_sha256": "0c5644471b07b1e929fd62f3e66e35977df76da26cddd361659c2a40659f4758",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f211",
+      "printed_page_label": "207",
+      "rationale": "French comparison of the natural harbour and productive hinterland.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-09",
+      "language": "ar",
+      "query": "لماذا يرى الكاتب أن ملتزم الضرائب يسعى إلى الإثراء السريع بدلاً من مراعاة دافع الضريبة؟",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 240,
+      "relevant_pages": [
+        "bpt6k112791m/f240"
+      ],
+      "supporting_excerpt": "A cela il n'a aucun intérêt, puisque sa ferme est de courte\ndurée, un an pour la plupart des impôts, et qu'il n'est pas\ncertain de pouvoir en obtenir l'adjudication une seconde fois. Il\nfaut qu'il s'enrichisse pendant le temps, court ou long, que dure\nson fermage après lui le déluge\nOn pourrait croire que les impôts",
+      "support_char_start": 530,
+      "support_char_end": 847,
+      "source_page_text_sha256": "96351d7616371cdeb19c7b2d2db1b11e29acfc83dac455f57de8a4ec545f572a",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f240",
+      "printed_page_label": "236",
+      "rationale": "الدليل الفرنسي يربط سلوك الملتزم بقصر مدة عقد الالتزام.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k112791m-10",
+      "language": "ar",
+      "query": "ما الإصلاحات المصرفية والنقدية التي يقترحها لانيسان لمواجهة الربا؟",
+      "document_ark": "bpt6k112791m",
+      "physical_page": 271,
+      "relevant_pages": [
+        "bpt6k112791m/f271"
+      ],
+      "supporting_excerpt": "opérer les réformes financières dont il a été question plus\nhaut, c'est-à-dire créer une banque locale d'émission dans le\nbut de déterminer l'abaissement du taux de l'argent trans-former la monnaie tunisienne, à valeur si variable, en une valeur\nlégale fixe, de manière à supprimer les spéculations ruineuses",
+      "support_char_start": 193,
+      "support_char_end": 501,
+      "source_page_text_sha256": "e09e97fdc615eced8c1701ba4039d7633a1875cab8b6987166ec93eae336f90c",
+      "title": "La Tunisie / par J.-L. de Lanessan,...",
+      "authors": [
+        "Lanessan, Jean-Louis de (1843-1919). Auteur du texte"
+      ],
+      "publication_year": 1887,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k112791m/f271",
+      "printed_page_label": "265",
+      "rationale": "النص الفرنسي يذكر بنك الإصدار وإصلاح العملة ومحاربة الربا.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-01",
+      "language": "fr",
+      "query": "Quel voyage René demande-t-il à son oncle après avoir obtenu son diplôme ?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 11,
+      "relevant_pages": [
+        "bpt6k6209312q/f11"
+      ],
+      "supporting_excerpt": "— Alors, dit René gentiment, j'espère, mon oncle,\nque tu n'as pas oublié ta promesse et que nous allons\nen Tunisie.\nL'oncle se mit à rire :\n— J'ai si peu oublié ma promesse que depuis\nquinze jours je prépare notre voyage. C'est maintenant à ton tour de le préparer.\n— Comment cela ?",
+      "support_char_start": 404,
+      "support_char_end": 686,
+      "source_page_text_sha256": "b093ef7fd0b90b983b25aaf9c12c0fc71c1da6304f620da5c6f46aa0a09ed8da",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f11",
+      "printed_page_label": "7",
+      "rationale": "Le dialogue expose le projet de voyage en Tunisie.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-02",
+      "language": "fr",
+      "query": "Pourquoi Brieux décrit-il une propriété très morcelée en Kabylie ?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 23,
+      "relevant_pages": [
+        "bpt6k6209312q/f23"
+      ],
+      "supporting_excerpt": "La propriété est donc ici\nextrêmement morcelée puisque les hommes y sont\ntrès nombreux en même temps que la superficie de la\nterre cultivable y est très restreinte. Tu en jugeras\npar ce fait que parfois le terrain et les arbres sup-portés par ce terrain n'ont pas le même propriétaire.\nL'oncle s'arrêta devant une",
+      "support_char_start": 354,
+      "support_char_end": 667,
+      "source_page_text_sha256": "014d62f8a5a05a2d38de9fd41317765fd448584ece00fbe4a9cbd22f86ee6671",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f23",
+      "printed_page_label": "19",
+      "rationale": "Il relie densité de population et faible superficie cultivable.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-03",
+      "language": "fr",
+      "query": "D’où les Arabes seraient-ils venus et pourquoi, dans le récit de Brieux ?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 34,
+      "relevant_pages": [
+        "bpt6k6209312q/f34"
+      ],
+      "supporting_excerpt": "Arabes. D'où venaient-ils ? De l'Est, de l'Egypte,\nde plus loin, de leur pays originaire. Ils étaient, chez\neux, trop nombreux et c'est poussés par la faim et\npar la misère qu'ils accoururent ici, innombrables. Ils\nétaient guerriers, leur religion exaltait toutes les vertus\nguerrières ; ils devinrent donc les maîtres",
+      "support_char_start": 157,
+      "support_char_end": 475,
+      "source_page_text_sha256": "f606245f32907240ec0413a715956c11f76a47bd111d576379cf9a9a85d5f081",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f34",
+      "printed_page_label": "30",
+      "rationale": "Récit historique de l’auteur, sans validation indépendante de ses généralisations.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-04",
+      "language": "fr",
+      "query": "Qu’aurait ordonné la Kahena aux villes et plantations selon ce récit ?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 48,
+      "relevant_pages": [
+        "bpt6k6209312q/f48"
+      ],
+      "supporting_excerpt": "Elle envoya donc ses partisans partout, afin de\nrenverser les villes, démolir les châteaux, couper les\narbres, et enlever les biens des habitants. Abd-er-Khaman-Ibn-Ziad-Ibn-Anam rapporte que tout le\npays, depuis Tripoli jusqu'à Tanger, n'était qu'un seul\nbocage et une succession continuelle de villages, et\nque tout",
+      "support_char_start": 0,
+      "support_char_end": 317,
+      "source_page_text_sha256": "e304de49f5e2ed773def1cbd392e73477984316aa75a2fd0f3140178f2f76a09",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f48",
+      "printed_page_label": "44",
+      "rationale": "Ordres de destruction racontés par l’auteur; pertinence textuelle, pas certification historique.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-05",
+      "language": "fr",
+      "query": "Quelle idée sur les premiers canons à Crécy Brieux conteste-t-il ?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 59,
+      "relevant_pages": [
+        "bpt6k6209312q/f59"
+      ],
+      "supporting_excerpt": "Tu crois sans doute, sur la foi de tes livres d'histoire,\nque c'est à la bataille de Crécy en 1346 que furent\ntirés les premiers coups de canon. C'est une erreur.\nDans un manuscrit arabe traduit par Condé et cité\npar le Dr Gustave Le Bon, on voit qu'un émir, Yakoub,\nassiégeant en 1205, un chef de révoltés dans la",
+      "support_char_start": 89,
+      "support_char_end": 403,
+      "source_page_text_sha256": "7b725294ab0102b77be96690bbed46e9b6156276a81cfd791c7f38e7834938a3",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f59",
+      "printed_page_label": "55",
+      "rationale": "Le passage rejette une affirmation historiographique sur Crécy en 1346.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-06",
+      "language": "fr",
+      "query": "Comment la lettre évoque-t-elle Virgile et l’histoire de Didon ?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 71,
+      "relevant_pages": [
+        "bpt6k6209312q/f71"
+      ],
+      "supporting_excerpt": "P.S. - Puisque je te parle de Virgile, il faut que je te\nfasse une confidence. Je viens de le découvrir ! Mais\nil est délicieux ! Délicieux ! Te rappelles-tu Didon ?\nNon, tu ne te la rappelles pas. Son histoire pourrait\ns'intituler : Du danger d'écouter des récits de\nvoyage.\" C'est en effet parce que la",
+      "support_char_start": 190,
+      "support_char_end": 494,
+      "source_page_text_sha256": "40796e450aed0bf091afc182a4ebaa37e0fff736e40685aca1a6b12a2b4ef14a",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f71",
+      "printed_page_label": "67",
+      "rationale": "Le post-scriptum présente la découverte de Virgile par le narrateur.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-07",
+      "language": "en",
+      "query": "How does Brieux describe Roman water supply to towns and farms?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 82,
+      "relevant_pages": [
+        "bpt6k6209312q/f82"
+      ],
+      "supporting_excerpt": "Chaque cité, même d'importance secondaire,\nchaque villa ou ferme isolée, était alimentée en eau de\nsource qui, captée à des distances parfois considérables,\nétait amenée par des aqueducs dans des bassins de\nréserve.\nLe plus célèbre de ces aqueducs est celui de\nCarthage, dont les restes monumentaux sont encore\nutilisés",
+      "support_char_start": 301,
+      "support_char_end": 620,
+      "source_page_text_sha256": "cf02a66b35e2792e49ad95165b47aa30f15b9aa397222489c0f5c9ee455234d7",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f82",
+      "printed_page_label": "78",
+      "rationale": "French passage describes captured spring water, aqueducts and reservoirs.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-08",
+      "language": "en",
+      "query": "When did French troops approach Kairouan in the episode recounted by Brieux?",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 94,
+      "relevant_pages": [
+        "bpt6k6209312q/f94"
+      ],
+      "supporting_excerpt": "Le 26 octobre 1881, lorsque les généraux Forgemol,\nEtienne et Saussier arrivèrent devant Kairouan, ils\nfurent quelque peu surpris et même inquiets de voir\nles portes de la ville fermées, et personne sur les\nremparts, personne aux environs. On eût pu croire\nqu'on se trouvait en face d'une ville morte. Que\ncachait ce",
+      "support_char_start": 556,
+      "support_char_end": 872,
+      "source_page_text_sha256": "e57c11b93ac49f663be8a17d698f386594f300af9b14b27aca650effaae04eac",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f94",
+      "printed_page_label": "90",
+      "rationale": "French evidence gives a date and names the generals.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-09",
+      "language": "ar",
+      "query": "كيف تستخدم الكأس المثقوبة لتوزيع مياه الري في توزر؟",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 107,
+      "relevant_pages": [
+        "bpt6k6209312q/f107"
+      ],
+      "supporting_excerpt": "Voici en quoi consiste le cadous : chacun, quand son\ntour d'arroser arrive, prend une tasse (cadous) dont le\nfond est percé d'un trou assez étroit pour se laisser\nboucher par un bout de cette espèce de corde qui\nsert à tendre les ares à carder. Il remplit cette tasse\navec de l'eau et la suspend quelque part jusqu'à",
+      "support_char_start": 254,
+      "support_char_end": 570,
+      "source_page_text_sha256": "70ecaa97db1580131fa0668229b8e279c1f26335030704dec21fc261d81c7e0a",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f107",
+      "printed_page_label": "103",
+      "rationale": "الدليل الفرنسي يصف الكأس المثقوبة وقياس دور الري بواسطة نفاد الماء.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k6209312q-10",
+      "language": "ar",
+      "query": "أي فئة من الفرنسيين يحثها الكاتب على الزراعة والاستيطان في خاتمة الكتاب؟",
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 117,
+      "relevant_pages": [
+        "bpt6k6209312q/f117"
+      ],
+      "supporting_excerpt": "Mais ce sont les cultivateurs surtout qu'il faudrait\ngagner et à qui il importe de faire savoir qu'il y a, aux\nportes de la France, une autre France où ils pourront\nemployer avec succès leurs rares qualités. Il faut\nfaire un appel à tous ceux d'entr'eux que l'instruction\na dégourdis et rendus ambitieux, à ceux dont",
+      "support_char_start": 148,
+      "support_char_end": 464,
+      "source_page_text_sha256": "a3994d79a5d725a4043470acabfdc1b8c2187a61ff67e810bdf5638756d34c8f",
+      "title": "Tunisie / par Brieux,...",
+      "authors": [
+        "Brieux, Eugène (1858-1932). Auteur du texte"
+      ],
+      "publication_year": 1912,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209312q/f117",
+      "printed_page_label": "113",
+      "rationale": "الخاتمة تتوجه إلى المزارعين؛ يحفظ السؤال سياق الدعوة الاستعمارية ولا يتبناها.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-01",
+      "language": "fr",
+      "query": "À quelle période Viollis situe-t-elle son enquête, par rapport aux événements de fin 1938 ?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 17,
+      "relevant_pages": [
+        "bpt6k4802281g/f17"
+      ],
+      "supporting_excerpt": "L'enquête que voici date de la fin de l'été 1938.\nOn connaît les événements qui se déroulèrent\ndans les derniers mois de l'année : l'intempestive\nmanifestation de la Chambre italienne, singulier\naccueil à cet ambassadeur de France, réclamé\ndepuis si longtemps par l'opinion de la péninsule;\nles insolentes",
+      "support_char_start": 13,
+      "support_char_end": 318,
+      "source_page_text_sha256": "9702a376a47e1e2a872398c5558c6f6e7f9c63f92ce06e9cee484a232c3fdd80",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f17",
+      "printed_page_label": "7",
+      "rationale": "L’introduction date explicitement l’enquête.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-02",
+      "language": "fr",
+      "query": "Quelles concessions de transport le bey aurait-il accordées aux Italiens et aux Français ?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 40,
+      "relevant_pages": [
+        "bpt6k4802281g/f40"
+      ],
+      "supporting_excerpt": "Il accordait\ndes faveurs tantôt à l'Italien et tantôt au Français :\nau premier, la concession des chemins de fer de\nTunis à la Goulette, au second, celle des travaux\nà venir pour les voies ferrées de Sousse et de Bizerte\net pour le port de Tunis.\nMais les Italiens se livraient déjà à une violente\npropagande",
+      "support_char_start": 206,
+      "support_char_end": 514,
+      "source_page_text_sha256": "bb29ff8d821d3f6bbf581573013740511e8e9e133b819b9cecaa9e3e9daea930",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f40",
+      "printed_page_label": "30",
+      "rationale": "Le récit compare les concessions ferroviaires et portuaires.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-03",
+      "language": "fr",
+      "query": "Quel contrôle Kastally réclame-t-il sur les caïds et les cheikhs ?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 62,
+      "relevant_pages": [
+        "bpt6k4802281g/f62"
+      ],
+      "supporting_excerpt": "nous demandons instamment qu'aujourd'hui encore on exerce le contrôle le plus sévère\nsur la conduite de nos caïds et de nos cheiks, car\nil y en a toujours qui abusent de l'ignorance des\npaysans pour les rançonner. C'est d'ailleurs là un\ndes points du programme destourien...\nPuis, avec lenteur :\n— Encore faudrait-il",
+      "support_char_start": 415,
+      "support_char_end": 731,
+      "source_page_text_sha256": "8944db31c9ee385f34ae136545220d79395ee08c09b9d854c9ad853902a9f4f9",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f62",
+      "printed_page_label": "52",
+      "rationale": "Le dialogue dénonce les abus envers les paysans et demande un contrôle.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-04",
+      "language": "fr",
+      "query": "Quelles régions Viollis cite-t-elle comme soumises à l’état de siège ?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 83,
+      "relevant_pages": [
+        "bpt6k4802281g/f83"
+      ],
+      "supporting_excerpt": "ceux de Tunis, Sousse et Grombalia. Encore ces\nrégions, soumises à la police comme à la justice\nmilitaires dont on connaît la sévérité, n'eurent-elles\npas à subir d'excessives rigueurs.\nOh! certes, il y eut des arrestations hâtives, par-fois injustifiées, trop souvent brutales, des perquisitions inutiles et",
+      "support_char_start": 343,
+      "support_char_end": 651,
+      "source_page_text_sha256": "d0fe5d9d7f75bde9155a82c8788cde0303f3ab39872d3448a60f42a651174528",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f83",
+      "printed_page_label": "73",
+      "rationale": "L’énumération donne Tunis, Sousse et Grombalia.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-05",
+      "language": "fr",
+      "query": "Comment le vice-consul d’Italie conteste-t-il les chiffres de population italienne ?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 105,
+      "relevant_pages": [
+        "bpt6k4802281g/f105"
+      ],
+      "supporting_excerpt": "— Les statistiques ne sont pas exactes, me disait\nassez sèchement le vice-consul d'Italie. C'est à\n120.000 âmes au moins qu'il faut évaluer la population italienne en Tunisie...\nPar suite de quelle politique de conciliation... ou\nde faiblesse, les conventions de 1896, qui devaient\nprendre fin en 1905, furent-elle",
+      "support_char_start": 295,
+      "support_char_end": 609,
+      "source_page_text_sha256": "93dbef7d348a00f345ab1d6337b7c47404f1f71278682195e9f73ec78679c786",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f105",
+      "printed_page_label": "95",
+      "rationale": "Le texte oppose le chiffre français à l’estimation italienne.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-06",
+      "language": "fr",
+      "query": "Quel rôle Viollis attribue-t-elle à Radio-Bari dans la propagande italienne ?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 127,
+      "relevant_pages": [
+        "bpt6k4802281g/f127"
+      ],
+      "supporting_excerpt": "Car Radio-Bari, dont j'ai maintes fois cité le\nnom et l'action, créé par le gouvernement italien\ndans un but de propagande impérialiste, depuis\ntantôt cinq ans, fonctionne et sévit avec une intensité croissante.\nSe trouve-t-on dans un café maure lorsque les\nclients, accroupis sur les divans, savourent le thé\nnoir à la",
+      "support_char_start": 184,
+      "support_char_end": 503,
+      "source_page_text_sha256": "f76969333fb6433049059beb45869c4b4321e38be38daa98cffba4fbc26bed43",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f127",
+      "printed_page_label": "117",
+      "rationale": "Elle décrit la création et l’action impérialiste du poste radiophonique.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-07",
+      "language": "en",
+      "query": "How does Viollis question the motives of early colonists who claimed to bring prosperity?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 149,
+      "relevant_pages": [
+        "bpt6k4802281g/f149"
+      ],
+      "supporting_excerpt": "Réfléchissons pourtant. Ces premiers colons vin-rent-ils s'installer en Tunisie pour y accomplir une\nœuvre colonisatrice ou parce qu'ils pensaient y\nfaire plus rapidement des bénéfices plus appréciables? Est-ce par philanthropie ou par intérêt?\nSe sont-ils jamais demandé si le traité du Bardo\nétait respecté, si les",
+      "support_char_start": 358,
+      "support_char_end": 674,
+      "source_page_text_sha256": "f5ea0f4a8d5e94646e03490a11e478e46e56eeaa8be61988626959771c33f1db",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f149",
+      "printed_page_label": "139",
+      "rationale": "French passage contrasts philanthropy with personal profit.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-08",
+      "language": "en",
+      "query": "How did subcontractors take advantage of workers through fixed-price labour contracts?",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 170,
+      "relevant_pages": [
+        "bpt6k4802281g/f170"
+      ],
+      "supporting_excerpt": "Les tâcherons sont des sortes d'intermédiaires qui,\nà l'encontre de toutes les lois syndicales, font un\nforfait, d'une part avec le patron, de l'autre avec\nle travailleur.\n— Ainsi, me disait Ducros, l'an dernier, pendant\nla récolte des amandes, un de ces négriers avait\nembauché une centaine d'ouvriers. Ils",
+      "support_char_start": 48,
+      "support_char_end": 355,
+      "source_page_text_sha256": "1214c42c448e099dfd4b422964dc099f0c6c63c91e2500ff6a83092decc34619",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f170",
+      "printed_page_label": "160",
+      "rationale": "French evidence defines the intermediary arrangement between employer and worker.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-09",
+      "language": "ar",
+      "query": "لماذا تتساءل فيوليس عن تجهيز المستشفى للجراحة قبل صدام المتلوي؟",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 192,
+      "relevant_pages": [
+        "bpt6k4802281g/f192"
+      ],
+      "supporting_excerpt": "Comment se fait-il, pourtant, qu'à la veille du\nsanglant conflit on ait, dans cet hôpital, préparé,\navec une louable prévision, tout le matériel nécessaire aux opérations? C'est ainsi que l'on procédait,\ndans les ambulances du front, dans les jours précédant les attaques. La Direction était donc prévenue\nqu'il y",
+      "support_char_start": 391,
+      "support_char_end": 704,
+      "source_page_text_sha256": "12f5c7bc33fa83a17e9b6d7f82d7e480ffbf108350bc5717087c107152caa350",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f192",
+      "printed_page_label": "182",
+      "rationale": "الدليل الفرنسي يطرح مسألة الاستعداد الطبي المسبق وسابق العلم بالإصابات.",
+      "review_status": "pending_owner_review"
+    },
+    {
+      "question_id": "draft1-bpt6k4802281g-10",
+      "language": "ar",
+      "query": "ما الأسماء السياسية التي تذكرها فيوليس في ختام دعوتها إلى التسامح؟",
+      "document_ark": "bpt6k4802281g",
+      "physical_page": 214,
+      "relevant_pages": [
+        "bpt6k4802281g/f214"
+      ],
+      "supporting_excerpt": "Tahar Sfar, Bahri Guiga, pour ne citer que ceux-là,\net même Habib Bourguiba, malgré ses impatiences\net ses imprudences. Tous ont souffert de leur échec,\ndu désaveu de leurs partisans, ils ont souffert sur-tout d'avoir fait couler le sang des leurs. Ces souffrances ne leur vaudront-elles pas l'indulgence de\nleurs",
+      "support_char_start": 100,
+      "support_char_end": 413,
+      "source_page_text_sha256": "7f5f875b7e3112b24d0ca365952b872e862e44766250510c412f33e3991d1642",
+      "title": "Notre Tunisie / Andrée Viollis",
+      "authors": [
+        "Viollis, Andrée (1870-1950). Auteur du texte"
+      ],
+      "publication_year": 1939,
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k4802281g/f214",
+      "printed_page_label": "204",
+      "rationale": "النص الفرنسي يسمي شخصيات منها الطاهر صفر والبحري قيقة والحبيب بورقيبة.",
+      "review_status": "pending_owner_review"
+    }
+  ]
+}

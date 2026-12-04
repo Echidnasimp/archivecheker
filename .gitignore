@@ -22,3 +22,6 @@ data/processed/pilot_v2/
 
 # Final corrected pilot OCR is also local-only.
 data/processed/pilot_v2_final/
+
+# Phase 2A full derived chunks stay local, like the locked full text.
+data/processed/phase2a/

@@ -1,0 +1,8 @@
+{
+  "protected_files": 3961,
+  "baseline_sha256": "05ad0d8b82b0ac4bd6a63403db7b08362fd93302da2ec6a70c6ed8cb7d4b6359",
+  "changed_protected_files": [],
+  "manifest_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+  "root_uv_lock_sha256": "d42d502c1e996b8c0ced08cb1c05141a683da89cc460ecc795577a7cb45ee333",
+  "phase2_dependencies_sha256": "84129a56e682e8030d070464e293bef23f120d6a63ca0bee5f0ad5d7419ed49e"
+}

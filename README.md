@@ -1,9 +1,56 @@
-# Tunisian Archives Explorer — phase 1
+# Tunisian Archives Explorer
 
-A Python 3.12 project for bounded Gallica discovery, OCR auditing, and ALTO ingestion for
-Tunisian history, 1881–1939. No paid APIs, LLM, database, RAG, frontend, or deployment.
+A Python 3.12 project for a source-bound Tunisian history corpus and a local BM25 search
+application. No paid API, LLM answer generation, dense embeddings, database or deployment.
 
-## Current result: v2.1 corpus locked
+## Phase 2A: open the local search application
+
+The BM25 search app is ready: **552 chunks covering all 542 indexable prose pages**.
+It preserves page citations and reviewed OCR/normalization uncertainty. This version
+retrieves French source passages; it does not generate historical answers or translate
+English/Arabic queries. The server is stopped by default.
+
+From the repository root, with the existing local corpus files present:
+
+```bash
+# If uv is not already on PATH in this workspace:
+export PATH="$PWD/.cache/tools/bin:$PATH"
+export UV_CACHE_DIR=.cache/uv
+uv sync --locked
+uv pip install --python .venv/bin/python --require-hashes -r requirements-phase2.txt
+uv run tunisian-archives build-chunks
+uv run tunisian-archives search --query "impôts agriculture" --limit 5
+uv run tunisian-archives search --query "Radio-Bari" --limit 5 --json
+uv run tunisian-archives evaluate \
+  --questions data/evaluation/questions_v1.json \
+  --output reports/retrieval_evaluation_reproduced.json
+uv run tunisian-archives serve --host 127.0.0.1 --port 8000
+```
+
+Open **http://127.0.0.1:8000**. Press Ctrl+C to stop the server. JSON search is at
+`/api/search?q=imp%C3%B4ts&limit=5`; `/health` reports index and manifest information.
+The current chunk artifacts already exist locally, so you can run `serve` immediately
+in the prepared environment.
+
+The root `uv.lock` remains frozen for Phase 1 verification. The separate hash-pinned
+Phase 2 requirements add FastAPI, Jinja2 and Uvicorn while constraining shared packages
+to the original versions. Reinstall them after an exact `uv sync`; ordinary `uv run`
+preserves them. Full derived chunks are ignored under `data/processed/phase2a/`.
+
+The [baseline report](reports/retrieval_baseline.md) records counts, hashes, local smoke
+tests and preliminary metrics. The 30-question [draft evaluation set](data/evaluation/questions_v1.json)
+is **AI-assisted and pending owner review**, not a human-validated benchmark. Preliminary
+Recall@5: French 88.9%, English 16.7%, Arabic 0%. All evidence is in French.
+
+```bash
+uv run pytest
+uv run ruff check .
+uv run mypy
+git diff --check
+uv run python scripts/phase2a_smoke.py  # starts/tests/stops the localhost server
+```
+
+## Phase 1: v2.1 corpus locked
 
 **625 archival pages; 542 indexable prose pages across three documents.** The independent
 `1br.index4` lexical layer fixes the known compound-hyphen errors without changing the

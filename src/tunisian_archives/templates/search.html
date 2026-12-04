@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tunisian Archives Explorer{% if query %} · {{ query }}{% endif %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='/style.css') }}">
+</head>
+<body>
+  <header class="masthead"><span class="eyebrow">A local reading room · 1887–1939</span>
+    <h1>Tunisian Archives Explorer</h1>
+    <p>Search three French published perspectives on Tunisia during the colonial period.</p>
+    <p class="notice">Document retrieval, not generated historical answers. These sources contain colonial bias.
+      French queries work best; this lexical baseline does not translate English or Arabic queries.</p>
+  </header>
+  <main>
+    <section aria-label="Search the archives" class="search-panel">
+      <form method="get" action="/">
+        <label for="query">What would you like to find?</label>
+        <div class="search-controls"><input id="query" name="q" type="search" value="{{ query }}"
+          maxlength="500" placeholder="Try: impôts, agriculture, Kairouan, travail…" autofocus>
+          <label class="visually-hidden" for="limit">Results</label>
+          <select id="limit" name="limit">{% for n in [5, 10, 20, 50] %}<option value="{{ n }}"{% if limit == n %} selected{% endif %}>{{ n }} results</option>{% endfor %}</select>
+          <button type="submit">Search</button></div>
+      </form>
+      <p class="summary">{{ metadata.get('page_count', 0) }} prose pages · {{ chunk_count }} page-contained chunks · 3 documents</p>
+    </section>
+    <div class="reading-room">
+      <section aria-label="Search results" aria-live="polite">
+      {% if query %}
+        <h2>{{ results|length }} result{% if results|length != 1 %}s{% endif %} for “{{ query }}”</h2>
+        {% if not results %}<p class="empty">No lexical matches. Try French terms, a shorter query, or a name as printed in the source. OCR errors can hide relevant passages.</p>{% endif %}
+        {% for result in results %}
+          <article class="result">
+            <div class="result-meta"><span>Rank {{ result.rank }} · BM25 {{ '%.3f'|format(result.score) }}</span>
+              {% if result.normalization_warnings %}<span class="badge">Reviewed OCR/normalization uncertainty</span>{% elif result.warning_flags %}<span class="badge subtle">Source OCR review flag</span>{% endif %}
+            </div>
+            <h3>{{ result.title }}</h3>
+            <p class="byline">{{ result.authors|join('; ') }} · {{ result.publication_year }}</p>
+            <p class="citation">Physical page {{ result.physical_page }} · Printed page {{ result.printed_page_label if result.printed_page_label else 'not labelled' }} · Characters {{ result.char_start }}–{{ result.char_end }}</p>
+            <blockquote dir="auto" lang="fr">{{ result.excerpt }}</blockquote>
+            <a href="{{ result.source_url }}" target="_blank" rel="noopener noreferrer">Open this page in Gallica ↗</a>
+            {% if result.normalization_warnings %}<details><summary>OCR and normalization information</summary>
+              <p>Retained fragments were reviewed; some remain unresolved. The original source is unchanged. Warning mapping is conservative and may apply to repeated fragments elsewhere on the page.</p>
+              <ul>{% for warning in result.normalization_warnings %}<li><code>{{ warning.result }}</code> · {{ warning.category }} · {{ warning.mapping_scope }}</li>{% endfor %}</ul>
+            </details>{% endif %}
+            <details><summary>Exact chunk and provenance</summary><p class="identifier">{{ result.chunk_id }}</p>
+              <p>{{ result.archival_cleaning_version }} archive · {{ result.index_normalization_version }} index · {{ result.chunking_version }} chunks</p>
+              <pre dir="auto" lang="fr">{{ result.text }}</pre></details>
+          </article>
+        {% endfor %}
+      {% else %}
+        <h2>Start with a word, a place, a question.</h2>
+        <p>Ranked passages keep their original French text, precise page citations and links to the scanned source. This collection is bounded, not a balanced representation of Tunisian history.</p>
+        <p>Examples: <a href="/?q=imp%C3%B4ts">impôts</a> · <a href="/?q=Radio-Bari">Radio-Bari</a> · <a href="/?q=irrigation+Tozeur">irrigation Tozeur</a></p>
+      {% endif %}
+      </section>
+      <aside aria-label="The corpus"><h2>On the shelves</h2>
+        {% for doc in metadata.get('corpus_summary', []) %}<article class="book"><h3>{{ doc.title }}</h3><p>{{ doc.year }} · {{ doc.indexable_pages }} prose / {{ doc.physical_pages }} physical pages</p></article>{% endfor %}
+        <p class="fine-print">625 physical pages preserved in the archive. Full text stays local. Attribute BnF/Gallica and cite the ARK and physical page; check reuse terms before redistribution.</p>
+      </aside>
+    </div>
+  </main>
+  <footer>BM25 baseline · No translation, embeddings or generated answers · <a href="/health">Index health</a></footer>
+</body>
+</html>
