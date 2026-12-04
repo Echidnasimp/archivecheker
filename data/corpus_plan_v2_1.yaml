@@ -1,0 +1,111 @@
+policy_version: index-v2.1
+normalization:
+  index_normalization_version: 1br.index4
+  dependency: wordfreq
+  dependency_version: 3.1.1
+  language: fr
+  wordlist: large
+  lexicon_sha256: 6f16cd80b9b66c5698ed002becea83ae30d0584c3205f1cf01714ad562c00c8b
+  minimum_zipf: 2.0
+  confidence_margin: 0.6
+  scoring_policy: Compare wordfreq.zipf_frequency(joined, fr, wordlist=large) with
+    the hyphenated form. wordfreq tokenizes compounds and estimates multi-token frequency;
+    this is lexical plausibility, not a compound dictionary. A winner must score >=
+    minimum_zipf and exceed the other by >= margin. Existing inversion/grammatical
+    preservation takes precedence. Scores are casefolded; apostrophes/within-token
+    hyphens are retained. Ties and weak evidence preserve one hyphen and are flagged
+    unresolved.
+  candidate_scope: Alphabetic tokens, including apostrophes/internal hyphens; all
+    alphabetic line-boundary breaks independently checked for coverage. Multi-break
+    words are scored together. Nonalphabetic layout/digit breaks remain unchanged.
+  unicode_policy: NFC; NBSP and narrow NBSP become ordinary spaces
+  source_offsets: Character offsets in NFC/space-normalized raw_text, never cleaned_text
+  unknown_policy: Preserve one hyphen; require manual review; no spelling correction
+dependency_lock_sha256: d42d502c1e996b8c0ced08cb1c05141a683da89cc460ecc795577a7cb45ee333
+bundle: data/processed/full/locked_v2_1
+note: Index-only derivation; every archival record and historical review is immutable.
+documents:
+- name: lanessan
+  ark: bpt6k112791m
+  corpus_id: tae-lanessan-1887
+  corpus: data/processed/full/lanessan/corpus.jsonl
+  annotations: reports/lanessan_full_classification_v2.json
+  historical_review: reports/lanessan_full_review_v2.json
+  approvals: reports/lanessan_full_header_approvals_v2.json
+  scan_decisions: reports/lanessan_full_scan_decisions_v2.json
+  scan_provenance: reports/lanessan_full_scan_provenance_v2.json
+  historical_gate: reports/lanessan_full_gate_v2.json
+  run: data/processed/full/lanessan/run.json
+  first_complete_run: data/processed/full/lanessan/first_complete_run.json
+  index_review: reports/lanessan_full_index_review_v2_1.json
+  input_sha256:
+    data/processed/full/lanessan/corpus.jsonl: 2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223
+    reports/lanessan_full_classification_v2.json: 41565af8ebea77eaa5eabcb25bf47c3ae4ca103aa1feb5867ec443c77bdfdb34
+    reports/lanessan_full_review_v2.json: aab5f2201d6e06fd9e7724e3d3dd219bf8436e5bfec8812e08f3a27531ca8303
+    reports/lanessan_full_header_approvals_v2.json: 066b293e241b17bf9e3568498d74cdd83f407901f3846234a968fe76c1dbb258
+    reports/lanessan_full_scan_decisions_v2.json: 867dc96830bbe2a7720ed33b88e2367b6ad856ae43f898b8b9550535965a95ce
+    reports/lanessan_full_scan_provenance_v2.json: 3cd93c4ea56473ef16eb1584ca7357e1205673826b45bda36b4bf9d91f3bc9b7
+    reports/lanessan_full_gate_v2.json: 09171fede11c327a5a60294cdbbdaf7f8537dd2ced5f8cb5c52f1af6c81254fe
+    data/processed/full/lanessan/run.json: 5356665808a2496d706770c43cf559679522ea62c9c4936145126a006324271d
+    data/processed/full/lanessan/first_complete_run.json: 759e586597a6955d3df1063d803738c21cf83eb32ddea08d8bdd5f26ec99473c
+    reports/lanessan_full_index_review_v2_1.json: 5fdd3ad2c2b7a6dc5b34f1efc86753ff67e48c7b2e5255b5a63cb1fe9f3a1e4f
+  perspective_source_type: French published agricultural, economic and political commentary
+    on early protectorate Tunisia.
+  limitations: Colonial framing; French published perspective; historical statistics
+    and proper names require scan verification; not balanced Tunisian coverage.
+- name: brieux
+  ark: bpt6k6209312q
+  corpus_id: tae-brieux-1912
+  corpus: data/processed/full/brieux/corpus.jsonl
+  annotations: reports/brieux_full_classification_v2.json
+  historical_review: reports/brieux_full_review_v2.json
+  approvals: reports/brieux_full_header_approvals_v2.json
+  scan_decisions: reports/brieux_full_scan_decisions_v2.json
+  scan_provenance: reports/brieux_full_scan_provenance_v2.json
+  historical_gate: reports/brieux_full_gate_v2.json
+  run: data/processed/full/brieux/run.json
+  first_complete_run: data/processed/full/brieux/first_complete_run.json
+  index_review: reports/brieux_full_index_review_v2_1.json
+  input_sha256:
+    data/processed/full/brieux/corpus.jsonl: 0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1
+    reports/brieux_full_classification_v2.json: e86dbd31e5b8dfb8d6624f8d4141a37212f183e5e3d2c9918efe4c8a2ec7fdf2
+    reports/brieux_full_review_v2.json: 6e859447dd41f8456356a68a6eea74bd846f28b0a1381b9f8ea45d12fb17d819
+    reports/brieux_full_header_approvals_v2.json: 94e5a7ad8b541fb970749bb8f6f4a3313555fadc3e36bb454dda9974be190cb3
+    reports/brieux_full_scan_decisions_v2.json: 6a70e9ddbb7284c9206f39a3a07e11d15677aaae47a8e87779d9a71d03c9a82c
+    reports/brieux_full_scan_provenance_v2.json: b0020522efad2afb197c6a461abb4323697595199bb09f568778fe1584c1f594
+    reports/brieux_full_gate_v2.json: a09c647930017b35aa20f4301bc6e2d093da694c6cfea8d9064f0f4dcdfd6e41
+    data/processed/full/brieux/run.json: e9808594bfdff03cb43ebe05d59269e14def0eeb66486e9b952e200f926a7b38
+    data/processed/full/brieux/first_complete_run.json: 9d3965fb9319ba55fab6b388727bd943d133a11069709718a84ced942537df4f
+    reports/brieux_full_index_review_v2_1.json: 6079406dd3f5e01dc3070418581d00cbd415d038cfce7d0d65559dbc134448c4
+  perspective_source_type: French educational travel narrative in dialogue, mixing
+    ancient history and contemporary colonial perspectives.
+  limitations: Illustrated work with maps, plates and blank leaves; mixed chronology
+    and excursions beyond Tunisia; colonial stereotypes retained as source evidence.
+- name: viollis
+  ark: bpt6k4802281g
+  corpus_id: tae-viollis-1939
+  corpus: data/processed/full/viollis/corpus.jsonl
+  annotations: reports/viollis_full_classification_v2.json
+  historical_review: reports/viollis_full_review_v2.json
+  approvals: reports/viollis_full_header_approvals_v2.json
+  scan_decisions: reports/viollis_full_scan_decisions_v2.json
+  scan_provenance: reports/viollis_full_scan_provenance_v2.json
+  historical_gate: reports/viollis_full_gate_v2.json
+  run: data/processed/full/viollis/run.json
+  first_complete_run: data/processed/full/viollis/first_complete_run.json
+  index_review: reports/viollis_full_index_review_v2_1.json
+  input_sha256:
+    data/processed/full/viollis/corpus.jsonl: 5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb
+    reports/viollis_full_classification_v2.json: 8c98a9d80458d42440c7a6a4cb54781f6803d0db1a208dfc40e71f16b378a98d
+    reports/viollis_full_review_v2.json: d8583460eac8af44a15913c82f07912b6795eb3ab8db290ba97313247ae6cace
+    reports/viollis_full_header_approvals_v2.json: 5ef58ad4753e7498283337d8b328ec2709e142857b8c90bfe103ecd2ad388017
+    reports/viollis_full_scan_decisions_v2.json: 8e67c00da8ac46b15df57597e418c0e4afa666b3f4d86ded8b272cad71807f9f
+    reports/viollis_full_scan_provenance_v2.json: 82c8a3d028b097accd95878cdf0049f4a1884e0785b4207e1616086531f6f4b7
+    reports/viollis_full_gate_v2.json: e6f281556cb28a063e8002dfa373181cb4cc8cb69ee0d72982db6c882a633e44
+    data/processed/full/viollis/run.json: 89d3e63eea167b2d557406dc14d3a4e15b3f48496435d008a82db59f7d44f7b0
+    data/processed/full/viollis/first_complete_run.json: 1ce633d96ccb60823c0d2dccf3ca88045e6fdf6aedc8d5514f672f4e8b7585f2
+    reports/viollis_full_index_review_v2_1.json: 698c5bbaad996e4c28a594b3e080a34b28c92c13480dfbcd523fd6ffccc3283d
+  perspective_source_type: French political reportage on Tunisian social conditions
+    and colonial politics near the 1939 endpoint.
+  limitations: French journalistic mediation of Tunisian voices; selected published
+    perspective rather than balanced coverage; OCR quotes and numbers require verification.

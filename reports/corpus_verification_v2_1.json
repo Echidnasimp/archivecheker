@@ -1,0 +1,118 @@
+{
+  "commands": [
+    [
+      ".cache/tools/bin/uv",
+      "run",
+      "tunisian-archives",
+      "verify-corpus-v2-1",
+      "--plan",
+      "data/corpus_plan_v2_1.yaml",
+      "--manifest",
+      "data/corpus_manifest.yaml"
+    ],
+    [
+      ".cache/tools/bin/uv",
+      "run",
+      "tunisian-archives",
+      "verify-corpus-v2-1",
+      "--plan",
+      "data/corpus_plan_v2_1.yaml",
+      "--manifest",
+      "data/corpus_manifest.yaml"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "results": [
+    {
+      "verified": true,
+      "physical_pages": 625,
+      "indexable_prose_pages": 542,
+      "archival_corpus_sha256": "ec801fa8481041f69d4e737be8ec70503616a4c49877a0e901600531157a3604",
+      "retrieval_view_sha256": "be7c1654e23dfcf0ffb0677d4363306b22d41d901ec706ed889702785cefadeb",
+      "manifest_file_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a"
+    },
+    {
+      "verified": true,
+      "physical_pages": 625,
+      "indexable_prose_pages": 542,
+      "archival_corpus_sha256": "ec801fa8481041f69d4e737be8ec70503616a4c49877a0e901600531157a3604",
+      "retrieval_view_sha256": "be7c1654e23dfcf0ffb0677d4363306b22d41d901ec706ed889702785cefadeb",
+      "manifest_file_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a"
+    }
+  ],
+  "byte_identical_results": true,
+  "all_watched_files_unchanged": true,
+  "unchanged_file_fingerprints": {
+    "data/corpus_manifest.yaml": {
+      "sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+      "mtime_ns": 1796393058598453651,
+      "inode": 1575491
+    },
+    "data/processed/full/locked_v2_1/archival_content_v2_1.jsonl": {
+      "sha256": "ec801fa8481041f69d4e737be8ec70503616a4c49877a0e901600531157a3604",
+      "mtime_ns": 1796393058438073758,
+      "inode": 1575488
+    },
+    "data/processed/full/locked_v2_1/retrieval_content_v2_1.jsonl": {
+      "sha256": "be7c1654e23dfcf0ffb0677d4363306b22d41d901ec706ed889702785cefadeb",
+      "mtime_ns": 1796393058442116328,
+      "inode": 1575489
+    },
+    "data/processed/full/locked_v2_1/manifest.yaml": {
+      "sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+      "mtime_ns": 1796393058598453651,
+      "inode": 1575491
+    },
+    "data/processed/full/locked_v2_1/brieux/retrieval.jsonl": {
+      "sha256": "7863b63e076d8ed938fa5adcffb3ad451ef864f4810679654e5bc18e5414b955",
+      "mtime_ns": 1796393058421676025,
+      "inode": 1575480
+    },
+    "data/processed/full/locked_v2_1/brieux/exclusions.jsonl": {
+      "sha256": "d1aa92f9f5ea62a3e867311707656920bad88750a22063f741b87ab452b346d7",
+      "mtime_ns": 1796393058424247881,
+      "inode": 1575481
+    },
+    "data/processed/full/locked_v2_1/brieux/normalization_decisions.jsonl": {
+      "sha256": "fe87571eadb179d4cb92d1d0000d4136f3f39d5caefc6ed806349d37e5d74dd1",
+      "mtime_ns": 1796393058426728468,
+      "inode": 1575482
+    },
+    "data/processed/full/locked_v2_1/lanessan/retrieval.jsonl": {
+      "sha256": "f296d129cb8aa4f97c681ec6d74ac89efbedb00a06aa8ee42fd0712afdef399b",
+      "mtime_ns": 1796393058409907358,
+      "inode": 1575476
+    },
+    "data/processed/full/locked_v2_1/lanessan/exclusions.jsonl": {
+      "sha256": "dd1101a16f649bfe851c71a67fab07a0fdecee609a3359d5dceb8a2e4144a866",
+      "mtime_ns": 1796393058415880764,
+      "inode": 1575477
+    },
+    "data/processed/full/locked_v2_1/lanessan/normalization_decisions.jsonl": {
+      "sha256": "9fb04c188b67a13b2067f3549ee0bbb59e8e5480cc7c25ffd129e3dd9157a373",
+      "mtime_ns": 1796393058418445899,
+      "inode": 1575478
+    },
+    "data/processed/full/locked_v2_1/viollis/retrieval.jsonl": {
+      "sha256": "bb1319d72ec378428b8cc5e263caba0c1a239cf6dcf761d59f360789354b3019",
+      "mtime_ns": 1796393058429109361,
+      "inode": 1575484
+    },
+    "data/processed/full/locked_v2_1/viollis/exclusions.jsonl": {
+      "sha256": "929c0cf9eaffa6572d7552480aa9790ad6bee985b1ad98b5f6a55670c38e4c12",
+      "mtime_ns": 1796393058432482424,
+      "inode": 1575485
+    },
+    "data/processed/full/locked_v2_1/viollis/normalization_decisions.jsonl": {
+      "sha256": "75532b2d29579527dab5771f87a1dd72d5a605985dd0b5601adbe3f13591bed3",
+      "mtime_ns": 1796393058434948314,
+      "inode": 1575486
+    }
+  },
+  "protected_baseline_file_count": 3921,
+  "protected_baseline_sha256": "e92e8eb691a0bb5119cb2ee1501dacfdf057d8fcc7ffd03dfcbce9c30b02831b",
+  "protected_file_mismatches": []
+}

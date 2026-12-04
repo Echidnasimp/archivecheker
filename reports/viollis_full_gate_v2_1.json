@@ -1,0 +1,86 @@
+{
+  "policy_version": "index-v2.1",
+  "ark": "bpt6k4802281g",
+  "corpus_sha256": "5a4c2e673ba033f6024993b0c380a58a9118b931ffb374d71ba82c529adfd4eb",
+  "decisions_sha256": "75532b2d29579527dab5771f87a1dd72d5a605985dd0b5601adbe3f13591bed3",
+  "normalization_policy": {
+    "index_normalization_version": "1br.index4",
+    "dependency": "wordfreq",
+    "dependency_version": "3.1.1",
+    "language": "fr",
+    "wordlist": "large",
+    "lexicon_sha256": "6f16cd80b9b66c5698ed002becea83ae30d0584c3205f1cf01714ad562c00c8b",
+    "minimum_zipf": 2.0,
+    "confidence_margin": 0.6,
+    "scoring_policy": "Compare wordfreq.zipf_frequency(joined, fr, wordlist=large) with the hyphenated form. wordfreq tokenizes compounds and estimates multi-token frequency; this is lexical plausibility, not a compound dictionary. A winner must score >= minimum_zipf and exceed the other by >= margin. Existing inversion/grammatical preservation takes precedence. Scores are casefolded; apostrophes/within-token hyphens are retained. Ties and weak evidence preserve one hyphen and are flagged unresolved.",
+    "candidate_scope": "Alphabetic tokens, including apostrophes/internal hyphens; all alphabetic line-boundary breaks independently checked for coverage. Multi-break words are scored together. Nonalphabetic layout/digit breaks remain unchanged.",
+    "unicode_policy": "NFC; NBSP and narrow NBSP become ordinary spaces",
+    "source_offsets": "Character offsets in NFC/space-normalized raw_text, never cleaned_text",
+    "unknown_policy": "Preserve one hyphen; require manual review; no spelling correction"
+  },
+  "decision_counts": {
+    "join": 789,
+    "preserve_lexical": 73,
+    "preserve_grammar": 10,
+    "unresolved": 128
+  },
+  "total_decisions": 1000,
+  "boundary_count": 1000,
+  "reviewed_decisions": 226,
+  "deterministic_sample_ids": [
+    "545d7b2adeaa47c798969065eefe976890ea17f9bd1e4ad515a49566bc4d5198",
+    "d1bffc58b579e1dd6bb763351f1882d6df3afc4301673e239416a58b267e2e39",
+    "eccc6b0e10c80ee0104ac4a4195642bd3011c5e2d0c5822b6c8a783792b8a4cd",
+    "eb3b26b4814619867b5e93976055f32c99fbec859179fe892b52e46649e9982e",
+    "de0c5dc3bf76a6829d10bfe77f4012f31c73b3bbb01f514b7fe4e3e7eef2be25",
+    "855bf56312acf8da008700bb693487591c21e1ad249c71f39b72199e1357f8b9",
+    "0ec4dc6a45b6e2a3d773d428792507f41399dc46e07166746f2d307b4f9f49f8",
+    "4d6005402abba288478e9cd26197eb45aac3cb66a0400183c7ad79d061f79dda",
+    "1ffb12d4e7c62ae40ceeca9d38be582a8b71e42a479cccda88ddcd67ddb6bb2c",
+    "565891abab9b25364972197ad211680c629439ac8fad2f14f65b45c39d2f77d2",
+    "292982be500a0a336d0e1747e884ed76384a093bf159a1e0ec42f9da449b6de5",
+    "1ce00b90becca6affe05ff9057f0174aa81821492c7340dc92a9521e9ce82da1",
+    "2a5a600b89c63a0b3332cc639d7ea727bf7c7d33fd3cec1bda4094b65cfced73",
+    "c4c85b62e0987f8318bf100bed031aeb8d145159cb90644cb5e95c1d42ca172d",
+    "e99c0cd2a0de6b0ce8b7eddbd3dfe991461756905833f246878f5e2e3cc8071c",
+    "3541d22854bcdee6b096f609ab8c0d182d68cc129eaf9c3dd13bb31b19d4342f",
+    "a2daccbea4f0aad5e675dc5e1b58325e809540f647e1e76448d707e643e07f3d",
+    "6296724b98d286bf52032bc524df9b2a1f9e5067b28fd845cfcd5c60c7f6b08d",
+    "615da8e43f4904c7e923e73c909d72380999380081d548e4891122518fd76b20",
+    "f1ae5c3d8e269976b604c7ca3c71e75eb864a9687ecb4a43bf0a43013e7391e8"
+  ],
+  "unresolved_decisions": 128,
+  "unreviewed_unresolved": [],
+  "known_error_corrections": [
+    {
+      "physical_page": 169,
+      "raw": "salaire- -\nrecord",
+      "historical_result": "salairerecord",
+      "expected_result": "salaire-record",
+      "results": [
+        "salaire-record"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 168,
+      "raw": "dix- -\nsept",
+      "historical_result": "dixsept",
+      "expected_result": "dix-sept",
+      "results": [
+        "dix-sept"
+      ],
+      "corrected": true
+    }
+  ],
+  "historical_v2_gate_passed": false,
+  "gates": {
+    "historical_nonhyphen_gates_still_pass": true,
+    "content_bound_index_review": true,
+    "all_required_decisions_manually_reviewed": true,
+    "no_observed_false_concatenation": true,
+    "known_historical_errors_corrected": true
+  },
+  "passed": true,
+  "limitations": "Sampled joins, exhaustive retained/unresolved review; not zero-error OCR."
+}

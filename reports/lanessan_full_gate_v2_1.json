@@ -1,0 +1,176 @@
+{
+  "policy_version": "index-v2.1",
+  "ark": "bpt6k112791m",
+  "corpus_sha256": "2cc4b8d1531684d989e01c21e6c33fa22142ad06f40df5324b0de0a118d2c223",
+  "decisions_sha256": "9fb04c188b67a13b2067f3549ee0bbb59e8e5480cc7c25ffd129e3dd9157a373",
+  "normalization_policy": {
+    "index_normalization_version": "1br.index4",
+    "dependency": "wordfreq",
+    "dependency_version": "3.1.1",
+    "language": "fr",
+    "wordlist": "large",
+    "lexicon_sha256": "6f16cd80b9b66c5698ed002becea83ae30d0584c3205f1cf01714ad562c00c8b",
+    "minimum_zipf": 2.0,
+    "confidence_margin": 0.6,
+    "scoring_policy": "Compare wordfreq.zipf_frequency(joined, fr, wordlist=large) with the hyphenated form. wordfreq tokenizes compounds and estimates multi-token frequency; this is lexical plausibility, not a compound dictionary. A winner must score >= minimum_zipf and exceed the other by >= margin. Existing inversion/grammatical preservation takes precedence. Scores are casefolded; apostrophes/within-token hyphens are retained. Ties and weak evidence preserve one hyphen and are flagged unresolved.",
+    "candidate_scope": "Alphabetic tokens, including apostrophes/internal hyphens; all alphabetic line-boundary breaks independently checked for coverage. Multi-break words are scored together. Nonalphabetic layout/digit breaks remain unchanged.",
+    "unicode_policy": "NFC; NBSP and narrow NBSP become ordinary spaces",
+    "source_offsets": "Character offsets in NFC/space-normalized raw_text, never cleaned_text",
+    "unknown_policy": "Preserve one hyphen; require manual review; no spelling correction"
+  },
+  "decision_counts": {
+    "join": 830,
+    "unresolved": 158,
+    "preserve_lexical": 65,
+    "preserve_grammar": 10
+  },
+  "total_decisions": 1063,
+  "boundary_count": 1063,
+  "reviewed_decisions": 253,
+  "deterministic_sample_ids": [
+    "082f84581b10e86956a11ff9b1f12f0035232397789a6973f6010f5130271f51",
+    "cfb44dc5e20577394749c11210c8cbb0396630cd1c3636e0f58851dc686aaf43",
+    "ce885f27906ed2efac36bfebc053ab76727b26d9439df420c193cb871c48bdf9",
+    "514fc13bd026bcdd6475f0011c54d78d86419e311f64bdf01d55e2c1cf9b86ee",
+    "0487e7acea8253cc66803fe5cb5208618ab4c7feec96ba5b061cfdbe5ebaa7b5",
+    "61adc0ff376da95de32cb356a60012485a0ace9fb1af895a62d807892cecbc9c",
+    "a59b02ab1bd671b6943aad42daeb2baa06f859b3383907b98a9a3a9b92ba57a6",
+    "bef5070645d25d3caaf9b39465aaf2ddc1de9cf74bb29c4e369469cd3c42ba4d",
+    "0158eae9ec8e867c22118420b94453097ddecbc91167f7da7cea87ba5173550e",
+    "f25f411ef84738498966e6591e62a52f9caef72ccbe282c9934d30e3a50e6e4a",
+    "5a26fda60edd5a74fbcec385c10de381af824151329a363adff9a85fa823d974",
+    "ed3928988dacec48989c0a5006354262481f746d0ed19ae81243cb652b2a0a9a",
+    "c3f43b9a8465c68bc2a196bb7ad27783f8711ae6ee05922f1ccbb27214034c07",
+    "3fc414fc9cbe4cab133a2ca3f1017da3488fa64bdc977c4975de381a38937bdd",
+    "3a367f9f22b332c3d8aa5127083e1400bf18ec3495e3dc6850d182b5780b6da2",
+    "6150818a4981b46dea2ba94a3015e6a172ce13e94d170457d22ccc9e9237f649",
+    "2a3df136e5b444c73098744244c0bec1af81385f54362101cabffcc245f74481",
+    "5fa3b2f7b8d4e2985ef6585e15867da550e19b6828cf552f6b4ea677f794afa8",
+    "f4297a5d207c29dcdfff5da39e0af8f01a47e65ca7220d62ad1903506704926a",
+    "a1fa08e3fc3ee86b83455287a2eb0be6cc00087334483c23797755001d8ed6de"
+  ],
+  "unresolved_decisions": 158,
+  "unreviewed_unresolved": [],
+  "known_error_corrections": [
+    {
+      "physical_page": 128,
+      "raw": "cinquante-\ncinq",
+      "historical_result": "cinquantecinq",
+      "expected_result": "cinquante-cinq",
+      "results": [
+        "cinquante-cinq"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 49,
+      "raw": "soixante-\ndix",
+      "historical_result": "soixantedix",
+      "expected_result": "soixante-dix",
+      "results": [
+        "soixante-dix"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 74,
+      "raw": "quatre- -\nvingts",
+      "historical_result": "quatrevingts",
+      "expected_result": "quatre-vingts",
+      "results": [
+        "quatre-vingts"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 109,
+      "raw": "trente- -\nsix",
+      "historical_result": "trentesix",
+      "expected_result": "trente-six",
+      "results": [
+        "trente-six"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 118,
+      "raw": "trente- -\ncinq",
+      "historical_result": "trentecinq",
+      "expected_result": "trente-cinq",
+      "results": [
+        "trente-cinq"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 145,
+      "raw": "cinquante- -\ndeux",
+      "historical_result": "cinquantedeux",
+      "expected_result": "cinquante-deux",
+      "results": [
+        "cinquante-deux"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 164,
+      "raw": "vingt- -\nneuf",
+      "historical_result": "vingtneuf",
+      "expected_result": "vingt-neuf",
+      "results": [
+        "vingt-neuf"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 169,
+      "raw": "quarante- -\ncinq",
+      "historical_result": "quarantecinq",
+      "expected_result": "quarante-cinq",
+      "results": [
+        "quarante-cinq"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 183,
+      "raw": "cinquante- -\nsix",
+      "historical_result": "cinquantesix",
+      "expected_result": "cinquante-six",
+      "results": [
+        "cinquante-six"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 236,
+      "raw": "vingt- -\ncinq",
+      "historical_result": "vingtcinq",
+      "expected_result": "vingt-cinq",
+      "results": [
+        "vingt-cinq"
+      ],
+      "corrected": true
+    },
+    {
+      "physical_page": 263,
+      "raw": "soixante- -\nquinze",
+      "historical_result": "soixantequinze",
+      "expected_result": "soixante-quinze",
+      "results": [
+        "soixante-quinze"
+      ],
+      "corrected": true
+    }
+  ],
+  "historical_v2_gate_passed": false,
+  "gates": {
+    "historical_nonhyphen_gates_still_pass": true,
+    "content_bound_index_review": true,
+    "all_required_decisions_manually_reviewed": true,
+    "no_observed_false_concatenation": true,
+    "known_historical_errors_corrected": true
+  },
+  "passed": true,
+  "limitations": "Sampled joins, exhaustive retained/unresolved review; not zero-error OCR."
+}

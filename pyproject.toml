@@ -7,7 +7,12 @@ name = "tunisian-archives-explorer"
 version = "0.1.0"
 description = "Bounded Gallica discovery and OCR feasibility auditing"
 requires-python = ">=3.12,<3.13"
-dependencies = ["httpx>=0.28,<1", "defusedxml>=0.7,<1", "PyYAML>=6,<7"]
+dependencies = [
+    "httpx>=0.28,<1",
+    "defusedxml>=0.7,<1",
+    "PyYAML>=6,<7",
+    "wordfreq==3.1.1",
+]
 
 [project.scripts]
 tunisian-archives = "tunisian_archives.cli:main"

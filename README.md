@@ -3,7 +3,29 @@
 A Python 3.12 project for bounded Gallica discovery, OCR auditing, and ALTO ingestion for
 Tunisian history, 1881–1939. No paid APIs, LLM, database, RAG, frontend, or deployment.
 
-**Current result:** see [the inspected feasibility report](reports/corpus_feasibility.md)
+## Current result: v2.1 corpus locked
+
+**625 archival pages; 542 indexable prose pages across three documents.** The independent
+`1br.index4` lexical layer fixes the known compound-hyphen errors without changing the
+archival cleaner (`1br.3`), any OCR evidence, or historical failed v2 gates. All v2.1 gates
+pass and the official manifest verifies twice offline. The corpus is ready for subsequent
+retrieval evaluation; **311 reviewed unresolved decisions remain flagged**.
+
+See [the v2.1 final report](reports/corpus_ingestion_final_v2_1.md),
+[the policy](reports/index_policy_v2_1.md), and
+[the locked manifest](data/corpus_manifest.yaml). Historical phase results below remain
+as records of their respective policies and review scopes.
+
+```bash
+uv run tunisian-archives verify-corpus-v2-1 \
+  --plan data/corpus_plan_v2_1.yaml --manifest data/corpus_manifest.yaml
+```
+
+Verification always uses the existing local archive/cache offline. Full exports are under
+ignored `data/processed/full/locked_v2_1/`; a Git clone alone does not include that data.
+No ingestion, redownload, embeddings, retrieval engine, API or UI is part of this step.
+
+**Historical discovery result:** see [the inspected feasibility report](reports/corpus_feasibility.md)
 for verified sources, sampled OCR, decisions, and remaining API limitations.
 Initial curl access probes were blocked, but the Python API client retrieved real
 search records and page-level ALTO; access differs by route/client.

@@ -1,0 +1,1518 @@
+{
+  "ark": "bpt6k6209312q",
+  "policy_version": "index-v2.1",
+  "corpus_sha256": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+  "archival_cleaning_version": "1br.3",
+  "index_normalization_version": "1br.index4",
+  "normalization_policy": {
+    "index_normalization_version": "1br.index4",
+    "dependency": "wordfreq",
+    "dependency_version": "3.1.1",
+    "language": "fr",
+    "wordlist": "large",
+    "lexicon_sha256": "6f16cd80b9b66c5698ed002becea83ae30d0584c3205f1cf01714ad562c00c8b",
+    "minimum_zipf": 2.0,
+    "confidence_margin": 0.6,
+    "scoring_policy": "Compare wordfreq.zipf_frequency(joined, fr, wordlist=large) with the hyphenated form. wordfreq tokenizes compounds and estimates multi-token frequency; this is lexical plausibility, not a compound dictionary. A winner must score >= minimum_zipf and exceed the other by >= margin. Existing inversion/grammatical preservation takes precedence. Scores are casefolded; apostrophes/within-token hyphens are retained. Ties and weak evidence preserve one hyphen and are flagged unresolved.",
+    "candidate_scope": "Alphabetic tokens, including apostrophes/internal hyphens; all alphabetic line-boundary breaks independently checked for coverage. Multi-break words are scored together. Nonalphabetic layout/digit breaks remain unchanged.",
+    "unicode_policy": "NFC; NBSP and narrow NBSP become ordinary spaces",
+    "source_offsets": "Character offsets in NFC/space-normalized raw_text, never cleaned_text",
+    "unknown_policy": "Preserve one hyphen; require manual review; no spelling correction"
+  },
+  "decisions_sha256": "fe87571eadb179d4cb92d1d0000d4136f3f39d5caefc6ed806349d37e5d74dd1",
+  "reused_input_sha256": {
+    "data/processed/full/brieux/corpus.jsonl": "0fcae0e8665668e5857d4d0d64ef0c20172b6b7e7cb8fc10537790f83160f8d1",
+    "reports/brieux_full_classification_v2.json": "e86dbd31e5b8dfb8d6624f8d4141a37212f183e5e3d2c9918efe4c8a2ec7fdf2",
+    "reports/brieux_full_review_v2.json": "6e859447dd41f8456356a68a6eea74bd846f28b0a1381b9f8ea45d12fb17d819",
+    "reports/brieux_full_header_approvals_v2.json": "94e5a7ad8b541fb970749bb8f6f4a3313555fadc3e36bb454dda9974be190cb3",
+    "reports/brieux_full_scan_decisions_v2.json": "6a70e9ddbb7284c9206f39a3a07e11d15677aaae47a8e87779d9a71d03c9a82c",
+    "reports/brieux_full_scan_provenance_v2.json": "b0020522efad2afb197c6a461abb4323697595199bb09f568778fe1584c1f594",
+    "reports/brieux_full_gate_v2.json": "a09c647930017b35aa20f4301bc6e2d093da694c6cfea8d9064f0f4dcdfd6e41",
+    "data/processed/full/brieux/run.json": "e9808594bfdff03cb43ebe05d59269e14def0eeb66486e9b952e200f926a7b38",
+    "data/processed/full/brieux/first_complete_run.json": "9d3965fb9319ba55fab6b388727bd943d133a11069709718a84ced942537df4f"
+  },
+  "decision_checks": [
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 11,
+      "source_text": "main- -\ntenant",
+      "boundary_count": 1,
+      "fragments": [
+        "main",
+        "tenant"
+      ],
+      "source_start": 646,
+      "source_end": 660,
+      "context": "ié ma promesse que depuis\nquinze jours je prépare notre voyage. C'est main- -\ntenant à ton tour de le préparer.\n— Comment cela ?",
+      "result": "maintenant",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 5.53,
+        "hyphenated_zipf": 4.21
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "5ba7964a9bd047dfc5c0f8e36bcfb46fd611e37a7feed0ae6aa4705f7b2db417",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f11 in the recorded context: maintenant. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 20,
+      "source_text": "con- -\nstatèrent",
+      "boundary_count": 1,
+      "fragments": [
+        "con",
+        "statèrent"
+      ],
+      "source_start": 333,
+      "source_end": 349,
+      "context": "par les indigènes et ils\néprouvèrent une certaine surprise lorsqu'ils con- -\nstatèrent qu'en Kabylie, le langage était tout différent.\nLeur surprise se fit ",
+      "result": "con-statèrent",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 1.87,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "6c9ea937967dd359643b0247ed72c1443842ce8dda25e5f97bfcf98afa7d4ecd",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f20 in the recorded context: con-statèrent. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 23,
+      "source_text": "Re- -\nmarque",
+      "boundary_count": 1,
+      "fragments": [
+        "Re",
+        "marque"
+      ],
+      "source_start": 170,
+      "source_end": 182,
+      "context": "pu découvrir ou même\ncréer à l'aide d'un petit mur de pierres sèches. Re- -\nmarque encore bien ceci et ne l'oublie pas : la densité\nde la population de ",
+      "result": "Re-marque",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 4.54,
+        "hyphenated_zipf": 4.38
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "2d16f572c82c7005724a697f5d48a7d75586485a04f11914da636d82ae8251f5",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f23 in the recorded context: Re-marque. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 23,
+      "source_text": "sup- -\nportés",
+      "boundary_count": 1,
+      "fragments": [
+        "sup",
+        "portés"
+      ],
+      "source_start": 593,
+      "source_end": 606,
+      "context": "einte. Tu en jugeras\npar ce fait que parfois le terrain et les arbres sup- -\nportés par ce terrain n'ont pas le même propriétaire.\nL'oncle s'arrêta devan",
+      "result": "sup-portés",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 2.94,
+        "hyphenated_zipf": 3.51
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "d806daadfd05eebd9e12a4c277928d7503c3ee6679f9754925f0476b5e1575da",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f23 in the recorded context: sup-portés. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 24,
+      "source_text": "celui- -\nlà",
+      "boundary_count": 1,
+      "fragments": [
+        "celui",
+        "là"
+      ],
+      "source_start": 719,
+      "source_end": 730,
+      "context": "ale en ce moment, je\nvais te donner tout de suite une explication sur celui- -\nlà. Si les Kabyles ont souvent et facilement, l'habitude\nde la parole en",
+      "result": "celui-là",
+      "category": "preserve_grammar",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 5.45
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "b3962b1449bffacad9bd4e22c3657e8e28139b679064707bd25d0428b8f8b355",
+      "reviewed": true,
+      "verdict": "correct_compound",
+      "false_concatenation": false,
+      "notes": "Reviewed f24 in the recorded context: celui-là. Required grammatical or known lexical compound hyphen is preserved.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 27,
+      "source_text": "quoti- -\ndienne",
+      "boundary_count": 1,
+      "fragments": [
+        "quoti",
+        "dienne"
+      ],
+      "source_start": 77,
+      "source_end": 92,
+      "context": "bères\nTUNISIE-C —23 —\ndes besoins qui doivent être réglés pour la vie quoti- -\ndienne ; ils ont été ainsi conduits à se gouverner eux- -\nmêmes et à exercer",
+      "result": "quotidienne",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 4.21,
+        "hyphenated_zipf": 1.52
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "31e68cdf2d1264515e0376804f88c8fc8a62a761e631e7da59db2600fcb1537d",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f27 in the recorded context: quotidienne. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 27,
+      "source_text": "eux- -\nmêmes",
+      "boundary_count": 1,
+      "fragments": [
+        "eux",
+        "mêmes"
+      ],
+      "source_start": 137,
+      "source_end": 149,
+      "context": "ur la vie quoti- -\ndienne ; ils ont été ainsi conduits à se gouverner eux- -\nmêmes et à exercer les uns sur les autres un contrôle\nde tous les instants.",
+      "result": "eux-mêmes",
+      "category": "preserve_grammar",
+      "scores": {
+        "joined_zipf": 1.37,
+        "hyphenated_zipf": 5.02
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "35ddd93974dd54c0ada2630f863e90eaf5b67da77a7778561e1aff7bd2208809",
+      "reviewed": true,
+      "verdict": "correct_compound",
+      "false_concatenation": false,
+      "notes": "Reviewed f27 in the recorded context: eux-mêmes. Required grammatical or known lexical compound hyphen is preserved.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 31,
+      "source_text": "brusque- -\nment",
+      "boundary_count": 1,
+      "fragments": [
+        "brusque",
+        "ment"
+      ],
+      "source_start": 182,
+      "source_end": 197,
+      "context": "ier.\n— Compris, dit René.\nIl n'eut pas le temps d'ajouter un mot, car brusque- -\nment, une sursautante fusillade éclata près de lui.\nLes Arabes faisaient p",
+      "result": "brusque-ment",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 3.61,
+        "hyphenated_zipf": 3.34
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "07f7ecfe31238d87989af3b3370c21548127a09145bdb2c0e10bb122d2f65698",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f31 in the recorded context: brusque-ment. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 33,
+      "source_text": "Moyen- -\nÂge",
+      "boundary_count": 1,
+      "fragments": [
+        "Moyen",
+        "Âge"
+      ],
+      "source_start": 496,
+      "source_end": 508,
+      "context": ", lui répondit son oncle.\nNous venons de visiter un Grand Seigneur du Moyen- -\nÂge qui a l'air de consentir avec quelques regrets\ndissimulés à vivre dan",
+      "result": "Moyen-Âge",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 1.35,
+        "hyphenated_zipf": 4.92
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "d0bb934f3b3b8eeed064b5dc4065eb943d157e1ab15da686cbfe4660890bb08a",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f33 in the recorded context: Moyen-Âge. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 33,
+      "source_text": "re- -\nparlerons",
+      "boundary_count": 1,
+      "fragments": [
+        "re",
+        "parlerons"
+      ],
+      "source_start": 1266,
+      "source_end": 1281,
+      "context": "dans l'Afrique du Nord,\ndes Berbères partout, puis Carthage dont nous re- -\nparlerons, puis l'invasion romaine dont nous reparlerons\naussi mais que nous po",
+      "result": "re-parlerons",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 2.54,
+        "hyphenated_zipf": 3.25
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "31154063f54c172586fb6ac1ea8212beded13b926260b1a2e5d6aa41db91d0aa",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f33 in the recorded context: re-parlerons. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 40,
+      "source_text": "recom- -\nmanda",
+      "boundary_count": 1,
+      "fragments": [
+        "recom",
+        "manda"
+      ],
+      "source_start": 964,
+      "source_end": 978,
+      "context": ", une telle confiance dans\nla générosité de l'émir Abou-Zékéria qu'il recom- -\nmanda ses filles au soin de ce prince. Saber, son\nesclave européen, les con",
+      "result": "recommanda",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 2.41,
+        "hyphenated_zipf": 1.46
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "25d778c8e7dcc1cb9b6222f4277037f58509a5d2fddef92d26f62b55a31b338a",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f40 in the recorded context: recommanda. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 41,
+      "source_text": "qu'Abou- -\nZékéria",
+      "boundary_count": 1,
+      "fragments": [
+        "qu'Abou",
+        "Zékéria"
+      ],
+      "source_start": 164,
+      "source_end": 182,
+      "context": " dernière volonté de leur\npère, et elles jouirent d'une forte pension qu'Abou- -\nZékéria leur avait accordée.\nL'on raconte qu'un de leurs cousins ayant exprim",
+      "result": "qu'Abou-Zékéria",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "5d77031aa67fcb1251cdaf9a2536d59e175e67310654101db3210ad2aefd0f53",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f41 in the recorded context: qu'Abou-Zékéria. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 41,
+      "source_text": "Sidi- -\nOkba",
+      "boundary_count": 1,
+      "fragments": [
+        "Sidi",
+        "Okba"
+      ],
+      "source_start": 757,
+      "source_end": 769,
+      "context": "ès un moment l'oncle reprit :\n- J'aurai tout à l'heure à te parler de Sidi- -\nOkba, un grand chef arabe, mais avant de t'en entre- -\ntenir sérieusement,",
+      "result": "Sidi-Okba",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 1.79
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "819db960489f5d661d2ac730e37b0bc3f311d236fbddbdb8888a7bdfff78eb75",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f41 in the recorded context: Sidi-Okba. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 41,
+      "source_text": "entre- -\ntenir",
+      "boundary_count": 1,
+      "fragments": [
+        "entre",
+        "tenir"
+      ],
+      "source_start": 811,
+      "source_end": 825,
+      "context": " à te parler de Sidi- -\nOkba, un grand chef arabe, mais avant de t'en entre- -\ntenir sérieusement, je vais te raconter un trait de son\ncaractère. Lorsqu'i",
+      "result": "entre-tenir",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 4.13,
+        "hyphenated_zipf": 4.86
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "3c78bed99d2685429c923b4baf76f513a999150a03bee212b8617365dcaf1af9",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f41 in the recorded context: entre-tenir. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 41,
+      "source_text": "pré- -\ncédemment",
+      "boundary_count": 1,
+      "fragments": [
+        "pré",
+        "cédemment"
+      ],
+      "source_start": 977,
+      "source_end": 993,
+      "context": " les gens de Oueddan\nvenaient de rompre le traité qu'ils avaient fait pré- -\ncédemment et qu'ils refusaient de remplir les con- -\nditions qui leur avaient é",
+      "result": "précédemment",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 4.28,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "6fc651ec582ef1f20f7d9f5aa9529a2a967b6cadc625f2927f94fb3359192996",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f41 in the recorded context: précédemment. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 42,
+      "source_text": "quel- -\nqu'un",
+      "boundary_count": 1,
+      "fragments": [
+        "quel",
+        "qu'un"
+      ],
+      "source_start": 1446,
+      "source_end": 1459,
+      "context": "son caractère altier.\nCertain jour on parlait devant lui de canons et quel- -\nqu'un dit : Je n'en ai jamais vu de comparables à",
+      "result": "quel-qu'un",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 5.45,
+        "hyphenated_zipf": 5.42
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "e0e3683fb37f4cc7fa28639dab52ca3547f8998824ec107ea57aa561a8659059",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f42 in the recorded context: quel-qu'un. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 44,
+      "source_text": "Doumia-bent- -\nNifak",
+      "boundary_count": 1,
+      "fragments": [
+        "Doumia-bent",
+        "Nifak"
+      ],
+      "source_start": 1011,
+      "source_end": 1031,
+      "context": "trois interprétations du même vocable.\nLe vrai nom de la Kahena était Doumia-bent- -\nNifak.\nDoumia, donc, qui était assure-t-on d'origine\njuive.\n—Juive ?\n— Oui,",
+      "result": "Doumia-bent-Nifak",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "0ca5b5cad00a72da3034c65f2ddb39e8495384136ae60cc8137b6dc3304abab4",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f44 in the recorded context: Doumia-bent-Nifak. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 48,
+      "source_text": "Abd-er- -\nKhaman-Ibn-Ziad-Ibn-Anam",
+      "boundary_count": 1,
+      "fragments": [
+        "Abd-er",
+        "Khaman-Ibn-Ziad-Ibn-Anam"
+      ],
+      "source_start": 162,
+      "source_end": 196,
+      "context": " les châteaux, couper les\narbres, et enlever les biens des habitants. Abd-er- -\nKhaman-Ibn-Ziad-Ibn-Anam rapporte que tout le\npays, depuis Tripoli jusqu'à Tanger, n'était qu'",
+      "result": "Abd-er-Khaman-Ibn-Ziad-Ibn-Anam",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "efd032fc37c975876da58864d81f98de9bd50616a072c0b4ccbc77908c47bf20",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f48 in the recorded context: Abd-er-Khaman-Ibn-Ziad-Ibn-Anam. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 49,
+      "source_text": "dis- -\nsimulées",
+      "boundary_count": 1,
+      "fragments": [
+        "dis",
+        "simulées"
+      ],
+      "source_start": 959,
+      "source_end": 974,
+      "context": "tif et patient.\" Et il\najoute avec une admiration et une surprise non dis- -\nsimulées indiquant bien que ces qualités qu'il va\nénumérer sont des qualités r",
+      "result": "dis-simulées",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 2.75,
+        "hyphenated_zipf": 2.25
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "2242bd87650cacb8eab4c83bcac64ad769487cde354063fb9b5c799d0ca98541",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f49 in the recorded context: dis-simulées. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 51,
+      "source_text": "dis- -\npersèrent",
+      "boundary_count": 1,
+      "fragments": [
+        "dis",
+        "persèrent"
+      ],
+      "source_start": 180,
+      "source_end": 196,
+      "context": "qu'il y avait dans la\nville fut emporté ou détruit ; les habitants se dis- -\npersèrent au loin, et ainsi fut consommée cette grande\ncatastrophe.\nLa mentalit",
+      "result": "dis-persèrent",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 1.95,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "27c989282dc096955d090ebd945c5cd0acff9e86f9569c7b0486ce3f13b79972",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f51 in the recorded context: dis-persèrent. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 51,
+      "source_text": "d'El- -\nAyaïcha",
+      "boundary_count": 1,
+      "fragments": [
+        "d'El",
+        "Ayaïcha"
+      ],
+      "source_start": 1137,
+      "source_end": 1152,
+      "context": "épris des Arabes pour la\nsouffrance et pour la mort. Ce sont les gens d'El- -\nAyaïcha qui racontent ainsi l'histoire de leur émigra- -\ntion de Tripolitaine",
+      "result": "d'El-Ayaïcha",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "31c61068b444a5276501b5f2f0a1f95bc56d5c9797f7704ff3b2ac75d289f599",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f51 in the recorded context: d'El-Ayaïcha. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 53,
+      "source_text": "El- -\nAyaïcha",
+      "boundary_count": 1,
+      "fragments": [
+        "El",
+        "Ayaïcha"
+      ],
+      "source_start": 634,
+      "source_end": 647,
+      "context": "ontagne qu'elle habite\naujourd'hui et à laquelle elle donna le nom de El- -\nAyaïcha (le salut, la vie sauve) en témoignage de l'abri\nqu'elle y trouva et ",
+      "result": "El-Ayaïcha",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "d808530729e08fef4e78be936b8631fb54d5151f3feec8bc3642cf2b31409a5d",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f53 in the recorded context: El-Ayaïcha. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 53,
+      "source_text": "con- -\nséquences",
+      "boundary_count": 1,
+      "fragments": [
+        "con",
+        "séquences"
+      ],
+      "source_start": 744,
+      "source_end": 760,
+      "context": "n témoignage de l'abri\nqu'elle y trouva et de l'espoir d'échapper aux con- -\nséquences de leur acte et à la vengeance du chef des\nOuerghemma.\nNous approchon",
+      "result": "conséquences",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 4.7,
+        "hyphenated_zipf": 3.73
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "828e75ddbe2546fa5329925211329e10e3c17e05b1184e6daf466acac4ac078b",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f53 in the recorded context: conséquences. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 53,
+      "source_text": "Tine- -\nMellel",
+      "boundary_count": 1,
+      "fragments": [
+        "Tine",
+        "Mellel"
+      ],
+      "source_start": 1074,
+      "source_end": 1088,
+      "context": " seconde anecdote\npromise.\nIl voulait se débarrasser des habitants de Tine- -\nMellel. Voici comment il s'y prit :\nIl y avait, parmi ses affiliés, un homme",
+      "result": "Tine-Mellel",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "17503935524dfcf578674c0d01319e45a9b0f50f1e768494042ac1ec3dd2f051",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f53 in the recorded context: Tine-Mellel. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 54,
+      "source_text": "pré- -\ndestinés",
+      "boundary_count": 1,
+      "fragments": [
+        "pré",
+        "destinés"
+      ],
+      "source_start": 580,
+      "source_end": 595,
+      "context": "a communiqué une lumière\npar laquelle je saurai distinguer les hommes pré- -\ndestinés au paradis des réprouvés, gens voués à l'enfer.\nIl vous ordonne de fa",
+      "result": "pré-destinés",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 1.92,
+        "hyphenated_zipf": 3.99
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "2618c0e5a1d0a1cab0dac2d6a70c4b9ad0c9f8898b31e89b3bc8fbf5c3031920",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f54 in the recorded context: pré-destinés. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 60,
+      "source_text": "l'anti- -\nquité",
+      "boundary_count": 1,
+      "fragments": [
+        "l'anti",
+        "quité"
+      ],
+      "source_start": 1497,
+      "source_end": 1512,
+      "context": " nombre des ouvrages arabes\ntraduits en latin. Le moyen-âge ne connut l'anti- -\nquité grecque qu'après qu'elle eut passé d'abord par",
+      "result": "l'antiquité",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 4.04,
+        "hyphenated_zipf": 1.62
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "6473ffb0608cdd963aacdedd6726339dc10b314ea53ea63a3bd3b7dfa62e5310",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f60 in the recorded context: l'antiquité. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 63,
+      "source_text": "con- -\ntenait",
+      "boundary_count": 1,
+      "fragments": [
+        "con",
+        "tenait"
+      ],
+      "source_start": 717,
+      "source_end": 730,
+      "context": " taille, et à double étable.\nIl contenait. Oui, ce mur extraordinaire con- -\ntenait quelque chose. et quelque chose qui devait\ntenir de la place. Lis plu",
+      "result": "con-tenait",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 3.64,
+        "hyphenated_zipf": 4.1
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "79e690a09e4dc84db403a9c047e34f1c1e55e4e6fbd548e12f8df18df2bb6d3c",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f63 in the recorded context: con-tenait. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 64,
+      "source_text": "n'abou- -\ntisse",
+      "boundary_count": 1,
+      "fragments": [
+        "n'abou",
+        "tisse"
+      ],
+      "source_start": 159,
+      "source_end": 174,
+      "context": "dire en parlant politique,\nqu'aujourd'hui lorsqu'on veut qu'une chose n'abou- -\ntisse pas, -on nomme une commission pour s'en\noccuper. Au temps des Romains",
+      "result": "n'abou-tisse",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 2.75,
+        "hyphenated_zipf": 2.88
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "b3cd6bea9456aab5d0f04ad93ed22bc302a1cee62b4a0382b68e98243eb45911",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f64 in the recorded context: n'abou-tisse. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 67,
+      "source_text": "fidèle- -\nment",
+      "boundary_count": 1,
+      "fragments": [
+        "fidèle",
+        "ment"
+      ],
+      "source_start": 295,
+      "source_end": 309,
+      "context": "e grande ville romaine.\nJe t'ai dit que j'en viens. Je vais te narrer fidèle- -\nment ce que j'ai vu.\nPour aller à Carthage, on part de Tunis. On prend\nun ",
+      "result": "fidèle-ment",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 3.27,
+        "hyphenated_zipf": 3.98
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "4014ba944063e6682928e8ff7ddb40fc328ec6bf94bf9685507fe28806b37c32",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f67 in the recorded context: fidèle-ment. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 67,
+      "source_text": "invrai- -\nsemblable",
+      "boundary_count": 1,
+      "fragments": [
+        "invrai",
+        "semblable"
+      ],
+      "source_start": 1412,
+      "source_end": 1431,
+      "context": "déplacer et le planter\nn'importe où, en Afrique, il serait tout aussi invrai- -\nsemblable là-bas qu'ici.",
+      "result": "invraisemblable",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 3.18,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "9d9c634fa7d31bbd5cdc314eedbe084e99f87908fd28de72b97510774eca323a",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f67 in the recorded context: invraisemblable. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 73,
+      "source_text": "vrai- -\nsemblable",
+      "boundary_count": 1,
+      "fragments": [
+        "vrai",
+        "semblable"
+      ],
+      "source_start": 1162,
+      "source_end": 1179,
+      "context": "ns seulement la\nbanlieue.\nC'est possible, et la citadelle serait plus vrai- -\nsemblable à Sidi-bou-Saïd qui est à 120 mètres\nd'altitude qu'elle ne l'est si o",
+      "result": "vrai-semblable",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 3.24,
+        "hyphenated_zipf": 4.08
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "8bf4527f487931e4b427d4905786bd8b7684faa22f8ce16cec774d6830050c92",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f73 in the recorded context: vrai-semblable. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 74,
+      "source_text": "Saint- -\nLouis",
+      "boundary_count": 1,
+      "fragments": [
+        "Saint",
+        "Louis"
+      ],
+      "source_start": 468,
+      "source_end": 482,
+      "context": "d'Alger le roi de France\nobtint du bey de Tunis la cession du lieu où Saint- -\nLouis avait poussé ce cri, et rendu son dernier soupir.\nOn y éleva une peti",
+      "result": "Saint-Louis",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 1.45,
+        "hyphenated_zipf": 4.93
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "e66e8910ac298afeaf5313a5603f8b8eb25bc45273c82577d933c6f478ce3eb8",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f74 in the recorded context: Saint-Louis. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 74,
+      "source_text": "Ibn- -\nKhaldoun",
+      "boundary_count": 1,
+      "fragments": [
+        "Ibn",
+        "Khaldoun"
+      ],
+      "source_start": 1252,
+      "source_end": 1267,
+      "context": " complète de Carthage\ndans deux faits. Le premier nous est révélé par Ibn- -\nKhaldoun en ces termes : Après le départ des Francs,\nle Sultan donna l'ordre d",
+      "result": "Ibn-Khaldoun",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 2.28
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "7f310fa9221bf132818c34baae2505706b66f9681cf432e1b414ff3f641b472c",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f74 in the recorded context: Ibn-Khaldoun. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 80,
+      "source_text": "Khanguet-el- -\nOguef",
+      "boundary_count": 1,
+      "fragments": [
+        "Khanguet-el",
+        "Oguef"
+      ],
+      "source_start": 783,
+      "source_end": 803,
+      "context": "ressoirs et leurs moulins à\nolives. Il est une de ces ruines (près de Khanguet-el- -\nOguef à 10 kilomètres de Feriana) qui est une véritable\nusine à huile avec ",
+      "result": "Khanguet-el-Oguef",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "429c2a2bbbc055bd71914e2c522a7307800e70ed11654cb25ff544e83b760b53",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f80 in the recorded context: Khanguet-el-Oguef. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 81,
+      "source_text": "trans- -\nformé",
+      "boundary_count": 1,
+      "fragments": [
+        "trans",
+        "formé"
+      ],
+      "source_start": 513,
+      "source_end": 527,
+      "context": " cela a pu être possible.\nCe sont les dévastations des Arabes qui ont trans- -\nformé en désert les champs de blé, les olivettes et les\nforêts de dattiers.",
+      "result": "trans-formé",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 4.14,
+        "hyphenated_zipf": 3.88
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "b01cb8a3b2ff32dc2e1de6f5f25397092642bb3a4637e65a73bc43f87eff92c6",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f81 in the recorded context: trans-formé. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 84,
+      "source_text": "ren- -\ncontre",
+      "boundary_count": 1,
+      "fragments": [
+        "ren",
+        "contre"
+      ],
+      "source_start": 451,
+      "source_end": 464,
+      "context": "rotègent les berges,\nla rivière poursuit sa course jusqu'à ce qu'elle ren- -\ncontre, à son débouché dans la plaine, une grande et\ndernière digue, qui gar",
+      "result": "rencontre",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 5.15,
+        "hyphenated_zipf": 3.33
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "16554cb1732a92f5f89ac0a7f1d6380e888228116f04068b134bb29adfbf8b41",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f84 in the recorded context: rencontre. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 88,
+      "source_text": "peut- -\nêtre",
+      "boundary_count": 1,
+      "fragments": [
+        "peut",
+        "être"
+      ],
+      "source_start": 793,
+      "source_end": 805,
+      "context": "ière visite que je\nfis au puits après l'explosion m'a fait penser que peut- -\nêtre tous avaient. une origine semblable ; que les\nsources de la plupart d",
+      "result": "peut-être",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 2.26,
+        "hyphenated_zipf": 5.97
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "359df122f67902ecea0750a554883c2747b8ae66ab5311a1d6744fa374955291",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f88 in the recorded context: peut-être. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 90,
+      "source_text": "Sidi- -\nOkba",
+      "boundary_count": 1,
+      "fragments": [
+        "Sidi",
+        "Okba"
+      ],
+      "source_start": 571,
+      "source_end": 583,
+      "context": "ignifiant \"lieu\nfortifié.\"\nQuoi qu'il en soit la ville fut fondée par Sidi- -\nOkba.\n— En quelle année ?\n— Saperlipopette, il fait bon avec toi d'avoir\nr",
+      "result": "Sidi-Okba",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 1.79
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "36ef9a176ee86801becc8d6c5168e58d08b25bdf5ceaaaf624e9c33f9658afc7",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f90 in the recorded context: Sidi-Okba. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 91,
+      "source_text": "qui- -\nconque",
+      "boundary_count": 1,
+      "fragments": [
+        "qui",
+        "conque"
+      ],
+      "source_start": 865,
+      "source_end": 878,
+      "context": "insi, retirez-vous,\ncar nous allons nous établir ici, et nous tuerons qui- -\nconque de vous s'y trouvera après cet avertissement.\nAlors on vit les animau",
+      "result": "quiconque",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 4.15,
+        "hyphenated_zipf": 2.41
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "94528724e8d56077432b197a6305789e465918cc3921fcbcbab67b3a17d55d0b",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f91 in the recorded context: quiconque. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 92,
+      "source_text": "com- -\nporte",
+      "boundary_count": 1,
+      "fragments": [
+        "com",
+        "porte"
+      ],
+      "source_start": 581,
+      "source_end": 593,
+      "context": "core une petite histoire.\nAinsi que tu l'as vu à Alger, toute Mosquée com- -\nporte, creusée dans le mur, une sorte de niche nommée\nMikrab ou Kibla et qu",
+      "result": "com-porte",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 4.35,
+        "hyphenated_zipf": 4.32
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "14bd179951190ab34e2b4ed6b6ca1c8781a84e1039ef06241c3b25235eadbdac",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f92 in the recorded context: com-porte. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 94,
+      "source_text": "quel- -\nques-uns",
+      "boundary_count": 1,
+      "fragments": [
+        "quel",
+        "ques-uns"
+      ],
+      "source_start": 1085,
+      "source_end": 1101,
+      "context": "itants de ne résister\nque pour la forme. Fallait-il risquer la vie de quel- -\nques-uns des nôtres ou bombarder la ville et tuer ainsi - -\ninutilement peut-ê",
+      "result": "quelques-uns",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 4.54,
+        "hyphenated_zipf": 2.85
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "a7e7309493425a06f93bedb81c0efe8255ee21d69c7a32696f3e0fb09e457acf",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f94 in the recorded context: quelques-uns. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 97,
+      "source_text": "Sidi- -\nOkba",
+      "boundary_count": 1,
+      "fragments": [
+        "Sidi",
+        "Okba"
+      ],
+      "source_start": 497,
+      "source_end": 509,
+      "context": "la ville sainte de la Tunisie.\nLorsqu'ils eurent admiré la Mosquée de Sidi- -\nOkba, un admirable monument de l'art arabe, et la\nMosquée du Berbier (litt",
+      "result": "Sidi-Okba",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 1.79
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "91e0e719a9424af7b865a4a4a11c0742748fd0018b589d708de19620c9fb0f4d",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f97 in the recorded context: Sidi-Okba. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 101,
+      "source_text": "au- -\ndessous",
+      "boundary_count": 1,
+      "fragments": [
+        "au",
+        "dessous"
+      ],
+      "source_start": 1271,
+      "source_end": 1284,
+      "context": "la verdure, la vie.\nLa voie court sur le flanc de la colline et c'est au- -\ndessous de soi que l'on contemple l'enchantement des\npalmes effilées.\n- -Nous",
+      "result": "au-dessous",
+      "category": "preserve_grammar",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 4.79
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "ad1a6e56a0d2d6ea745c7064d0bdcdcd8aa7d5169ce4cbee041560d017f414ff",
+      "reviewed": true,
+      "verdict": "correct_compound",
+      "false_concatenation": false,
+      "notes": "Reviewed f101 in the recorded context: au-dessous. Required grammatical or known lexical compound hyphen is preserved.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 108,
+      "source_text": "proprié- -\ntaires",
+      "boundary_count": 1,
+      "fragments": [
+        "proprié",
+        "taires"
+      ],
+      "source_start": 66,
+      "source_end": 83,
+      "context": "Tunisie\n— 104 —\nà la stérilité et à la désolation parce que leurs proprié- -\ntaires dans le besoin avaient vendu à d'autres le\nliquide précieux sans lequ",
+      "result": "propriétaires",
+      "category": "join",
+      "scores": {
+        "joined_zipf": 4.5,
+        "hyphenated_zipf": 1.19
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "5aadc8b6166006306bb0f9b97c985d3bdbbca362fbf2f467e8f7bb4e295583af",
+      "reviewed": true,
+      "verdict": "correct_join",
+      "false_concatenation": false,
+      "notes": "Reviewed f108 in the recorded context: propriétaires. A single word/continuation joins correctly without changing its letters.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 109,
+      "source_text": "Mat- -\nmatas",
+      "boundary_count": 1,
+      "fragments": [
+        "Mat",
+        "matas"
+      ],
+      "source_start": 1031,
+      "source_end": 1043,
+      "context": "été absorbé par la saline.\nC'est dans le Sud tunisien qu'habitent les Mat- -\nmatas, cette peuplade étrange qui s'est creusée ses\nhabitations dans les fl",
+      "result": "Mat-matas",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 1.78
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "47bbe91861fa06fff4b1e0dc6bfd08beb694365a1cb1281e88b7ac49be56dcf3",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f109 in the recorded context: Mat-matas. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 110,
+      "source_text": "in- -\ndustriosité",
+      "boundary_count": 1,
+      "fragments": [
+        "in",
+        "dustriosité"
+      ],
+      "source_start": 225,
+      "source_end": 242,
+      "context": "qui ne leur laissaient\njamais jouir tranquillement des fruits de leur in- -\ndustriosité.\nUne première et une deuxième fois, ils se laissèrent\nfaire, mais à u",
+      "result": "in-dustriosité",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "832cc025e7fb543ad410f7c342d669f17a347bfbd8f4ef3769964db12d32ac4d",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f110 in the recorded context: in-dustriosité. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 110,
+      "source_text": "Ouder- -\nmas",
+      "boundary_count": 1,
+      "fragments": [
+        "Ouder",
+        "mas"
+      ],
+      "source_start": 797,
+      "source_end": 809,
+      "context": " les Oudermas dont ils se\nfirent tributaires. Moyennant une dîme, les Ouder- -\nmas s'engagèrent à les défendre contre les autres\ntribus.\nAu moment de l'",
+      "result": "Ouder-mas",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "6fb0d666ccb2cac95c00443392322f4175b3dbd5901c1bdcdbf6a1d8018c822c",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f110 in the recorded context: Ouder-mas. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 110,
+      "source_text": "con- -\nstruirent",
+      "boundary_count": 1,
+      "fragments": [
+        "con",
+        "struirent"
+      ],
+      "source_start": 1154,
+      "source_end": 1170,
+      "context": "elles habitations dans le sol.\nVoici d'une façon générale, comment se con- -\nstruirent ces habitations. On creuse dans le tuf un\ncube d'une dizaine de mètre",
+      "result": "con-struirent",
+      "category": "unresolved",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 0.0
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": true,
+      "decision_id": "18fb37313615ac91d640476faad7a81f5e398d4e8cf557c2c68224c673396803",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f110 in the recorded context: con-struirent. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 119,
+      "source_text": "PARTIE- -\nLES",
+      "boundary_count": 1,
+      "fragments": [
+        "PARTIE",
+        "LES"
+      ],
+      "source_start": 40,
+      "source_end": 53,
+      "context": "-115- -\nTABLE DES MATIÈRES ,7^\nPREMIÈRE PARTIE- -\nLES HABITANTS- ! ) ! ,^CB\nI. LES BERBÈRES .7\nII. LES ARABES ^À'25\nDEUXIÈM",
+      "result": "PARTIE-LES",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 5.69
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "0634adf81f99b286e78312d501c088c862eae9612cb3f0906c404f7a39c93ad2",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f119 in the recorded context: PARTIE-LES. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 119,
+      "source_text": "PARTIE- -\nRUINES",
+      "boundary_count": 1,
+      "fragments": [
+        "PARTIE",
+        "RUINES"
+      ],
+      "source_start": 125,
+      "source_end": 141,
+      "context": "ABITANTS- ! ) ! ,^CB\nI. LES BERBÈRES .7\nII. LES ARABES ^À'25\nDEUXIÈME PARTIE- -\nRUINES, CITÉS ET PAYSAGES- -\nI. CARTHAGE 58\nII. RomE 74\nIII. UNE PROMENADE D",
+      "result": "PARTIE-RUINES",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 4.03
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "d20127b9439d421b900bd6f61b35cfa6f41f726f33c9760c5c280ecd890cada2",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f119 in the recorded context: PARTIE-RUINES. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": false
+    },
+    {
+      "document_ark": "bpt6k6209312q",
+      "physical_page": 119,
+      "source_text": "PAYSAGES- -\nI",
+      "boundary_count": 1,
+      "fragments": [
+        "PAYSAGES",
+        "I"
+      ],
+      "source_start": 152,
+      "source_end": 165,
+      "context": " BERBÈRES .7\nII. LES ARABES ^À'25\nDEUXIÈME PARTIE- -\nRUINES, CITÉS ET PAYSAGES- -\nI. CARTHAGE 58\nII. RomE 74\nIII. UNE PROMENADE DANS LE SUD 86\nIV. LE DJE",
+      "result": "PAYSAGES-I",
+      "category": "preserve_lexical",
+      "scores": {
+        "joined_zipf": 0.0,
+        "hyphenated_zipf": 4.06
+      },
+      "minimum_zipf": 2.0,
+      "confidence_margin": 0.6,
+      "index_normalization_version": "1br.index4",
+      "unresolved": false,
+      "decision_id": "f8d2362797cd5e144040c09c1ac8209b26f3338b7d03733316c2f8a5ebba59dd",
+      "reviewed": true,
+      "verdict": "retain_flagged",
+      "false_concatenation": false,
+      "notes": "Reviewed f119 in the recorded context: PAYSAGES-I. Retain the source hyphen and flag this occurrence. This can leave a split ordinary word, a proper name, layout noise or an OCR-corrupted fragment; it is not a spelling/compound certification. No manual replacement.",
+      "deterministic_sample": true
+    }
+  ],
+  "false_concatenation_observed": false,
+  "review_scope": "Manual reading of every preserved/unresolved occurrence and its OCR context, plus the 20 deterministic decisions. Existing scan/prose/header reviews reused only with exact input hashes. No ingestion or complete scan review repeated.",
+  "review_limitations": "No false concatenation observed in the required review scope; not proof of zero errors across all joins. Retained fragments remain flagged, including wordfreq multi-token false preferences such as sur-tout and par-fois."
+}

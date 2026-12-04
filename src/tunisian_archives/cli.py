@@ -11,6 +11,7 @@ import yaml
 
 from .corpus import ingest, recommended_documents, seed_checkpoints
 from .corpus_lock import lock_corpus, verify_corpus
+from .corpus_lock_v2_1 import lock_corpus_v2_1, verify_corpus_v2_1
 from .evidence import rebind_evidence
 from .gallica import DEFAULT_QUERY, GallicaClient, GallicaError
 from .ocr_audit import indicators, sample_pages
@@ -175,7 +176,7 @@ def main() -> int:
     scans.add_argument("--end-page", type=int, required=True)
     scans.add_argument("--output", type=Path, required=True)
     scans.add_argument("--contacts", type=Path)
-    for verb in ["lock-corpus", "verify-corpus"]:
+    for verb in ["lock-corpus", "verify-corpus", "lock-corpus-v2-1", "verify-corpus-v2-1"]:
         command = sub.add_parser(verb)
         command.add_argument("--plan", type=Path, required=True)
         command.add_argument("--manifest", type=Path, default=Path("data/corpus_manifest.yaml"))
@@ -191,6 +192,23 @@ def main() -> int:
         if args.command == "rebind-evidence":
             rebind_evidence(args.source, args.reference, args.corpus, args.output)
             print(f"Wrote new bound evidence: {args.output}; original preserved")
+            return 0
+        if args.command in {"lock-corpus-v2-1", "verify-corpus-v2-1"}:
+            if args.command == "lock-corpus-v2-1":
+                locked = lock_corpus_v2_1(args.plan, args.manifest, cache=args.cache)
+                summary = {
+                    k: locked[k]
+                    for k in [
+                        "status",
+                        "total_physical_pages",
+                        "total_indexable_prose_pages",
+                        "archival_corpus_sha256",
+                        "retrieval_view_sha256",
+                    ]
+                }
+            else:
+                summary = verify_corpus_v2_1(args.plan, args.manifest, cache=args.cache)
+            print(json.dumps(summary, ensure_ascii=False, indent=2))
             return 0
         if args.command in {"lock-corpus", "verify-corpus"}:
             if args.command == "lock-corpus":

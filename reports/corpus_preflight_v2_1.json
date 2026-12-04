@@ -1,0 +1,72 @@
+{
+  "total_physical_pages": 625,
+  "total_indexable_prose_pages": 542,
+  "archival_corpus_sha256": "ec801fa8481041f69d4e737be8ec70503616a4c49877a0e901600531157a3604",
+  "retrieval_view_sha256": "be7c1654e23dfcf0ffb0677d4363306b22d41d901ec706ed889702785cefadeb",
+  "all_gates_pass": true,
+  "documents": [
+    {
+      "ark": "bpt6k112791m",
+      "physical": 273,
+      "included": 258,
+      "excluded": 15,
+      "removals": {
+        "minimum_boundary_pages": 26,
+        "removed_lines": {
+          "lanessan-running-title": 101
+        },
+        "ignored_approval_rules": []
+      },
+      "decisions": {
+        "join": 830,
+        "unresolved": 158,
+        "preserve_lexical": 65,
+        "preserve_grammar": 10
+      },
+      "reviewed": 253
+    },
+    {
+      "ark": "bpt6k6209312q",
+      "physical": 126,
+      "included": 87,
+      "excluded": 39,
+      "removals": {
+        "minimum_boundary_pages": 9,
+        "removed_lines": {
+          "brieux-matching-folio": 68,
+          "brieux-running-title": 39,
+          "brieux-running-arabes": 14
+        },
+        "ignored_approval_rules": []
+      },
+      "decisions": {
+        "join": 38,
+        "unresolved": 25,
+        "preserve_grammar": 3,
+        "preserve_lexical": 12
+      },
+      "reviewed": 51
+    },
+    {
+      "ark": "bpt6k4802281g",
+      "physical": 226,
+      "included": 197,
+      "excluded": 29,
+      "removals": {
+        "minimum_boundary_pages": 20,
+        "removed_lines": {
+          "viollis-matching-folio": 195,
+          "viollis-running-title": 84
+        },
+        "ignored_approval_rules": []
+      },
+      "decisions": {
+        "join": 789,
+        "preserve_lexical": 73,
+        "preserve_grammar": 10,
+        "unresolved": 128
+      },
+      "reviewed": 226
+    }
+  ]
+}
