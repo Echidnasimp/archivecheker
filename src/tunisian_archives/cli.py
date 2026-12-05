@@ -11,7 +11,7 @@ import yaml
 
 from .corpus import ingest, recommended_documents, seed_checkpoints
 from .corpus_lock import lock_corpus, verify_corpus
-from .corpus_lock_v2_1 import lock_corpus_v2_1, verify_corpus_v2_1
+from .corpus_lock_v2_1 import lock_corpus_v2_1
 from .evidence import rebind_evidence
 from .gallica import DEFAULT_QUERY, GallicaClient, GallicaError
 from .ocr_audit import indicators, sample_pages
@@ -289,7 +289,9 @@ def main() -> int:
                     ]
                 }
             else:
-                summary = verify_corpus_v2_1(args.plan, args.manifest, cache=args.cache)
+                from .phase1_compat import verify_historical_corpus
+
+                summary = verify_historical_corpus(args.plan, args.manifest, cache=args.cache)
             print(json.dumps(summary, ensure_ascii=False, indent=2))
             return 0
         if args.command in {"lock-corpus", "verify-corpus"}:

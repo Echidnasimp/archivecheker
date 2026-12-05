@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block title %}{{ doc.title }} · Tunisian Archives Explorer{% endblock %}
+{% block content %}
+<p><a href="{{ back_url }}">← Back to search results</a></p>
+<section class="document-heading">
+  <h2>{{ doc.title }}</h2><p>{{ doc.authors|join('; ') }} · {{ doc.publication_year }}</p>
+  <p>{{ doc.total_physical_pages }} physical pages · {{ doc.included_count }} indexable prose pages</p>
+  <p>{{ doc.perspective_source_type }}</p><p class="fine-print">{{ doc.limitations }}</p>
+  <a class="primary-action" href="/documents/{{ doc.ark }}/pages/{{ start_page }}?{{ urlencode(state) }}">Start reading</a>
+</section>
+{% if query %}<section aria-label="Current search hits"><h2>Search hits in this document for “{{ query }}”</h2>
+  {% for result in hits %}<p><a href="/documents/{{ doc.ark }}/pages/{{ result.physical_page }}?{{ urlencode(state) }}">Physical page {{ result.physical_page }}</a> — {{ result.highlighted_excerpt }}</p>{% else %}<p>No matching prose pages in this document.</p>{% endfor %}
+  <a href="{{ search_url(query,10,1,doc.ark) }}">Search all hits in this document</a></section>{% endif %}
+<section aria-label="Physical page list"><h2>Browse physical pages</h2>
+  <form method="get" class="browse-form">
+    {% for key,value in state.items() %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+    <label for="browse">Find a physical/printed page number or words in its transcription</label>
+    <input id="browse" name="browse" value="{{ browse }}" maxlength="200"><button>Find pages</button>
+  </form>
+  <p>{{ browse_total }} page(s) · Covers, illustrations and blank leaves remain browsable.</p>
+  <ul class="page-grid">{% for record in page_records %}<li><a href="/documents/{{ doc.ark }}/pages/{{ record.physical_page }}?{{ urlencode(state) }}">Physical {{ record.physical_page }}{% if record.printed_page_label %} · printed {{ record.printed_page_label }}{% endif %}</a>
+    <small>{% if record.indexable %}Indexable prose{% else %}Not indexed · {{ record.subtype or record.classification }}{% endif %}</small></li>{% else %}<li>No matching pages.</li>{% endfor %}</ul>
+  <nav class="pagination" aria-label="Physical page list pagination">{% if browse_previous %}<a href="?{{ urlencode(dict(state,browse=browse,browse_page=browse_previous)) }}">← Previous pages</a>{% endif %}<span>Page list {{ browse_page }}</span>{% if browse_next %}<a href="?{{ urlencode(dict(state,browse=browse,browse_page=browse_next)) }}">Next pages →</a>{% endif %}</nav>
+</section>
+{% endblock %}

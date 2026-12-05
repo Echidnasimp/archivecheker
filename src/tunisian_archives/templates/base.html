@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Tunisian Archives Explorer{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='/style.css') }}">
+  <script src="{{ url_for('static', path='/reader.js') }}" defer></script>
+</head>
+<body>
+  <header class="masthead"><span class="eyebrow">A local reading room · 1887–1939</span>
+    <h1><a href="/">Tunisian Archives Explorer</a></h1>
+    <p class="notice">Document retrieval, not generated historical answers. These sources contain colonial bias.
+      French queries work best; this lexical baseline does not translate English or Arabic queries.</p>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>625 archival physical pages · BnF/Gallica attribution · <a href="/health">Index health</a></footer>
+</body>
+</html>

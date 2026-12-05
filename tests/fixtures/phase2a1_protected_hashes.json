@@ -1,0 +1,7 @@
+{
+  "data/corpus_manifest.yaml": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+  "data/processed/phase2a/chunks.jsonl": "a3100ef882ba73cf06847984a378b666131b193c20bc2dd6dfa21b205f4f329e",
+  "data/processed/phase2a/chunks.metadata.json": "02cd1df9e03e24da02df273723921fad30935ab270edc459264da2adb1ed45b3",
+  "data/evaluation/questions_v1.json": "a17a18e5c657ccb4e09ad185dfa90f9e5947f5fe19dae7f0fbea1e793d78935d",
+  "reports/retrieval_evaluation_v1.json": "95a987d5aa4a00aa43b7c129335e4f024fa155afa52812516ed1e51809824c33"
+}

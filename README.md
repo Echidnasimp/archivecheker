@@ -3,12 +3,12 @@
 A Python 3.12 project for a source-bound Tunisian history corpus and a local BM25 search
 application. No paid API, LLM answer generation, dense embeddings, database or deployment.
 
-## Phase 2A: open the local search application
+## Phase 2A.1: search pages and read the archive
 
-The BM25 search app is ready: **552 chunks covering all 542 indexable prose pages**.
-It preserves page citations and reviewed OCR/normalization uncertainty. This version
-retrieves French source passages; it does not generate historical answers or translate
-English/Arabic queries. The server is stopped by default.
+Search now shows **one card per physical page**, with document filters, short highlighted
+excerpts and 10/20/30-page pagination. “Read this page” opens the full canonical page,
+not joined snippets. All **625 physical pages** are browsable, including the 83 pages
+excluded from retrieval. The original 552 BM25 chunks and 542 searchable pages are unchanged.
 
 From the repository root, with the existing local corpus files present:
 
@@ -16,39 +16,51 @@ From the repository root, with the existing local corpus files present:
 # If uv is not already on PATH in this workspace:
 export PATH="$PWD/.cache/tools/bin:$PATH"
 export UV_CACHE_DIR=.cache/uv
-uv sync --locked
-uv pip install --python .venv/bin/python --require-hashes -r requirements-phase2.txt
-uv run tunisian-archives build-chunks
-uv run tunisian-archives search --query "impôts agriculture" --limit 5
-uv run tunisian-archives search --query "Radio-Bari" --limit 5 --json
-uv run tunisian-archives evaluate \
-  --questions data/evaluation/questions_v1.json \
-  --output reports/retrieval_evaluation_reproduced.json
+uv sync --extra app
 uv run tunisian-archives serve --host 127.0.0.1 --port 8000
 ```
 
-Open **http://127.0.0.1:8000**. Press Ctrl+C to stop the server. JSON search is at
-`/api/search?q=imp%C3%B4ts&limit=5`; `/health` reports index and manifest information.
-The current chunk artifacts already exist locally, so you can run `serve` immediately
-in the prepared environment.
+Open **http://127.0.0.1:8000**. If an older server is already running on that port, stop
+it with Ctrl+C in its terminal and run the launch command again to load the new routes.
+The implementation tests left an existing old port-8000 server untouched and tested
+on port 8001; their own test server is stopped. No chunk rebuild is required.
 
-The root `uv.lock` remains frozen for Phase 1 verification. The separate hash-pinned
-Phase 2 requirements add FastAPI, Jinja2 and Uvicorn while constraining shared packages
-to the original versions. Reinstall them after an exact `uv sync`; ordinary `uv run`
-preserves them. Full derived chunks are ignored under `data/processed/phase2a/`.
+- Click a shelf title to see its complete metadata, description and searchable page list.
+- Open a result to read side-by-side with its cached scan, or choose transcription-only
+  or scan-only mode. Original OCR is available separately from the index transcription.
+- Physical previous/next navigation includes covers, blank leaves and illustrations.
+- Search terms, filters and result pagination survive the explicit reader/back links.
+- Cached scans are 256px previews; use Gallica for full-resolution zoom. Missing scans
+  use documented IIIF fallback, with a graceful error state if the image cannot load.
 
-The [baseline report](reports/retrieval_baseline.md) records counts, hashes, local smoke
-tests and preliminary metrics. The 30-question [draft evaluation set](data/evaluation/questions_v1.json)
-is **AI-assisted and pending owner review**, not a human-validated benchmark. Preliminary
-Recall@5: French 88.9%, English 16.7%, Arabic 0%. All evidence is in French.
+Example reader: `/documents/bpt6k6209312q/pages/116?q=Tunisie`.
+The original chunk API `/api/search?q=imp%C3%B4ts&limit=5` remains compatible;
+`/api/pages/search?q=imp%C3%B4ts&limit=10&page=1` provides grouped pages. `/health`
+reports the corpus/index hashes and counts. This remains source retrieval, not generated
+historical answers, translation, hybrid retrieval or RAG.
+
+`pyproject.toml`'s **app** extra is the source of truth for FastAPI, Jinja2 and Uvicorn.
+There is no separate requirements-install or `--no-sync` setup step. Old requirements
+files are retained for historical compatibility only. The original Phase 1 `uv.lock`
+is preserved byte-for-byte in `data/provenance/phase1_uv.lock`; the verification CLI
+replays the unchanged original verifier against that historical dependency snapshot
+without rewriting the locked corpus or manifest.
 
 ```bash
 uv run pytest
 uv run ruff check .
 uv run mypy
 git diff --check
-uv run python scripts/phase2a_smoke.py  # starts/tests/stops the localhost server
+uv run tunisian-archives verify-corpus-v2-1 \
+  --plan data/corpus_plan_v2_1.yaml --manifest data/corpus_manifest.yaml
+# Optional Chromium browser smoke on an unused port:
+uv run --extra app --with playwright python scripts/reader_browser_smoke.py --port 8001
 ```
+
+The [reader report](reports/archival_reader_v2a1.md) documents preservation, tests and
+browser checks. The [Phase 2A baseline](reports/retrieval_baseline.md), 30-question
+AI-assisted draft evaluation set and original metrics remain unchanged and pending
+owner review. CLI chunk search/evaluation are still available with their existing flags.
 
 ## Phase 1: v2.1 corpus locked
 
@@ -102,7 +114,7 @@ cd tunisian-archives-explorer
 # Only if uv is not installed:
 python3 -m pip install --user uv
 uv python install 3.12
-uv sync --locked
+uv sync --extra app
 uv run pytest
 uv run ruff check .
 uv run mypy
@@ -110,9 +122,9 @@ uv run mypy
 
 `uv.lock` pins the resolved dependencies. The runtime is restricted to Python 3.12.
 Network access is required for initial installation and live discovery, never for unit tests.
-For offline checks after setup: `uv run --no-sync pytest`.
+After setup, `uv run pytest` uses local fixtures and never downloads source documents.
 If the default uv cache is read-only, prefix uv commands with `UV_CACHE_DIR=.cache/uv`.
-In the implementation environment uv was installed locally at `/tmp/tae-tools/bin/uv`;
+In the implementation environment uv is available at `.cache/tools/bin/uv`;
 substitute that absolute executable if it is not on PATH.
 
 ## Reproduce discovery and audit

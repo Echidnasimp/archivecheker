@@ -14,6 +14,9 @@ dependencies = [
     "wordfreq==3.1.1",
 ]
 
+[project.optional-dependencies]
+app = ["fastapi==0.165.1", "jinja2==3.1.6", "uvicorn==0.55.0"]
+
 [project.scripts]
 tunisian-archives = "tunisian_archives.cli:main"
 

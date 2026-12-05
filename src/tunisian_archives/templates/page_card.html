@@ -1,0 +1,13 @@
+<article class="result compact" data-ark="{{ result.document_ark }}" data-physical-page="{{ result.physical_page }}">
+  <div class="result-meta"><span>Result {{ result.rank }} · {{ result.publication_year }}</span>
+    {% if result.normalization_warnings %}<span class="badge" title="Retained OCR breaks were reviewed; some remain uncertain. Details are available in the reader.">Reviewed OCR/normalization uncertainty</span>{% elif result.warning_flags %}<span class="badge subtle" title="The source page carries a review flag. Inspect its transcription and scan.">Source OCR review flag</span>{% endif %}
+  </div>
+  <h3><a href="/documents/{{ result.document_ark }}?{{ urlencode(dict(q=query, limit=limit, result_page=page, filter_ark=filter_ark)) }}">{{ result.title }}</a></h3>
+  <p class="byline">{{ result.authors|join('; ') }}</p>
+  <p class="citation">Physical page {{ result.physical_page }} · Printed page {{ result.printed_page_label if result.printed_page_label else 'not labelled' }}</p>
+  <blockquote dir="auto" lang="fr">{{ result.highlighted_excerpt }}</blockquote>
+  <div class="actions"><a class="primary-action" href="/documents/{{ result.document_ark }}/pages/{{ result.physical_page }}?{{ urlencode(dict(q=query, limit=limit, result_page=page, filter_ark=filter_ark)) }}">Read this page</a>
+    <a href="{{ result.source_url }}" target="_blank" rel="noopener noreferrer">View original on Gallica ↗</a></div>
+  <details class="technical"><summary>Technical details</summary><p>Best BM25 score {{ '%.4f'|format(result.score) }} · {{ result.matching_chunk_count }} matching passage(s)</p>
+    <ul class="identifier">{% for id in result.matching_chunk_ids %}<li>{{ id }}</li>{% endfor %}</ul></details>
+</article>

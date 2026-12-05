@@ -1,0 +1,13 @@
+{
+  "protected_file_count": 3986,
+  "protected_baseline_sha256": "aa158a64009274487e5151aa43404dc84f5219a43db0e6bfeb42cd804987c75b",
+  "changed_protected_files": [],
+  "manifest_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+  "historical_dependency_snapshot_sha256": "d42d502c1e996b8c0ced08cb1c05141a683da89cc460ecc795577a7cb45ee333",
+  "current_app_uv_lock_sha256": "a0af1c3fa5c339cd75a00dad127ca6b7be8f2657f10b1f70ceb6ba7f15771360",
+  "historical_package_version_changes": {},
+  "chunks_sha256": "a3100ef882ba73cf06847984a378b666131b193c20bc2dd6dfa21b205f4f329e",
+  "chunk_metadata_sha256": "02cd1df9e03e24da02df273723921fad30935ab270edc459264da2adb1ed45b3",
+  "evaluation_set_sha256": "a17a18e5c657ccb4e09ad185dfa90f9e5947f5fe19dae7f0fbea1e793d78935d",
+  "baseline_metrics_sha256": "95a987d5aa4a00aa43b7c129335e4f024fa155afa52812516ed1e51809824c33"
+}

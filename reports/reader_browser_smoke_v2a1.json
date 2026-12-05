@@ -1,0 +1,51 @@
+{
+  "port": 8001,
+  "health": {
+    "status": "ok",
+    "engine": "BM25",
+    "chunk_count": 552,
+    "page_count": 542,
+    "manifest_sha256": "9f9826d8b9ff47f98a5b75aab6127b903db763dec04c93faef8a3c09f8fa557a",
+    "chunks_sha256": "a3100ef882ba73cf06847984a378b666131b193c20bc2dd6dfa21b205f4f329e",
+    "tokenization_version": "2a.frlex1",
+    "parameters": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "documents": [
+      {
+        "ark": "bpt6k112791m",
+        "title": "La Tunisie / par J.-L. de Lanessan,...",
+        "year": 1887,
+        "physical_pages": 273,
+        "indexable_pages": 258
+      },
+      {
+        "ark": "bpt6k6209312q",
+        "title": "Tunisie / par Brieux,...",
+        "year": 1912,
+        "physical_pages": 126,
+        "indexable_pages": 87
+      },
+      {
+        "ark": "bpt6k4802281g",
+        "title": "Notre Tunisie / Andr\u00e9e Viollis",
+        "year": 1939,
+        "physical_pages": 226,
+        "indexable_pages": 197
+      }
+    ],
+    "archival_page_count": 625
+  },
+  "pagination_unique_pages": true,
+  "document_filter": true,
+  "canonical_full_transcription": true,
+  "cached_scan_display": true,
+  "physical_navigation_and_query_state": true,
+  "document_view": true,
+  "excluded_page_browsable": true,
+  "graceful_scan_error": true,
+  "mobile_layout": true,
+  "server_stopped": true,
+  "screenshots": "/home/dhaker/Documents/tun/tunisian-archives-explorer/.cache/reader-smoke"
+}
